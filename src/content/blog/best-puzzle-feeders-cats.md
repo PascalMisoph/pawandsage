@@ -26,6 +26,8 @@ faq:
     answer: "For many dry food meals, yes. Wet food can work too, but you need a feeder that is easy to wash and has wider channels or a lick style surface."
   - question: "What is the easiest puzzle feeder for a beginner cat?"
     answer: "A rolling ball feeder like PetSafe SlimCat is usually the easiest first step because the action is simple: bat the ball, get a few pieces of kibble."
+  - question: "Can I put wet food in a slow feeder for cats?"
+    answer: "A shallow dish with broad ridges or a lick mat is easier to load and wash than a rolling dispenser. Start with a small amount of your cat’s usual food."
 draft: false
 ---
 
@@ -78,6 +80,21 @@ Not all puzzle feeders are equally useful.
 **Stability:** Feeders that slide across the floor can frustrate cats faster than they engage them.
 
 **What helps:** Pick one easy feeder first, use it for a small portion of the meal, then increase the amount once your cat understands the game.
+
+## Which type of slow feeder works with your cat’s food?
+
+Match the feeder to the meal you already serve and to the way your cat eats. A cat that likes to push things around may take to a rolling toy. A cat that eats from one spot may be more comfortable with a shallow dish. Start with a small portion and watch your cat finish it before committing a full meal. [VCA food enrichment guidance](https://vcahospitals.com/know-your-pet/enriching-your-pets-environment-with-their-food).
+
+| Format | Food to try first | What to check |
+|---|---|---|
+| Shallow ridged bowl | Kibble or spoonable wet food | Broad channels and a base that stays put |
+| Lick mat | A thin layer of wet food | Easy-to-clean ridges and a mat your cat leaves intact |
+| Rolling dispenser | Dry kibble | Opening fits the kibble and releases it with gentle movement |
+| Tubes or compartments | Dry kibble or treats | Pieces come out easily with a paw |
+
+### What if your cat walks away from the slow feeder?
+
+Put the rest of the meal in the usual bowl, then try fewer obstacles or a shallower pattern next time. If you serve wet food, wash the channels after each meal and let the feeder dry between uses. Feed cats separately if one rushes the puzzle or steals from another. If your cat regularly brings up food, tell your veterinarian what happens and how soon after meals.
 
 ## The Picks
 

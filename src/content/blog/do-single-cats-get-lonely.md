@@ -2,7 +2,7 @@
 title: "Do Single Cats Get Lonely? Signs and What to Do"
 description: "How to know if your cat is lonely: the signs in one-cat homes, loneliness vs boredom, and easy ways to keep a single cat happy while you're out."
 pubDate: 2026-06-22
-updatedDate: 2026-11-01
+updatedDate: 2026-12-04
 category: "enrichment"
 tags: ["enrichment", "indoor cats", "single cat", "loneliness", "boredom"]
 readTime: "8 min read"
@@ -27,6 +27,10 @@ faq:
     answer: "Loneliness tends to be tied to you, clinginess, following, vocalizing when you leave or return. Boredom shows up as restlessness, destructive behavior, and over-grooming regardless of whether you are home. The two overlap, and both usually improve with more structured interaction and enrichment."
   - question: "How do I know if my cat is lonely?"
     answer: "Loneliness usually shows up around you: following you everywhere, extra meowing when you leave or return, clinginess, and seeming flat when alone. Boredom shows up whether or not you are home. If the behavior is new or sudden, rule out illness with your vet first."
+  - question: "Can cats get lonely when you go to work?"
+    answer: "Some cats respond to a change in how much predictable contact they get. Look for a recurring departure-related pattern and discuss sudden or persistent behavior changes with your vet."
+  - question: "How should a sitter interact with a shy single cat?"
+    answer: "Ask them to follow the familiar routine and let your cat approach at their own pace. They can still check food, water, litter, and general behavior on every visit."
 draft: false
 ---
 
@@ -81,6 +85,16 @@ Part of what reads as loneliness is simply the long unbroken stretch of your abs
 **What helps:** A [pet camera with a treat dispenser](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20) lets you watch in, talk, and toss a treat from your phone, so your only cat gets a surprise mid-afternoon and you get to see whether they are actually distressed or just napping peacefully. For most owners of single cats, *seeing* the calm is half the relief.
 
 If you are away all day, our [all-day plan for keeping a cat entertained while you're at work](/blog/how-to-keep-cat-busy-while-at-work) shows how to fill the hours you are gone.
+
+## Can cats get lonely when you go to work or on vacation?
+
+Look for a pattern around departures, especially if your schedule recently changed. If you have a camera, check a few periods across the day. A cat that rests, explores, and eats as usual may be settling comfortably. Repeated pacing or calling around departures, especially when appetite or litter habits also change, is worth discussing with your vet. Keep a short record of when it happens and what your cat does once you return. [VCA guidance on recognizing signs of illness](https://vcahospitals.com/resources/conditions-cat/recognizing-signs-of-illness-in-your-cat).
+
+### What should a sitter do for a cat that misses company?
+
+Show the sitter how your cat normally asks to play or be petted. A predictable visit with familiar food and an activity your cat chooses gives the sitter a chance to see how they are doing. A shy cat may prefer the visitor to sit quietly within view and let them approach. Have the sitter check the food, water, and litter and tell you about changes in behavior or routine. [FelineVMA environmental needs guidelines](https://catvets.com/resource/aafp-isfm-environmental-needs-guidelines/).
+
+If the change started with your return to the office, try a short play session or a quiet sit together before you leave or when you get home. Give the new routine time to become familiar, and ask your vet about changes that persist or worsen.
 
 ## Should You Get a Second Cat?
 

@@ -26,6 +26,10 @@ faq:
     answer: "Fans are safe and useful, but they work differently for cats than for us. Cats barely sweat, so a fan cools them less through their skin and more by lowering the room temperature and helping evaporation from damp fur. Aim it across the room rather than directly at the cat, and pair it with a cool surface."
   - question: "What's the most worthwhile cooling purchase for a cat?"
     answer: "For most homes, a gel cooling mat and a water fountain give the best results per dollar — one provides a cool surface, the other keeps a cat drinking, which together address how cats actually manage heat. An elevated mesh bed and a quiet fan are strong additions for hotter climates."
+  - question: "Do I need to refrigerate a cat cooling mat?"
+    answer: "Check the instructions for your mat. Some are designed to work at room temperature and others require water or a specific chilling step."
+  - question: "Can I leave a cooling mat out for a cat that chews?"
+    answer: "Supervise while you see how your cat uses it. Remove the mat if they chew through it or if you find leaks, tears, or damaged seams."
 draft: false
 ---
 
@@ -46,6 +50,16 @@ A pressure-activated gel mat cools the moment your cat lies on it, with no water
 Raising a cat off the floor onto breathable mesh lets air circulate underneath, carrying heat away from all sides instead of trapping it against a cushion. Great for hotter climates and cats that run warm.
 
 **The pick:** The [Feandrea Elevated Cat Hammock Bed](https://amazon.com/dp/B0CZ9GP89V?tag=pawandsage21-20) uses breathable mesh on a sturdy frame, so your cat lounges in moving air. Pair it with a fan and the effect is noticeably cooler than any plush bed.
+
+## Which cooling mat for cats fits your home?
+
+Check what makes the mat feel cool. A gel mat, a water-fill pad, and a breathable fabric pad have different upkeep. For a gel mat, look for a sealed cover and clear care instructions. For a water-fill design, check where you fill and drain it and how the valve closes. For a fabric pad, check the laundering instructions and how long it takes to dry. Choose a size with enough flat space for your cat to lie down without the edges folding up.
+
+### Where should you put a cooling mat?
+
+Start with a shaded spot your cat already uses and leave a familiar resting surface next to it so they can move freely. Lay the mat flat on a stable surface, away from direct sun. Follow the maker’s instructions on chilling, washing, and storage. Check seams and valves for leaks, and remove a mat if your cat tears it open or begins chewing through it. If your cat ignores it, see whether they prefer the tile, a raised bed, or a different room.
+
+Keep the room cool and fresh water available. If your cat is panting heavily or becomes weak or unresponsive in the heat, move them out of the heat and seek emergency veterinary care immediately. [ASPCA hot-weather safety guidance](https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips).
 
 ## Water
 

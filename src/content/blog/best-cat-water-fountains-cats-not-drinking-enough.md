@@ -38,6 +38,10 @@ faq:
     answer: "Follow the maker's schedule. Catit, for example, says to replace its Triple Action filters each month. Change filters sooner with several pets, heavy shedding or hard water."
   - question: "How do I clean a cat water fountain?"
     answer: "Unplug it, empty it, take it apart, and wash the basin and parts with warm soapy water (or the dishwasher if the maker allows). Clean the pump with a small brush, rinse well, fit a fresh filter if due, and refill. Aim for a deep clean about once a week."
+  - question: "Is a stainless steel cat water fountain dishwasher-safe?"
+    answer: "That depends on the model and the part. Verify the instructions for the tray and reservoir, and remove the filter and electrical parts before washing them."
+  - question: "Does stainless steel on the label mean the entire fountain is steel?"
+    answer: "Check the parts list. Some fountains have a steel drinking tray over a plastic reservoir, and pumps and filter housings can use other materials."
 draft: false
 ---
 
@@ -116,6 +120,16 @@ Noise and cleaning are the two reasons fountains end up unplugged in a closet, s
 | **Best for** | Picky drinkers, spots without an outlet | Multiple cats or pets, bigger water stations |
 
 Hydration is not only a summer issue. Heated indoor air is dry in winter, and some cats move less and drink less in the cold months. Keeping water appealing year-round is the point of a good fountain. Placement matters as much as the fountain itself. Our guide on [where to put a cat water fountain](/blog/where-to-put-cat-water-fountain) covers the spots cats actually use, and [how much water a cat should drink](/blog/how-much-water-should-cat-drink-hot-weather) explains what normal looks like.
+
+## What parts of a stainless steel cat water fountain are actually steel?
+
+Check the materials list for the **drinking tray** and the **reservoir** separately. The product name can refer to either part. A steel tray over a plastic tank can still give your cat a steel drinking surface, and the part you lift to clean is easier to handle on some designs. If you want a steel basin too, look for it in the specifications or parts diagram. Check the lid, pump housing and filter holder separately for cleaning instructions.
+
+### Which fountain parts can go in the dishwasher?
+
+Look for model-specific guidance that names the parts you can machine-wash. Remove the filter and unplug the pump before cleaning. Keep the pump and any powered base out of the dishwasher and clean them according to the manual. If you have hard water, check corners and seams for mineral buildup during your regular wash, and use the descaling method the maker recommends.
+
+Set the fountain beside your cat's existing routine, with fresh water still available in a separate bowl. Water from food counts toward intake, and cats eating wet food may take fewer visible trips to the bowl. If their drinking changes suddenly or you suspect dehydration, call your veterinarian promptly. [Cornell Feline Health Center hydration guide](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration).
 
 ## What To Avoid
 

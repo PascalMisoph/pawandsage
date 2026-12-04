@@ -2,7 +2,7 @@
 title: "Can Indoor Cats Get Depressed? Signs, Causes & Fixes"
 description: "Can cats get depressed? Signs of a low indoor cat (sleeping more, hiding, eating less), what causes it, winter blues, and when to see a vet."
 pubDate: 2026-06-24
-updatedDate: 2026-11-01
+updatedDate: 2026-12-04
 category: "behavior"
 tags: ["behavior", "indoor cats", "depression", "stress", "enrichment"]
 readTime: "8 min read"
@@ -27,6 +27,10 @@ faq:
     answer: "Once a vet has ruled out illness, the core fixes are restoring routine, adding enrichment and structured play, reducing stress with calming aids and safe spaces, and rebuilding positive interaction. Most environment-driven low moods lift as the cat's days fill with things to do and a sense of security returns."
   - question: "My cat is sleeping a lot but still eating. Is that depression?"
     answer: "Usually not. Many cats sleep more in winter or as they age, and a cat who still eats, grooms, and engages with you is often just resting more. Watch for appetite loss, hiding, a poorly kept coat, or sudden changes. If you see those, or the sleeping change is sudden, see your vet."
+  - question: "Can a cat’s change in behavior be a sign of pain?"
+    answer: "Yes. Changes in appetite, grooming, movement, or social behavior can accompany illness or pain. Report new or persistent changes to your veterinarian."
+  - question: "What should I tell the vet if my cat seems depressed?"
+    answer: "Share when the change began and describe eating, drinking, litter box use, grooming, movement, and recent changes at home. A short video can help with changes that are harder to see at the clinic."
 draft: false
 ---
 
@@ -55,6 +59,16 @@ Once illness is ruled out, these are the patterns that point to an environmental
 - **Changes in vocalization**, unusually quiet, or unusually mournful.
 
 One of these alone may mean little. Several together, especially after a change in the household, are worth acting on.
+
+## What should you track if you notice signs of depression in your cat?
+
+Start with changes from your cat’s usual routine. If a cat normally greets you for dinner and suddenly stays under the bed, note when the change started and how much of the meal they ate. Keep a short log of eating, drinking, litter box use, grooming, movement, and what happens when you invite them to play. A short video of an unusual gait or a change in their willingness to jump can help your veterinarian see what happens at home. [VCA guidance on recognizing signs of illness](https://vcahospitals.com/resources/conditions-cat/recognizing-signs-of-illness-in-your-cat).
+
+### What will the vet want to know?
+
+Bring the log and mention any changes at home, such as a move, a visitor, a new animal, a loss, or a shift in work hours. Tell the clinic about medications and changes in food or litter. Depending on the symptoms, the veterinarian may want to check for pain or illness before discussing a behavior plan. Call promptly for a marked change in appetite or activity, and seek immediate care if your cat strains and produces little or no urine. [Cornell Feline Health Center urinary tract guidance](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease).
+
+Once your veterinarian has advised you, make enrichment changes one at a time. A short record of whether your cat comes out for familiar activities can help you and your vet decide what to try next.
 
 ## What Actually Causes It
 

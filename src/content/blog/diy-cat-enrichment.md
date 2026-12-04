@@ -3,7 +3,7 @@ title: "DIY Cat Enrichment: 15 Toys & Games From Stuff You Already Have"
 seoTitle: "DIY Cat Enrichment: 15 Toys & Games From Household Stuff"
 description: "Fifteen DIY cat toys and enrichment games you can make from boxes, paper, and kitchen items, plus the few low-cost upgrades worth buying when DIY runs out."
 pubDate: 2026-05-29
-updatedDate: 2026-05-29
+updatedDate: 2026-12-04
 category: "enrichment"
 tags: ["enrichment", "diy", "indoor cats", "play", "budget"]
 readTime: "7 min read"
@@ -26,6 +26,8 @@ faq:
     answer: "Most are, with two rules: supervise anything with string, ribbon, or small parts that could be swallowed, and remove a toy once it starts breaking apart. Cut the handles on paper bags so they cannot loop around a neck."
   - question: "How do I make a cat toy with things at home?"
     answer: "Start simple: cut a few holes in a box and drop a ball inside, hide treats in a muffin tin, or fold treats into a toilet paper roll with the ends tucked in. Foraging and hiding games beat anything store-bought for engagement per dollar."
+  - question: "Which homemade cat toys can I leave out when I’m working?"
+    answer: "A sturdy open box with loose tape and staples removed can work once you know your cat uses it without chewing it. Put away loose strings and small parts when you cannot supervise."
 draft: false
 ---
 
@@ -84,6 +86,16 @@ To make any of the homemade toys above more enticing, especially for fussy cats,
 ## A Note on Safety
 
 DIY is brilliant, but supervise anything involving string, ribbon, rubber bands, or small swallowable parts, and throw a toy out the moment it starts shedding pieces. When in doubt, keep the string toys for interactive play only.
+
+## Which DIY cat toys are safe to leave out?
+
+Choose a sturdy, simple object your cat has already used under supervision. An open cardboard box with the staples and loose tape removed is a good starting point. Leave it on the floor with an easy way out. For a batting toy, choose something larger than your cat can swallow, with no loose pieces. Check it after a play session and take it away if your cat has started to tear or chew it apart.
+
+Save small caps and corks, fabric with loose threads, homemade wands, and toys with removable parts for play together. Store them in a closed cupboard afterward. If your cat swallows string or another part, call your veterinarian. [Cornell guidance on household hazards](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/beware-holiday-hazards).
+
+### How do you make a quick toy with just cardboard?
+
+Set an empty, low-sided shipping box on the floor. Remove staples and tape, smooth any rough edges, and put a sturdy ball inside that is too large for your cat to swallow. Roll the ball against a wall of the box so your cat can see and hear it. Let them bat it out or hop in to explore. End the game if they start peeling off or eating the cardboard.
 
 ## Where DIY Runs Out
 

@@ -3,7 +3,7 @@ title: "How to Get Rid of Litter Box Smell (Without Scents Cats Hate)"
 seoTitle: "How to Get Rid of Litter Box Smell (Cat-Safe Ways)"
 description: "How to get rid of litter box smell: scoop daily, change litter on schedule, use unscented clumping litter, and skip air fresheners and scents cats dislike."
 pubDate: 2026-11-18T16:00:00Z
-updatedDate: 2026-11-18T16:00:00Z
+updatedDate: 2026-12-04
 category: "new-cat"
 tags: ["litter box smell", "cat litter odor", "how to get rid of cat litter smell", "litter box odor control"]
 readTime: "3 min read"
@@ -29,6 +29,8 @@ faq:
     answer: "Many cats dislike scented products near the box (ASPCA, AAFP/ISFM-based guide), and VCA lists several essential oils as poisonous to cats. Keep fragrance away from the box."
   - question: "Does a covered litter box reduce smell?"
     answer: "For people, yes, but Cornell notes covers hold odors in from the cat's point of view, which can lead to avoidance."
+  - question: "Why does a clean litter box still smell like urine?"
+    answer: "Check the pan’s seams and scratches, the floor and walls around it, and any mat or waste container. Urine outside the pan can keep the area smelling after the litter has been changed."
 draft: false
 ---
 **Quick answer:** Odor control is mostly **cleaning frequency**: scoop at least daily, wash the box and replace the litter on schedule, and use an **unscented clumping litter**. Don't mask it with perfumes, sprays or essential oils, which cats may avoid and some of which are toxic to cats.
@@ -52,6 +54,16 @@ Clumping litter lets you remove urine fully when you scoop. Most cats prefer **u
 - **Litter deodorizers:** many cats dislike them (AAFP/ISFM-based guide).
 - **Essential oil diffusers or sprays near the box:** VCA Animal Hospitals lists several essential oils as poisonous to cats; see our [tea tree oil](/blog/is-tea-tree-oil-safe-for-cats) and [peppermint oil](/blog/is-peppermint-oil-safe-for-cats) guides.
 - **Covers to trap the smell:** Cornell notes covers hold odors in for the cat.
+
+## Why does the litter box still smell after you scoop?
+
+If you can still smell urine right after scooping, check beneath the box, the back wall, the litter mat, and any joint between a pan and a high-sided rim. Lift the box and mat separately to locate the source. Clean any urine on surrounding surfaces with a pet urine enzyme cleaner compatible with that surface. Follow the label for contact time and keep your cat away until the area is ready for use. For the pan itself, stick to the mild washing routine above and rinse thoroughly. [ASPCA litter box guidance](https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/litter-box-problems).
+
+### What helps with litter box odor control in a small apartment?
+
+Choose a quiet place with ordinary airflow and enough room to take the entire pan out for cleaning. Avoid shutting the box inside an unventilated closet just to contain the smell. Keep scooped waste in a closed container and check the lid and bin for residue when the surrounding litter area smells clean. If you use a mat, pick one you can lift and rinse without spilling trapped litter back into the room.
+
+After a full wash, let the empty pan dry and smell it before refilling. If the odor lingers and the base has deep scratches or seams you can no longer clean, consider swapping the pan for a similar shape your cat already uses.
 
 ## When the smell itself is a clue
 
