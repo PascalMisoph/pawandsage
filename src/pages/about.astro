@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE_TAGLINE } from '../lib/site';
 import { buildAboutPageSchema } from '../lib/schema';
 
 const breadcrumbs = [
@@ -25,6 +26,7 @@ const schema = buildAboutPageSchema(
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'About' }]} />
       <span class="eyebrow">About</span>
       <h1>Why Paw &amp; Sage exists.</h1>
+      <p class="lede">{SITE_TAGLINE}</p>
     </div>
   </section>
 

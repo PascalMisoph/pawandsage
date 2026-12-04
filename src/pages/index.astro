@@ -7,7 +7,7 @@ import { getBlogPosts } from '../lib/posts';
 import { pillars } from '../lib/pillars';
 import { resolveSeasonal } from '../lib/seasonal';
 import responsiveImageManifest from '../generated/responsive-image-manifest.json';
-import { ORGANIZATION_REFERENCE, PERSON, SITE_URL } from '../lib/site';
+import { ORGANIZATION_REFERENCE, PERSON, SITE_TAGLINE, SITE_URL } from '../lib/site';
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 
 const allPosts = await getBlogPosts(({ data }) => !data.draft);
@@ -94,7 +94,7 @@ const schema = [
 
 <BaseLayout
   title="Cat Behavior, Enrichment & New Cat Care"
-  description="Practical guidance on cat behavior, indoor enrichment, and new cat care for people who want a calmer home and a better-read cat."
+  description={`Practical guides to cat behavior, indoor enrichment, and new cat care for a calmer home. ${SITE_TAGLINE}`}
   image="/home-header-premium-wide.png"
   breadcrumbs={[{ name: 'Home', path: '/' }]}
   schema={schema}
@@ -118,9 +118,7 @@ const schema = [
         <h1 class="hero-title">
           Understand the cat <span class="italic">in your home.</span>
         </h1>
-        <p class="hero-tagline">
-          Calm, considered writing on cat behavior, indoor enrichment, and the small daily decisions that make life better for the cat and the human.
-        </p>
+        <p class="hero-tagline">{SITE_TAGLINE}</p>
         <div class="hero-actions">
           <a href="/blog" class="btn btn-primary">Read the journal</a>
           <a href="/start-here" class="btn btn-outline">New here? Start here</a>

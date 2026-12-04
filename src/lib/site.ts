@@ -1,5 +1,6 @@
 export const SITE_URL = 'https://www.pawandsage.com';
 export const SITE_NAME = 'Paw & Sage';
+export const SITE_TAGLINE = 'Less guessing. Better decisions for your cat.';
 export const SITE_DESCRIPTION =
   'A calm, considered guide to understanding the cat in your home.';
 export const SITE_LANGUAGE = 'en-US';
