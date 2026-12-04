@@ -51,6 +51,8 @@ Fast eating can contribute to regurgitation, food fixation, and restless behavio
 
 **What helps:** Make the meal slower and more interesting without making it impossible. Start with a simple feeder before moving to harder puzzles.
 
+If you want to slow down dinner with a dish your cat can eat from directly, compare our [slow feeder bowls for cats](/blog/best-slow-feeder-cat-bowls).
+
 ## What Puzzle Feeders Actually Do
 
 A puzzle feeder is a foraging tool.

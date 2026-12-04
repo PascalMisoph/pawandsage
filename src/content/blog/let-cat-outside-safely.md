@@ -36,6 +36,8 @@ Letting a cat roam unsupervised is the riskiest option, and it is worth being cl
 
 None of this means your cat has to stay sealed inside all summer. It means the outdoors is best enjoyed on a leash, in an enclosure, or under supervision — access with a safety net.
 
+If you want a way to locate a cat that slips out, our [GPS cat tracker guide](/blog/best-gps-cat-trackers) compares collar fit, coverage, and subscriptions.
+
 ## Option 1: Harness and Leash Walks
 
 For many cats, a harness opens up the whole garden safely. Done right, leash time becomes a highlight of their day.

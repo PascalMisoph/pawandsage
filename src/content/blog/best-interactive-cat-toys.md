@@ -55,6 +55,8 @@ This style of wand toy works especially well because it lets you mimic quick dir
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
+For more feather, ribbon, and wire teasers, see our [cat wand toy guide](/blog/best-cat-wand-toys).
+
 ## 2. [Cat Dancer Original](https://amazon.com/dp/B0006N9I68?tag=pawandsage21-20) — Best Budget Pick
 
 This toy costs about $4. It's a wire with rolled cardboard at the end. It is also, somewhat absurdly, one of the cat toys that most reliably gets a response.
