@@ -1,9 +1,9 @@
 ---
-title: "Can Cats Eat Scrambled Eggs? Cooked vs Raw, Explained"
-seoTitle: "Can Cats Eat Scrambled Eggs? Yes, Plain and Fully Cooked"
-description: "Yes, cats can have a small bite of plain, fully cooked scrambled egg. See VCA and ASPCA guidance on why to skip raw eggs, onion, garlic, milk, and butter."
+title: "Can Cats Eat Scrambled Eggs? Yes, Plain and Fully Cooked"
+seoTitle: "Can Cats Eat Scrambled Eggs? Yes, If Plain and Cooked"
+description: "Can cats eat scrambled eggs? Yes — a small bite of plain, fully cooked egg is fine. Skip raw eggs, onion, garlic, milk, and butter (VCA, ASPCA)."
 pubDate: 2026-11-18T16:00:00Z
-updatedDate: 2026-11-18T16:00:00Z
+updatedDate: 2026-12-04
 category: "health-safety"
 tags: ["can cats eat scrambled eggs?", "human foods for cats", "cat treats", "aspca people foods"]
 readTime: "3 min read"

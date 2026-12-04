@@ -1,8 +1,9 @@
 ---
-title: "Best Puzzle Feeders for Cats Who Eat Too Fast ({year} Picks)"
-description: "If your cat inhales meals, a puzzle feeder can slow eating and add daily enrichment. These are the best starter, flat, digging, and challenge feeders."
+title: "Best Puzzle Feeders and Slow Feeders for Cats (2026)"
+seoTitle: "Best Cat Puzzle Feeders & Slow Feeders (2026)"
+description: "If your cat inhales meals, a cat puzzle feeder or slow feeder can pace eating and add daily enrichment. Starter, flat, digging, and challenge picks."
 pubDate: 2026-05-04
-updatedDate: 2026-05-04
+updatedDate: 2026-12-04
 category: "enrichment"
 tags: ["enrichment", "feeding", "puzzle feeders", "indoor cats", "product picks"]
 readTime: "7 min read"
@@ -35,6 +36,8 @@ Or she finishes the bowl in under a minute, then spends the next hour staring at
 This is one of the most common indoor cat problems. The bowl is convenient for humans, but it removes almost all of the movement, searching, and problem solving that feeding can provide.
 
 That is where puzzle feeders help.
+
+A slow feeder can help pace meals by making each bite take a little more work.
 
 ## Why Cats Eat Too Fast
 
