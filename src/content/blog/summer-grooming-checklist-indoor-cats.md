@@ -36,7 +36,7 @@ Loose coat, mats, sharp claws, litter dust, and travel messes all become more an
 
 Short-haired cats may only need a few quick passes. Long-haired cats need more frequent checks around the armpits, chest, belly, and rear legs, where mats build quietly.
 
-Brush in short sessions. Stop while your cat is still relaxed.
+Brush in short sessions. Stop while your cat is still relaxed. Not sure which brush fits your cat's coat? See [best cat brushes for shedding](/blog/best-cat-brushes-for-shedding).
 
 For shedding specifics, read [why cats shed so much in summer](/blog/cat-shedding-summer).
 

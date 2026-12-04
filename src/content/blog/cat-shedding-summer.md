@@ -46,7 +46,7 @@ In long-haired cats it also means matting. A mat is not just unsightly — it pu
 
 You do not need a grooming station or an hour a day. You need the right tool and a steady habit.
 
-**1. Match the tool to the coat.** A deshedding tool reaches the loose undercoat that a regular brush glides over. For a short-haired cat, a [FURminator deShedding tool for short hair](https://amazon.com/dp/B07MZD3ZVF?tag=pawandsage21-20) lifts out the undercoat with a few gentle passes. For a long-haired cat, the [long-hair version](https://amazon.com/dp/B07MZDGF5M?tag=pawandsage21-20) is built to get through the topcoat without dragging. Used a couple of times a week, these remove the bulk of what your cat would otherwise swallow.
+**1. Match the tool to the coat.** A deshedding tool reaches the loose undercoat that a regular brush glides over. For a short-haired cat, a [FURminator deShedding tool for short hair](https://amazon.com/dp/B07MZD3ZVF?tag=pawandsage21-20) lifts out the undercoat with a few gentle passes. For a long-haired cat, the [long-hair version](https://amazon.com/dp/B07MZDGF5M?tag=pawandsage21-20) is built to get through the topcoat without dragging. Used a couple of times a week, these remove the bulk of what your cat would otherwise swallow. For slicker brushes, combs and gentler rubber brushes by coat type, see [best cat brushes for shedding](/blog/best-cat-brushes-for-shedding).
 
 **2. Go with the grain, gently.** Always brush in the direction the fur lies, and lighten your pressure over bony areas and the belly. Deshedding tools work best on a dry, tangle-free coat, so for long-haired cats, work out any small knots with your fingers or a wide comb first.
 

@@ -46,6 +46,8 @@ Our [best cat harness guide](/blog/best-cat-harness) compares vest, wrap and H-s
 
 **Train in stages, indoors first.** Let your cat wear the harness around the house with no leash, paired with treats, until they are completely relaxed in it — this can take days, and that is fine. Then attach the leash indoors. Only once both feel normal do you step outside, starting with a quiet, enclosed area.
 
+If your cat won't walk on a leash, a harness-tethered ride in a [cat backpack](/blog/best-cat-backpacks) or a [cat stroller](/blog/best-cat-strollers) still gives fresh air and new smells.
+
 **Let the cat lead.** A cat walk is nothing like a dog walk. Your cat sets the pace and direction, sniffing and pausing; you simply prevent them going somewhere unsafe. Never drag a cat on a leash.
 
 ## Option 2: A Catio or Enclosed Space

@@ -58,7 +58,7 @@ Plastic bowls hold odors and can taint the taste; narrow bowls cause "whisker fa
 
 ## 5. Lean on Wet Food
 
-Wet food is roughly 70 to 80 percent water, so feeding more of it is the easiest hydration win there is — your cat drinks without knowing it. In a heatwave, shifting the balance toward wet meals does a lot of quiet work. Our guide on [puzzle feeders for wet vs dry food](/blog/cat-puzzle-feeder-wet-food) covers how to serve it well.
+Wet food is roughly 70 to 80 percent water, so feeding more of it is the easiest hydration win there is — your cat drinks without knowing it. In a heatwave, shifting the balance toward wet meals does a lot of quiet work. Our guide on [puzzle feeders for wet vs dry food](/blog/cat-puzzle-feeder-wet-food) covers how to serve it well, and [best wet cat food](/blog/best-wet-cat-food) explains how to pick a complete and balanced one.
 
 ## 6. Add Water to Meals
 
