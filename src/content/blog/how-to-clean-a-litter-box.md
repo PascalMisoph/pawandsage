@@ -62,6 +62,6 @@ Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must
 
 ## Make it easier
 
-Clumping, unscented litter makes daily scooping faster and is what most cats prefer (Cornell; AAFP/ISFM-based guide). See the [best cat litter guide](/blog/best-cat-litter). Automatic boxes have their own routine: [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4).
+Clumping, unscented litter makes daily scooping faster and is what most cats prefer (Cornell; AAFP/ISFM-based guide). See the [best cat litter guide](/blog/best-cat-litter). Automatic boxes have their own routine: [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4). A disposal pail next to the box makes daily scooping one step; see our [Litter Genie review](/blog/litter-genie-review).
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources and does not replace an exam by your veterinarian.*

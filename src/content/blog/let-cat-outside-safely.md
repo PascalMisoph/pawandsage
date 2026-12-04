@@ -50,7 +50,7 @@ For many cats, a harness opens up the whole garden safely. Done right, leash tim
 
 A "catio" — an enclosed patio, balcony, or window box — gives a cat unsupervised fresh air with zero escape or predator risk. They range from a simple mesh-covered balcony to elaborate garden structures, and you can buy kits or build your own.
 
-If you have a garden, cat-proof fencing or netting that curves inward at the top can turn the whole yard into a safe zone. Either way, an enclosure lets a cat lounge in the sun, watch the world, and breathe outdoor air on their own schedule.
+If you have a garden, cat-proof fencing or netting that curves inward at the top can turn the whole yard into a safe zone. Either way, an enclosure lets a cat lounge in the sun, watch the world, and breathe outdoor air on their own schedule. To let your cat come and go from the house into the enclosure, see our guide to [cat doors for sliding glass doors](/blog/best-cat-door-sliding-glass-door).
 
 ## Option 3: Supervised Garden Time
 

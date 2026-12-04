@@ -40,7 +40,7 @@ draft: false
 3. **Use enough boxes.** One per cat plus one (Cornell). An overloaded box smells faster.
 4. **Clean accidents with an enzymatic cleaner** (ASPCA). Cornell says odors must be neutralized, not just deodorized.
 
-See our step-by-step [how to clean a litter box](/blog/how-to-clean-a-litter-box).
+See our step-by-step [how to clean a litter box](/blog/how-to-clean-a-litter-box). To keep scooped clumps sealed until trash day, see our [Litter Genie review](/blog/litter-genie-review).
 
 ## The litter makes a big difference
 

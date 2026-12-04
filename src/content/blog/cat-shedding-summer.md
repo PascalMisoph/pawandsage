@@ -40,7 +40,7 @@ Indoor cats blur this rhythm, because artificial light and climate control keep 
 
 When a cat sheds and you are not capturing the loose fur, it goes one of two places: into the environment, or into your cat. Cats groom by licking, which means they swallow a large share of what they shed. In summer that adds up to more hairballs, more vomiting, and occasionally a real digestive blockage.
 
-In long-haired cats it also means matting. A mat is not just unsightly — it pulls on the skin, traps heat and moisture against the body, and can hide skin problems until they are serious. Brushing is how you intercept the fur before it becomes a hairball or a mat.
+In long-haired cats it also means matting. A mat is not just unsightly — it pulls on the skin, traps heat and moisture against the body, and can hide skin problems until they are serious. Brushing is how you intercept the fur before it becomes a hairball or a mat. If hairballs are already a regular thing, talk to your vet and see our [hairball remedy guide](/blog/best-hairball-remedies-for-cats).
 
 ## The Routine That Actually Works
 
