@@ -70,7 +70,7 @@ Whichever route you choose, the season adds a few rules:
 - **Mind the pavement.** Sun-baked stone and asphalt can burn paw pads; if it is too hot for your hand, it is too hot for their feet.
 - **Keep water and shade available**, and watch for [signs of overheating](/blog/heatstroke-in-cats).
 - **Stay current on parasite prevention** — outdoor access means more exposure to fleas and ticks. See [how to get rid of fleas on cats](/blog/get-rid-of-fleas-on-cats).
-- **Make sure they're microchipped** and, ideally, wearing a quick-release collar with ID.
+- **Make sure they're microchipped** and, ideally, wearing a [quick-release collar](/blog/best-breakaway-cat-collars) with ID.
 
 ## Bringing the Outside In
 
