@@ -60,6 +60,8 @@ Normal shedding leaves healthy skin underneath. Call your vet if you see bald pa
 
 Grooming is a chance to notice changes early. It is not a replacement for diagnosis.
 
+If a bath is ever needed, our [cat shampoo guide](/blog/best-cat-shampoo) covers which products are labeled for cats.
+
 ## 5. Support the Coat From the Inside
 
 Hydration and diet matter. Wet food, clean water stations, and a cooler room all support normal summer comfort. If your cat is a reluctant drinker, start with [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).

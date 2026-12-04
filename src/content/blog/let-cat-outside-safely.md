@@ -42,6 +42,8 @@ For many cats, a harness opens up the whole garden safely. Done right, leash tim
 
 **Get the right gear.** A flimsy harness a cat can back out of is worse than none, because a spooked cat that escapes a harness outdoors can bolt and vanish. An [escape-proof cat harness and leash set](https://amazon.com/dp/B07SC7WFQN?tag=pawandsage21-20) with multiple adjustment points and a snug, vest-style fit is the safe choice.
 
+Our [best cat harness guide](/blog/best-cat-harness) compares vest, wrap and H-style harnesses and how to fit them.
+
 **Train in stages, indoors first.** Let your cat wear the harness around the house with no leash, paired with treats, until they are completely relaxed in it — this can take days, and that is fine. Then attach the leash indoors. Only once both feel normal do you step outside, starting with a quiet, enclosed area.
 
 **Let the cat lead.** A cat walk is nothing like a dog walk. Your cat sets the pace and direction, sniffing and pausing; you simply prevent them going somewhere unsafe. Never drag a cat on a leash.
@@ -51,6 +53,8 @@ For many cats, a harness opens up the whole garden safely. Done right, leash tim
 A "catio" — an enclosed patio, balcony, or window box — gives a cat unsupervised fresh air with zero escape or predator risk. They range from a simple mesh-covered balcony to elaborate garden structures, and you can buy kits or build your own.
 
 If you have a garden, cat-proof fencing or netting that curves inward at the top can turn the whole yard into a safe zone. Either way, an enclosure lets a cat lounge in the sun, watch the world, and breathe outdoor air on their own schedule. To let your cat come and go from the house into the enclosure, see our guide to [cat doors for sliding glass doors](/blog/best-cat-door-sliding-glass-door).
+
+For kits, window boxes and DIY build tips, see our [catio and outdoor cat enclosure guide](/blog/best-catio-outdoor-cat-enclosures).
 
 ## Option 3: Supervised Garden Time
 

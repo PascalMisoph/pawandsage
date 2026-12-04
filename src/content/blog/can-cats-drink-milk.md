@@ -52,6 +52,8 @@ WSAVA also counts milk toward your cat's treat calories: about **27 calories in 
 
 If you are caring for an orphaned or very young kitten, call your veterinarian for advice on a kitten milk replacer and a feeding plan; see our [new kitten checklist](/blog/new-kitten-checklist) for first-week basics.
 
+Our [kitten milk replacement guide](/blog/kitten-milk-replacement) explains how to choose a formula and when a kitten needs a vet right away.
+
 ## What to offer instead
 
 Fresh, clean water. If you are worried your cat does not drink enough, ask your veterinarian.

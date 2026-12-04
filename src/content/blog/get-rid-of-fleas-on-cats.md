@@ -47,6 +47,8 @@ This is the heart of it, and the part to get right. **Modern vet-recommended fle
 
 Be skeptical of cheap "natural" spot-ons and ultrasonic flea collars — many are ineffective at best, and some essential-oil products are themselves toxic to cats.
 
+If a bath is part of your cleanup, our [cat shampoo guide](/blog/best-cat-shampoo) covers which flea shampoos are labeled for cats.
+
 ### 2. Comb daily to clear the live fleas
 
 While the preventative does its work, a [flea comb](https://amazon.com/dp/B0002RJM7I?tag=pawandsage21-20) gives immediate relief and lets you track progress. Comb over a bowl of soapy water and dunk what you catch — fleas can jump back out of plain water. Daily combing also removes flea dirt that would otherwise irritate the skin. It is the gentlest tool there is, which makes it ideal for kittens too young for chemical treatments, under vet guidance.
