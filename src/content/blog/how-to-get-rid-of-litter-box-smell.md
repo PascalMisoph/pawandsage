@@ -33,7 +33,16 @@ faq:
     answer: "Check the pan’s seams and scratches, the floor and walls around it, and any mat or waste container. Urine outside the pan can keep the area smelling after the litter has been changed."
 draft: false
 ---
+
+*Updated December 2026*
+
 **Quick answer:** Odor control is mostly **cleaning frequency**: scoop at least daily, wash the box and replace the litter on schedule, and use an **unscented clumping litter**. Don't mask it with perfumes, sprays or essential oils, which cats may avoid and some of which are toxic to cats.
+
+## Quick answer by situation
+
+- **Smells again right after scooping.** Check under the pan, around seams and on the wall for missed urine.
+- **Several cats share one box.** Add boxes in separate accessible locations.
+- **New odor plus a change in urine volume or litter habits.** Call your vet.
 
 ## What actually removes the smell
 

@@ -9,6 +9,12 @@ readTime: "8 min read"
 heroImage: "/blog/indoor-cat-depression-hero.png"
 heroAlt: "A subdued cat lying low and still on a windowsill in muted afternoon light, looking out quietly."
 sources:
+  - title: "Indoor cats position statement"
+    url: "https://catvets.com/news/2025-indoor-cats-position-statement/"
+    publisher: "FelineVMA"
+  - title: "Feline anorexia"
+    url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia"
+    publisher: "Cornell Feline Health Center"
   - title: "Common Cat Behavior Issues"
     url: "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues"
     publisher: "ASPCA"
@@ -34,11 +40,21 @@ faq:
 draft: false
 ---
 
+*Updated December 2026*
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
+
 Your cat used to greet you at the door, patrol the windows, and pester you at dinner. Lately they mostly sleep, tucked in the same spot, uninterested in the toys and the food and you. Something feels off, and "depressed" is the word that comes to mind.
 
 It is a fair word to reach for. Cats do not experience clinical depression the way people do, but they absolutely can become **withdrawn, flat, and low** in response to their circumstances, boredom, stress, loss, or a big change in their world. For an indoor cat, whose entire environment is the few rooms you provide, the quality of that environment has an outsized effect on mood. A life with nothing to hunt, watch, or solve can dim a cat the same way a grey month can dim a person.
 
 The important caveat first, then the signs, the causes, and what actually helps.
+
+## Quick answer by situation
+
+- **Sudden withdrawal or a change in eating or litter habits.** Call your vet before changing the setup.
+- **Vet has ruled out illness and a recent move disrupted the routine.** Restore predictable meals and provide a quiet retreat.
+- **Cat is well but has little to do.** Try a short, low-pressure play session and track whether your cat engages.
 
 ## Rule Out Illness First, Always
 
@@ -93,17 +109,32 @@ A flat cat needs reasons to re-engage, gently at first. The goal is to rebuild t
 
 **What helps:** A window with a view is one of the kindest first steps, passive, low-demand stimulation a low cat can take in without effort. A [cat window perch](https://amazon.com/dp/B07MH7WTSN?tag=pawandsage21-20) gives them a comfortable front-row seat to the outside world, and a tray of [cat grass](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20) nearby offers a gentle, safe sensory activity to re-engage with. For the wider menu, see [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
 
+**Who should skip it:** Your cat has trouble jumping or you cannot mount the perch securely. Skip the grass if your vet has asked you to avoid diet extras.
+
 ## Rekindle Play Gently
 
 A depressed cat will not leap into a vigorous hunt on day one. Start small and low-pressure: brief sessions with a toy that triggers the hunting instinct, ending in an easy catch so your cat *wins* and rediscovers that play feels good.
 
 **What helps:** A wand toy like the [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is the most reliable trigger for re-engaging a flat cat, because its prey-like movement reaches the instinct even when motivation is low. Keep sessions short and let your cat succeed. If they stay uninterested in all play, [why your cat won't play with toys](/blog/cat-wont-play-with-toys) covers what else might be in the way.
 
+**Who should skip it:** Your cat chews or swallows feathers or strings, or you cannot supervise play.
+
 ## Lower the Stress
 
 If change or conflict is behind the low mood, reducing the underlying stress is part of the cure. Calming aids and secure spaces help a cat feel safe enough to come back out.
 
 **What helps:** A [Feliway diffuser](https://amazon.com/dp/B01AVIIFRA?tag=pawandsage21-20) releases a synthetic version of the facial pheromone cats use to mark a space as safe, which can take the edge off stress during a transition or conflict. Pair it with safe high perches and quiet retreats so your cat always has a secure place to be.
+
+**Who should skip it:** You are still investigating a new behavior change or have no suitable outlet.
+
+## Total cost of ownership for optional gear
+
+The diffuser example assumes continuous use in one outlet, with 14 or 40 vials and two or six kits including a vial. [Feliway recommends replacing each vial every four weeks and the plug-in every six months](https://us.feliway.com/pages/faq?q=feliway+electric+diffuser). Grass costs depend on how often you resow.
+
+| Product | Upfront and recurring costs | 1 year | 3 years |
+|---|---|---:|---:|
+| [Feliway Classic](https://amazon.com/dp/B01AVIIFRA?tag=pawandsage21-20) | $24.99 per kit + $21.99 per refill ([Feliway](https://us.feliway.com/collections/all), price checked Dec 4, 2026) | $313.86 | $897.60 |
+| [Cat grass](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20) | $14.90 upfront (Amazon Creators API, price checked Dec 4, 2026). Add [seed and growing-medium refills](https://thecatladies.com/collections/refills-1) when you sow again. | check current price | check current price |
 
 ## Do Cats Get the Winter Blues?
 

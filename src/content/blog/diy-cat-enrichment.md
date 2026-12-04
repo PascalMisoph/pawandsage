@@ -31,11 +31,21 @@ faq:
 draft: false
 ---
 
+*Updated December 2026*
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
+
 Every cat owner learns the same lesson eventually: you buy the toy, and your cat plays with the box it came in.
 
 That is not your cat being ungrateful. It is your cat telling you exactly what enrichment actually is. Cats do not care what something cost. They care whether it offers novelty, a place to hide, a texture to shred, or food they have to work for. Almost all of that, you already have at home.
 
 Here are 15 DIY enrichment ideas, grouped by what they tap into.
+
+## Quick answer by situation
+
+- **Kibble disappears fast.** Scatter part of the usual ration or start with an uncovered muffin tin.
+- **Cat hides when the house gets busy.** Put a plain cardboard box in a quiet spot with a clear exit.
+- **Cat likes to chase.** Try a supervised cardboard toy and put it away if it starts coming apart.
 
 ## Foraging & Food Games
 
@@ -52,6 +62,8 @@ Making your cat work for food is the highest-impact enrichment there is, and it 
 **5. The frozen lick.** Smear a little wet food or plain plumped tuna water into a shallow dish and freeze it. A long-lasting, low-mess treat for a hot afternoon.
 
 If you want foraging that survives an enthusiastic cat and lasts longer than a paper roll, a purpose-built digger like the [Catit Senses 2.0 Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) is the natural next step up from DIY.
+
+**Who should skip it:** Your cat needs food in a shallow dish or is still learning a basic puzzle.
 
 ## Boxes, Bags & Hideouts
 
@@ -83,6 +95,8 @@ For the chase instinct, you need things that roll, skitter, and are easy to bat.
 
 To make any of the homemade toys above more enticing, especially for fussy cats, a sprinkle of [catnip or silvervine](https://amazon.com/dp/B01G3IBQIC?tag=pawandsage21-20) can be the difference between ignored and irresistible.
 
+**Who should skip it:** Your cat ignores scent toys or tries to eat the loose plant material.
+
 ## A Note on Safety
 
 DIY is brilliant, but supervise anything involving string, ribbon, rubber bands, or small swallowable parts, and throw a toy out the moment it starts shedding pieces. When in doubt, keep the string toys for interactive play only.
@@ -103,6 +117,17 @@ Homemade enrichment covers novelty and foraging beautifully, and for most cats i
 
 A simple [cat grass growing kit](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20) gives indoor cats safe greens to nibble and a living thing to investigate, which is hard to fake with household items.
 
+**Who should skip it:** You cannot keep the planter free of mold or your vet has asked you to avoid extras.
+
 For the rest, pair your DIY setup with a couple of well-chosen basics. Our [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) guide shows how the homemade and store-bought pieces fit together, and the [best puzzle feeders](/blog/best-puzzle-feeders-cats) roundup covers foraging that outlasts a toilet roll.
 
 *Curious which of these your cat actually engages with most? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play and enrichment so you can double down on what works.*
+
+## Total cost of ownership for optional gear
+
+The herb example assumes one jar per quarter. Grass costs depend on how often you resow.
+
+| Product | Upfront and recurring costs | 1 year | 3 years |
+|---|---|---:|---:|
+| [From The Field catnip and silver vine blend](https://amazon.com/dp/B01G3IBQIC?tag=pawandsage21-20) | $8.99 per 2 oz jar (Amazon Creators API, price checked Dec 4, 2026) | $35.96 | $107.88 |
+| [Cat grass growing kit](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20) | $14.90 upfront (Amazon Creators API, price checked Dec 4, 2026). Add [seed and growing-medium refills](https://thecatladies.com/collections/refills-1) when you sow again. | check current price | check current price |

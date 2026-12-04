@@ -9,6 +9,12 @@ readTime: "8 min read"
 heroImage: "/blog/do-single-cats-get-lonely-hero.png"
 heroAlt: "A single cat sitting alone by a window in a calm apartment, looking out into soft afternoon light."
 sources:
+  - title: "Catit Senses Digger"
+    url: "https://www.catit.com/products/toys/senses-digger/"
+    publisher: "Catit"
+  - title: "AAFP intercat tension guidelines"
+    url: "https://catvets.com/resource/2024-intercat-tension-guidelines/"
+    publisher: "FelineVMA"
   - title: "Feline Environmental Needs and Enrichment"
     url: "https://www.mspca.org/pet_resources/feline-enrichment/"
     publisher: "MSPCA-Angell"
@@ -34,11 +40,21 @@ faq:
 draft: false
 ---
 
+*Updated December 2026*
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
+
 Every owner of an only cat has had the thought, usually while heading out the door: *Is my cat lonely in here all day by themselves?* It is a kind worry, and it sends a lot of people straight to the question of whether to adopt a second cat.
 
 Before you do, it is worth knowing what the research and the behaviorists actually say, because the popular picture, that cats pine for feline company, is mostly wrong. Cats descend from a largely solitary ancestor. They are not pack animals, and many cats are genuinely content as the only cat in the home. What an only cat needs is not necessarily *another cat*. It is enough interaction, stimulation, and outlets to feel engaged. Loneliness in cats is far more often a stand-in for boredom and under-stimulation than a literal need for a companion.
 
 So the real question is not "is my cat lonely?" but "is my cat *engaged*?" Here is how to tell, and how to build a one-cat home where a single cat thrives.
+
+## Quick answer by situation
+
+- **Your cat settles after you leave.** Keep predictable play and feeding routines.
+- **Your cat calls or paces when you leave.** Record what happens and how long it lasts. Bring persistent changes to your vet.
+- **You are considering a second cat.** Check whether your current cat has previously sought feline company and whether you can provide separate resources.
 
 ## Loneliness or Boredom? Read the Signs
 
@@ -47,6 +63,8 @@ The two look similar, but they point at different fixes.
 **Boredom** shows up whether or not you are home: restlessness, destructive behavior, over-grooming, eating too fast, waking you at night. It is a stimulation problem.
 
 **Loneliness** tends to be tied specifically to *you*: clinginess, following you room to room, vocalizing when you leave or arrive, and seeming flat when you are gone. It is an interaction problem.
+
+Track when the behavior starts, what else changes around that time and whether your cat settles. A pattern tied to departures gives your vet or behavior professional more context.
 
 **Signs your cat may be lonely:**
 
@@ -72,11 +90,15 @@ A one-cat home has no second cat to wrestle and chase, so the self-play layer ma
 
 **What helps:** An automatic toy like the [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) gives your cat short bursts of solo chasing on a timer through the day. And for a high-energy only cat with no playmate to run with, an exercise wheel like the [One Fast Cat](https://amazon.com/dp/B0DJDSW1K8?tag=pawandsage21-20) provides a real outlet for the kind of flat-out running a sibling might otherwise have prompted.
 
+**Who should skip it:** Skip the automatic toy if your cat chews attachments. Skip the wheel if you cannot fit and stabilize it as instructed.
+
 ## Feed the Brain, Not Just the Body
 
 A single cat has more quiet hours to fill, so mental work carries extra weight. Foraging puzzles turn meals into a solo activity that occupies your cat long after a bowl would be empty, filling the gaps a companion's company might have filled.
 
 **What helps:** A puzzle feeder like the [Catit Senses Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) makes your cat work food out of tubes with its paws, a genuinely absorbing solo task that stretches mealtime into real engagement. For more along these lines, see [mental stimulation for cats](/blog/mental-stimulation-for-cats).
+
+**Who should skip it:** Your cat refuses to paw for food or is eating less than usual.
 
 ## Bridge the Gap While You Are Out
 
@@ -84,7 +106,18 @@ Part of what reads as loneliness is simply the long unbroken stretch of your abs
 
 **What helps:** A [pet camera with a treat dispenser](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20) lets you watch in, talk, and toss a treat from your phone, so your only cat gets a surprise mid-afternoon and you get to see whether they are actually distressed or just napping peacefully. For most owners of single cats, *seeing* the calm is half the relief.
 
+**Who should skip it:** You need someone to check your cat in person or your cat cannot have the treats it dispenses.
+
 If you are away all day, our [all-day plan for keeping a cat entertained while you're at work](/blog/how-to-keep-cat-busy-while-at-work) shows how to fill the hours you are gone.
+
+## Total cost of ownership for optional gear
+
+Use your own battery and treat replacement frequency. These accessories are optional for a one-cat home.
+
+| Product | Upfront and recurring costs | 1 year | 3 years |
+|---|---|---:|---:|
+| [Furbo 360° Cat Camera](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20) | $164.00 upfront (Amazon Creators API, price checked Dec 4, 2026). Add treats if you use the dispenser. Plan fees depend on the bundle. | check current price | check current price |
+| [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) | $19.52 upfront (Amazon Creators API, price checked Dec 4, 2026). Add compatible batteries based on use. | check current price | check current price |
 
 ## Can cats get lonely when you go to work or on vacation?
 
