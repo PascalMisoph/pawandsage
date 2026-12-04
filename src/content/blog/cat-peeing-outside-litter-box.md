@@ -78,6 +78,7 @@ Cornell says cats probably lack the cognitive ability for "revenge" and do not s
 
 ## Related litter box guides
 
+- [How to stop cat spraying and spot urine marking](/blog/how-to-stop-cat-spraying)
 - [Cat pooping outside the litter box](/blog/cat-pooping-outside-litter-box)
 - [Cat peeing on the bed](/blog/cat-peeing-on-bed)
 - [How to transition a cat to a new litter](/blog/how-to-transition-cat-to-new-litter)
