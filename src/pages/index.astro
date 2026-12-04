@@ -5,31 +5,38 @@ import PostCard from '../components/PostCard.astro';
 import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { getBlogPosts } from '../lib/posts';
 import { pillars } from '../lib/pillars';
-import { resolveSeasonal } from '../lib/seasonal';
 import responsiveImageManifest from '../generated/responsive-image-manifest.json';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_TAGLINE, SITE_URL } from '../lib/site';
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 
 const allPosts = await getBlogPosts(({ data }) => !data.draft);
-const featuredSlugs = ['black-friday-cat-deals', 'litter-robot-black-friday-deal', 'best-automatic-litter-box-multiple-cats', 'litter-robot-alternatives'];
+const postById = new Map(allPosts.map((post) => [post.id, post]));
+const featuredSlugs = ['cat-proof-christmas-tree', 'best-gifts-for-cat-lovers', 'best-automatic-litter-box-multiple-cats', 'litter-robot-alternatives'];
 const featuredPosts = featuredSlugs
-  .map((slug) => allPosts.find((post) => post.id === slug))
-  .filter((post): post is (typeof allPosts)[number] => Boolean(post));
-// "New this week": built automatically from the content collection (newest first,
-// ties broken by updatedDate then title), so new articles appear without homepage edits.
-// Posts already shown in the curated Holiday block above are skipped to avoid duplicates.
-const sortedPosts = [...allPosts]
-  .filter((post) => !featuredSlugs.includes(post.id))
-  .sort(
-    (a, b) =>
-      b.data.pubDate.valueOf() - a.data.pubDate.valueOf() ||
-      (b.data.updatedDate?.valueOf() ?? 0) - (a.data.updatedDate?.valueOf() ?? 0) ||
-      a.data.title.localeCompare(b.data.title),
-  )
-  .slice(0, 9);
+  .map((slug) => postById.get(slug))
+  .filter((post): post is (typeof allPosts)[number] => post !== undefined);
+
+// Curated buying guides in editorial order. The journal lists the newest posts.
+const buyingGuideSlugs = [
+  'best-automatic-litter-box',
+  'litter-robot-4-review',
+  'best-cat-litter',
+  'best-litter-for-litter-robot',
+  'best-automatic-cat-feeders',
+  'best-cat-water-fountains-cats-not-drinking-enough',
+  'best-modern-cat-trees',
+  'best-airline-approved-cat-carriers',
+  'best-gps-cat-trackers',
+  'best-cat-cameras',
+  'best-cat-beds',
+  'litter-robot-4-vs-petlibro-luma',
+];
+const buyingGuidePosts = buyingGuideSlugs
+  .filter((slug) => !featuredSlugs.includes(slug))
+  .map((slug) => postById.get(slug))
+  .filter((post): post is (typeof allPosts)[number] => post !== undefined);
 // Topic guides (pillars) and quick-check chip lists so every cluster article is one click from home.
 const guideCards = pillars.map((pillar) => ({ href: `/guides/${pillar.slug}`, title: pillar.title.split(':')[0], description: pillar.description }));
-const postById = new Map(allPosts.map((post) => [post.id, post]));
 const safetyPosts = allPosts
   .filter((post) => post.data.safety)
   .sort((a, b) => (a.data.safety!.subject).localeCompare(b.data.safety!.subject));
@@ -47,7 +54,6 @@ const behaviorPosts = [...new Set([
 ])]
   .map((slug) => postById.get(slug))
   .filter((post): post is (typeof allPosts)[number] => Boolean(post) && !featuredSlugs.includes(post!.id) && !litterSlugSet.has(post!.id) && !/^(best|.*-vs-)/.test(post!.id));
-const giftYear = resolveSeasonal('{year}');
 const homeFaq = [
   {
     question: 'What kind of cat advice does Paw & Sage cover?',
@@ -147,8 +153,8 @@ const schema = [
     <section class="recent-posts featured-guides">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Black Friday 2026</span>
-          <h2>Deals and litter-box guides worth your money.</h2>
+          <span class="eyebrow">Holiday picks</span>
+          <h2>Christmas guides and litter-box picks.</h2>
         </div>
         <div class="posts-grid">
           {featuredPosts.map((post) => (
@@ -164,20 +170,19 @@ const schema = [
             />
           ))}
         </div>
-        <p class="section-more">Also: <a href="/compare">all product comparisons</a> and the <a href="/blog/best-gifts-for-cat-lovers">{giftYear} gift guide</a>.</p>
+        <p class="section-more">Also: <a href="/compare">all product comparisons</a>.</p>
       </div>
     </section>
   )}
 
-  {sortedPosts.length > 0 && (
+  {buyingGuidePosts.length > 0 && (
     <section class="recent-posts latest-guides" aria-labelledby="latest-guides-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">New this week</span>
-          <h2 id="latest-guides-title">Latest guides.</h2>
+          <h2 id="latest-guides-title">Most-used buying guides.</h2>
         </div>
         <div class="posts-grid">
-          {sortedPosts.map((post) => (
+          {buyingGuidePosts.map((post) => (
             <PostCard
               href={`/blog/${post.id}`}
               title={post.data.title}
@@ -190,7 +195,7 @@ const schema = [
             />
           ))}
         </div>
-        <p class="section-more"><a href="/blog">See everything in the journal &rarr;</a></p>
+        <p class="section-more"><a href="/blog">Newest &rarr;</a></p>
       </div>
     </section>
   )}
