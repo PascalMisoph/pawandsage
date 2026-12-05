@@ -70,6 +70,8 @@ Even in one room, try to give your cat:
 
 That is the small-apartment version of territory. It gives your cat more choices without needing more floor.
 
+If you have a clear stretch of floor for running, use our [cat exercise wheel guide](/blog/best-cat-wheel) to check the assembled footprint and room for your cat to step off before buying.
+
 ## What To Avoid
 
 Avoid shelves that are too high with no easy way down, slippery surfaces, wobbly furniture, and routes over breakable items. Also avoid filling the apartment with toys that stay out forever. Cats habituate fast; rotation beats clutter.

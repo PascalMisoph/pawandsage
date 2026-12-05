@@ -70,6 +70,8 @@ It is a bigger investment and not every cat takes to one, but for the right cat 
 
 **What helps:** The [One Fast Cat exercise wheel](https://amazon.com/dp/B0DJDSW1K8?tag=pawandsage21-20) gives high-drive cats a way to actually run at speed indoors. Introduce it slowly with treats rather than placing your cat on it, and many energetic cats start using it on their own.
 
+Our [cat exercise wheel guide](/blog/best-cat-wheel) compares tread and size and walks through how to introduce a wheel without forcing your cat onto it.
+
 ## Use a Laser, But End It Right
 
 A laser pointer is fantastic cardio and terrible on its own, because your cat can never *catch* light. Chasing something uncatchable can leave a cat wound up and frustrated.

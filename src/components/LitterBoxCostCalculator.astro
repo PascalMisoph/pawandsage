@@ -1,0 +1,122 @@
+---
+import { litterBoxCost, usd } from '../lib/litter-box-cost';
+
+const fields = [
+  { name: 'device', label: 'Device price', value: 699, source: 'https://www.whisker.com/litter-robot-4', basis: 'Whisker base device starting price' },
+  { name: 'warranty', label: 'Extended warranty or plan (optional, one-time)', optional: true, source: 'https://www.whisker.com/whiskercare-litter-robot-4', basis: 'None selected. WhiskerCare lists an optional $100 upgrade.' },
+  { name: 'bags', label: 'Liners or bags per month', value: 35 / 50 * 4, source: 'https://www.whisker.com/litter-robot-waste-drawer-liners', basis: '$35 per 50 liners, using four per month' },
+  { name: 'filters', label: 'Filters or carbon per month', value: 30 / 6, source: 'https://www.whisker.com/litter-robot-carbon-filters', basis: '$30 per six filters, using one per month' },
+  { name: 'litter', label: 'Litter per month', value: 30, source: 'https://www.whisker.com/greatlitter', basis: '$30 per 20 lb bag, using one per month' },
+  { name: 'subscription', label: 'Subscription per month (optional)', optional: true, source: 'https://www.whisker.com/litter-robot-4', basis: 'No paid subscription selected' },
+  { name: 'box', label: 'Regular litter box price', value: 19.99, source: 'https://www.petmate.com/products/petmate-hi-back-open-litter-box', basis: 'Petmate Hi-Back Open Litter Box, jumbo, SKU 42094' },
+  { name: 'baselineLitter', label: 'Regular box litter per month', value: 30, source: 'https://www.whisker.com/greatlitter', basis: 'Same 20 lb bag and monthly usage in both setups' },
+] as const;
+
+const defaults = Object.fromEntries(fields.map(field => [field.name, 'value' in field ? field.value : 0]));
+const monthly = defaults.bags + defaults.filters + defaults.litter + defaults.subscription;
+const example = [1, 3, 5].map(years => {
+  const automatic = litterBoxCost(years, defaults.device + defaults.warranty, monthly);
+  const regular = litterBoxCost(years, defaults.box, defaults.baselineLitter);
+  return { years, automatic, regular, difference: automatic - regular };
+});
+---
+<p>Automatic box total = device + one-time warranty or plan + years × 12 × (monthly bags + filters + litter + subscription).</p>
+<p>Regular box total = box price + years × 12 × monthly litter. Difference = automatic total minus regular total. This compares ownership costs using your inputs. A lower estimate is no guarantee of savings.</p>
+
+<p>The example uses US list prices and assumes constant usage and prices, one purchase of each box, and no paid add-ons. It spreads refill pack prices across units used. Taxes, shipping, electricity, starter supplies and replacement boxes are excluded.</p>
+
+<table>
+  <caption id="litter-box-example-inputs">Example inputs in USD</caption>
+  <thead><tr><th scope="col">Input</th><th scope="col">Default</th><th scope="col">Basis and date</th></tr></thead>
+  <tbody>
+    {fields.map(field => (
+      <tr>
+        <th scope="row">{field.label}</th>
+        <td>{'value' in field ? usd.format(field.value) : 'Blank'}</td>
+        <td><a href={field.source}>{field.basis}</a>. Checked Dec 5, 2026.</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<table>
+  <caption>Example costs with the inputs above</caption>
+  <thead><tr><th scope="col">Years</th><th scope="col">Automatic box</th><th scope="col">Regular box</th><th scope="col">Difference</th><th scope="col">Sources and date</th></tr></thead>
+  <tbody>
+    {example.map(({ years, automatic, regular, difference }) => (
+      <tr>
+        <th scope="row">{years}</th>
+        <td>{usd.format(automatic)}</td>
+        <td>{usd.format(regular)}</td>
+        <td>{usd.format(difference)}</td>
+        <td><a href="#litter-box-example-inputs">Source prices above</a>. Checked Dec 5, 2026.</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<p>
+  The <a href="https://www.amazon.com/dp/B0B7835C46?tag=pawandsage21-20" rel="sponsored nofollow noopener" target="_blank" data-umami-event="affiliate-click" data-umami-event-merchant="amazon" data-umami-event-article="best-automatic-litter-box" data-umami-event-position="inline-calculator" data-umami-event-product="Litter-Robot 4">Litter-Robot 4</a>
+  annual running cost in this example is <strong>{usd.format(monthly * 12)}</strong> for bags, filters and litter. Use your actual monthly consumption to estimate your household’s cost.
+</p>
+
+<form id="litter-box-cost-form" hidden>
+  <fieldset>
+    <legend>Automatic litter box (USD)</legend>
+    {fields.slice(0, 6).map(field => (
+      <label>{field.label}
+        <input type="number" name={field.name} min="0" step="0.01"
+          value={'value' in field ? field.value.toFixed(2) : undefined}
+          placeholder="Enter current price" required={!('optional' in field)} />
+      </label>
+    ))}
+  </fieldset>
+  <fieldset>
+    <legend>Regular litter box (USD)</legend>
+    {fields.slice(6).map(field => (
+      <label>{field.label}
+        <input type="number" name={field.name} min="0" step="0.01" value={'value' in field ? field.value : undefined} required />
+      </label>
+    ))}
+  </fieldset>
+  <label>Years
+    <select name="years">
+      {[1, 2, 3, 4, 5].map(year => <option value={year}>{year}</option>)}
+    </select>
+  </label>
+  <button type="submit">Calculate costs</button>
+  <p><output></output></p>
+</form>
+
+<style>
+  fieldset { display: grid; gap: .75rem; margin-block: 1rem; }
+  label { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  input { width: 10rem; }
+</style>
+
+<script>
+  import { litterBoxCost, usd } from '../lib/litter-box-cost';
+
+  const form = document.querySelector<HTMLFormElement>('#litter-box-cost-form');
+  const output = form?.querySelector('output');
+
+  if (form && output) {
+    const calculate = () => {
+      const values = new FormData(form);
+      const cost = (name: string) => Number(values.get(name));
+      const years = cost('years');
+      const automatic = litterBoxCost(years, cost('device') + cost('warranty'),
+        cost('bags') + cost('filters') + cost('litter') + cost('subscription'));
+      const regular = litterBoxCost(years, cost('box'), cost('baselineLitter'));
+      output.textContent = `Automatic box ${usd.format(automatic)}. Regular box ${usd.format(regular)}. Difference ${usd.format(automatic - regular)}.`;
+    };
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      calculate();
+    });
+    form.addEventListener('input', () => { output.textContent = ''; });
+    calculate();
+    form.hidden = false;
+  }
+</script>
