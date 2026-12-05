@@ -77,7 +77,7 @@ If your cat tends to stare right before a play session, before you open the clos
 
 This kind of stare is common in indoor cats that need more structured play. The energy is there. It just doesn't have a job yet.
 
-**What helps:** Give that focus a better target than your ankles. A short, intense wand session is usually more effective than leaving random toys on the floor. If your cat gets into trouble when under-stimulated, see our guide to [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) and our roundup of [interactive toys that actually work](/blog/best-interactive-cat-toys). For solo chase sessions, [SmartyKat Hot Pursuit](https://amazon.com/dp/B06WP7F8YC?tag=pawandsage21-20) does a good job of creating that hidden-prey movement pattern.
+**What helps:** Give that focus a better target than your ankles. A short, intense wand session is usually more effective than leaving random toys on the floor. If your cat gets into trouble when under-stimulated, see our guide to [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) and our roundup of [interactive toys that actually work](/blog/best-interactive-cat-toys). For solo chase sessions, [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) does a good job of creating that hidden-prey movement pattern.
 
 ## 4. They're Relaxed and Bonding With You
 

@@ -44,14 +44,14 @@ Airflow is your most powerful free tool. A cat barely sweats, so a fan does less
 
 - **Create a through-draft** by opening windows on opposite sides of the home (secured for cats) so air actually moves rather than sitting still.
 - **Use a fan to push hot air out**, not just stir it. Pointing a fan out of a window in the evening vents built-up heat.
-- **A small, quiet fan** near your cat's resting spot helps a damp-furred cat shed heat. A [low-noise USB pet fan](https://amazon.com/dp/B07P7JLKNH?tag=pawandsage21-20) does this without the racket that sends cats fleeing. Aim it across the area, not directly at the cat.
+- **A small, quiet fan** near your cat's resting spot helps a damp-furred cat shed heat. A [Grinsvalley USB Pet Crate Fan](https://www.amazon.com/dp/B0GPWL967Z?tag=pawandsage21-20) is listed as a quiet USB-powered crate fan. Aim it across the area, not directly at the cat.
 
 ## Guarantee a Cool Retreat
 
 This is the one a cat cares about most. Cats cool down by lying on cold surfaces, so the job is to make sure they always have access to one.
 
 - **Open up the cold rooms.** Tiled bathrooms, the kitchen floor, a north-facing room, the bottom of a closet — keep these reachable. Prop the bathroom door so the tub and tiles are available.
-- **Add a cooling mat** to their favorite napping spot. A [gel cooling mat](https://amazon.com/dp/B09S3Y2TXN?tag=pawandsage21-20) cools on contact with no electricity, giving your cat a deliberately cold surface in the room they already choose.
+- **Add a cooling mat** to their favorite napping spot. A [The Green Pet Shop Cool Pet Pad](https://www.amazon.com/dp/B0047LFDQO?tag=pawandsage21-20) cools on contact with no electricity, giving your cat a deliberately cold surface in the room they already choose.
 - **Try a cool damp towel** over a tile or in a shaded spot for a free, refreshable cool patch.
 
 ## Keep Water Cold and Everywhere

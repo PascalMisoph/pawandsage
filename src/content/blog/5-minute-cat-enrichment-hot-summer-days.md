@@ -44,13 +44,13 @@ Keep it easy in the heat. This is not the day for expert mode.
 
 A short vertical pawing game can satisfy the hunting instinct without a full chase session.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) works for a brief supervised session because it combines food work with movement. Check the attachment first, keep the session short, and stop if your cat starts chewing parts.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) works for a brief supervised session because it combines food work with movement. Check the attachment first, keep the session short, and stop if your cat starts chewing parts.
 
 ## 3. The Cool Vertical Watch Spot
 
 Set up a perch or shelf route away from direct sun. Height gives a cat something to monitor without burning energy.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) fits this role when you want steps, a condo, scratch surfaces, and a resting route without taking up floor space.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) fits this role when you want wooden shelves, a long perch and sisal posts without taking up floor space.
 
 ## 4. The Water Reset
 

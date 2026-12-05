@@ -61,7 +61,7 @@ The simplest hydration trick there is. One or two ice cubes in the water bowl ke
 
 A gel cooling mat absorbs body heat and gives your cat a deliberately cold surface to stretch out on, no freezer or electricity needed. The trick is placement: put it where your cat already chooses to lie in summer, not where you wish they would.
 
-**What helps:** A pressure-activated pad like the [Chillz Cat Cooling Mat](https://amazon.com/dp/B09S3Y2TXN?tag=pawandsage21-20) cools on contact and recharges on its own after your cat steps off. Lay it over their usual nap spot and let them discover it. Some cats take a day to trust it, then claim it for the season.
+**What helps:** A pressure-activated pad like the [The Green Pet Shop Cool Pet Pad](https://www.amazon.com/dp/B0047LFDQO?tag=pawandsage21-20) gives your cat a cool surface to choose. Lay it over their usual nap spot and let them discover it. Some cats take a day to trust it, then claim it for the season.
 
 ## 6. Get the Air Moving
 

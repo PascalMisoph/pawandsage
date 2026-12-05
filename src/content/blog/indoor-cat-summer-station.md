@@ -51,7 +51,7 @@ Keep a brush, towel, and treats together. Summer shedding becomes easier when br
 
 Hot afternoons are not the time for frantic chase play. Use scent, food work, or a short puzzle instead.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) fits a short supervised hunting puzzle. Check the attachment and inspect it regularly.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) fits a short supervised hunting puzzle. Check the attachment and inspect it regularly.
 
 ## 4. Add a Cool Resting Choice
 

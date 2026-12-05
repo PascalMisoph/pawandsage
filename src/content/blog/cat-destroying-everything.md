@@ -41,7 +41,7 @@ Batting objects off a surface is play behavior with a hunting root. The object m
 
 The fix is two-sided: remove the reward and supply a better one. Secure the items your cat targets, and pour the hunting drive into real play so the shelf stops being the only game in town.
 
-**What helps:** A little [museum putty](https://amazon.com/dp/B0002VA9NA?tag=pawandsage21-20) under vases, frames, and pots anchors them so the "swat and watch it fall" payoff disappears. For the full breakdown of this specific behavior, see [why your cat knocks things off tables](/blog/why-cat-knocks-things-off-tables).
+**What helps:** A little [museum putty](https://www.amazon.com/dp/B0DV125J3N?tag=pawandsage21-20) under vases, frames, and pots anchors them so the "swat and watch it fall" payoff disappears. For the full breakdown of this specific behavior, see [why your cat knocks things off tables](/blog/why-cat-knocks-things-off-tables).
 
 ## "I Need to Scratch Something" — Shredded Furniture and Carpet
 
@@ -81,7 +81,7 @@ A reliable daily pattern:
 
 If you want this built out fully, [signs your cat is bored](/blog/signs-cat-is-bored) helps you confirm boredom is the cause, and [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) gives you the outlets to fill the day with.
 
-For cats in small homes, add height before buying more floor toys. A wall route such as the [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) gives a bored cat more territory without taking up the room. Steps, a condo, scratching surfaces, and resting points create a place to climb, watch, and decompress instead of using your shelves and blinds as the obstacle course.
+For cats in small homes, add height before buying more floor toys. A wall route such as the [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) gives a bored cat more territory without taking up the room. Wooden shelves, a long perch and sisal posts create a place to climb, watch, and decompress instead of using your shelves and blinds as the obstacle course.
 
 ## What Does Not Work
 

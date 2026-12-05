@@ -48,13 +48,13 @@ For hot-day ideas, read [summer enrichment for indoor cats](/blog/summer-cat-enr
 
 Height gives cats something to do without forcing speed. Climbing, watching, scratching, and resting are all enrichment.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) works as a wall route with steps, a condo, scratch area, and post. That makes it a good small-space summer upgrade when floor play is too intense.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) set works as a wall route with wooden shelves, a long perch and sisal posts. That makes it a good small-space summer upgrade when floor play is too intense.
 
 ## Use Food Work Instead of More Toys
 
 If your cat ignores toys in the heat, use food puzzles. A short treat hunt, lick mat, or dispenser lets your cat solve without sprinting.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) is a short supervised hunting puzzle for cats who like pawing and movement. Use it before boredom peaks, not after your cat is already frantic.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) is a short supervised hunting puzzle for cats who like pawing and movement. Use it before boredom peaks, not after your cat is already frantic.
 
 ## Watch for Non-Boredom Causes
 

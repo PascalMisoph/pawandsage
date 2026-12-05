@@ -44,12 +44,12 @@ There is a lot of summer pet gear out there, and not all of it earns its place. 
 
 ## Quick verdict by situation
 
-- **Cat likes flat, cool surfaces.** [Chillz Cat Cooling Mat](https://amazon.com/dp/B09S3Y2TXN?tag=pawandsage21-20).
+- **Cat likes flat, cool surfaces.** [The Green Pet Shop Cool Pet Pad](https://www.amazon.com/dp/B0047LFDQO?tag=pawandsage21-20).
 - **Cat likes an elevated resting spot.** [Feandrea Elevated Cat Hammock Bed](https://amazon.com/dp/B0CZ9GP89V?tag=pawandsage21-20).
 - **Cat already seeks running water near an outlet.** [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20).
 - **Water station has no outlet.** [PETALPAW Wireless Cat Water Fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987).
 - **Several pets drain a smaller fountain.** [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574).
-- **Shaded room needs air movement.** [Clip-on USB pet fan](https://amazon.com/dp/B07P7JLKNH?tag=pawandsage21-20).
+- **Shaded room needs air movement.** [Grinsvalley USB Pet Crate Fan](https://www.amazon.com/dp/B0GPWL967Z?tag=pawandsage21-20).
 
 Start with fresh water and access to a cool room. [ASPCA hot-weather guidance](https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips).
 
@@ -71,7 +71,7 @@ A cat's instinct on a hot day is to find a cold surface and sprawl on it. These 
 
 A pressure-activated gel mat cools the moment your cat lies on it, with no water, electricity, or freezing required, and recharges itself when they step off. It is the single most cost-effective cooling product for most cats.
 
-**The pick:** The [Chillz Cat Cooling Mat](https://amazon.com/dp/B09S3Y2TXN?tag=pawandsage21-20) is cat-sized and non-toxic. The one rule: place it where your cat *already* likes to lie in summer, not where you wish they would, or they may ignore it.
+**The pick:** The [The Green Pet Shop Cool Pet Pad](https://www.amazon.com/dp/B0047LFDQO?tag=pawandsage21-20) is listed as a small pressure-activated gel mat for dogs and cats. The one rule: place it where your cat *already* likes to lie in summer, not where you wish they would, or they may ignore it.
 
 **Who should skip it:** Your cat chews or punctures pads.
 
@@ -129,7 +129,7 @@ Moving air lowers room temperature and speeds the evaporation that cools a damp-
 
 A small, low-noise fan you can position near a cat's resting spot keeps air moving without the racket that scares a lot of cats off a big floor fan.
 
-**The pick:** A [low-noise USB pet fan](https://amazon.com/dp/B07P7JLKNH?tag=pawandsage21-20) clips near a bed or perch and runs quietly. Aim it across the space rather than straight at your cat, and combine it with a cool surface for the real benefit.
+**The pick:** A [Grinsvalley USB Pet Crate Fan](https://www.amazon.com/dp/B0GPWL967Z?tag=pawandsage21-20) is listed as a quiet USB-powered crate fan. Aim it across the space rather than straight at your cat, and combine it with a cool surface for the real benefit.
 
 **Who should skip it:** You cannot keep the cord and blades out of reach.
 

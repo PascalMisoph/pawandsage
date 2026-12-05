@@ -80,7 +80,7 @@ Always treat sudden lethargy as medical first. If your cat is newly inactive, ea
 
 **If health checks out, low engagement can still be a boredom signal.**
 
-**What helps:** Add short bursts of passive enrichment while you are busy. [PetFusion Ambush](https://amazon.com/dp/B07F391BX2?tag=pawandsage21-20) creates unpredictable feather movement under a cover, which can give some cats a reason to watch, stalk, and pounce.
+**What helps:** Add short bursts of passive enrichment while you are busy. [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) combines a moving feather with a fluttering butterfly and track balls, which can give some cats a reason to watch, stalk, and pounce.
 
 ## 5. Constant Meowing and Attention Seeking
 

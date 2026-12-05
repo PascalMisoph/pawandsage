@@ -54,7 +54,7 @@ This is the big one. A cat with nothing to do will create their own entertainmen
 
 Indoor cats especially need mental stimulation. Without it, they'll turn to whatever's available: pushing things off shelves, shredding toilet paper, or yowling at 3 AM.
 
-**What helps:** [Puzzle feeders](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) are a game-changer here. Instead of dumping kibble in a bowl, these force your cat to work for their food — which engages their brain and burns energy at the same time. The [Catit Senses Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) is a popular option that most cats take to immediately.
+**What helps:** [Puzzle feeders](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) are a game-changer here. Instead of dumping kibble in a bowl, these force your cat to work for their food — which engages their brain and burns energy at the same time. The [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20) has recessed food cups for cats who like to paw out food.
 
 A [multi-level cat tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) near a window also works wonders. It gives your cat a vantage point to watch birds and survey their territory — which is basically cat Netflix.
 
@@ -90,7 +90,7 @@ The objects up there? Just obstacles in their territory. They're not being vindi
 
 **What helps:** Give them their *own* high spot. A tall [cat tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) (at least 40 inches, ideally 60+) with wide, sturdy platforms gives large cats the elevation they crave without turning your furniture into a war zone.
 
-For items you can't move, [museum putty](https://amazon.com/dp/B0002VA9NA?tag=pawandsage21-20) is an underrated trick — a small dab keeps vases, picture frames, and decorative objects anchored to the surface. Invisible, removable, and surprisingly effective.
+For items you can't move, [museum putty](https://www.amazon.com/dp/B0DV125J3N?tag=pawandsage21-20) is an underrated trick — a small dab keeps vases, picture frames, and decorative objects anchored to the surface. Invisible, removable, and surprisingly effective.
 
 ## Why Cats Push Things Off Shelves and Counters
 

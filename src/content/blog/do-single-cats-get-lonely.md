@@ -96,7 +96,7 @@ A one-cat home has no second cat to wrestle and chase, so the self-play layer ma
 
 A single cat has more quiet hours to fill, so mental work carries extra weight. Foraging puzzles turn meals into a solo activity that occupies your cat long after a bowl would be empty, filling the gaps a companion's company might have filled.
 
-**What helps:** A puzzle feeder like the [Catit Senses Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) makes your cat work food out of tubes with its paws, a genuinely absorbing solo task that stretches mealtime into real engagement. For more along these lines, see [mental stimulation for cats](/blog/mental-stimulation-for-cats).
+**What helps:** A puzzle feeder like the [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20) has recessed food cups for pawing out bites. For more along these lines, see [mental stimulation for cats](/blog/mental-stimulation-for-cats).
 
 **Who should skip it:** Your cat refuses to paw for food or is eating less than usual.
 
