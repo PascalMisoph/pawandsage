@@ -143,6 +143,8 @@ The Cat Charmer uses a flexible wand with a long fleece ribbon that snakes, glid
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
+If your cat keeps looking for room to sprint after play, compare [cat exercise wheels](/blog/best-cat-wheel) and measure the space you can set aside for one.
+
 ## Which Toy Should You Start With?
 
 If you're unsure where to begin, start with the **[Da Bird wand](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20)** for structured play sessions and the **[Tower of Tracks](https://amazon.com/dp/B00DT2WL26?tag=pawandsage21-20)** for independent play. That combination covers both modes — human-led and solo — for under $25 combined.
