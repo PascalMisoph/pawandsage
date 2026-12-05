@@ -68,6 +68,8 @@ These also work for cats who do not chase a ball but will happily dig and fish f
 
 **What helps:** A [Catit Senses Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) stands kibble up in tall tubes your cat has to paw and dig the food out of, mimicking the act of fishing prey out of a burrow. It works for dry food and larger treats, and resists being "solved" the way a simple ball can be. For the full comparison of designs, see our guide to the [best puzzle feeders for fast eaters](/blog/best-puzzle-feeders-cats).
 
+If your cat mainly gulps wet food, compare [slow-feeder bowls for cats](/blog/best-slow-feeder-cat-bowls) with shallow channels they can eat from directly.
+
 ## How to Introduce Any Puzzle Feeder
 
 The most common mistake is starting too hard, which teaches a cat the puzzle is not worth the effort. Set them up to win:

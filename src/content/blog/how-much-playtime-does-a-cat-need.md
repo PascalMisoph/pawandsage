@@ -58,6 +58,8 @@ AAHA recommends mimicking the natural hunting sequence: **stare, stalk/chase, po
 
 Wand toys and puzzle feeders do this best; see our [best interactive cat toys](/blog/best-interactive-cat-toys) and [best puzzle feeders](/blog/best-puzzle-feeders-cats).
 
+For those stalk-and-pounce sessions, our [cat wand toy guide](/blog/best-cat-wand-toys) compares feather lures, ribbons, and wire teasers.
+
 ## How can I tell if my cat needs more play?
 
 AAHA says cats without outlets for their hunting instincts can become frustrated, leading to **aggression, furniture scratching and yowling**. VCA Animal Hospitals adds that a stimulating daytime routine with food, social play and exploratory toys can help a cat that vocalizes at night. More ideas: [how to tire out a cat](/blog/how-to-tire-out-a-cat), [signs your cat is bored](/blog/signs-cat-is-bored), and the [indoor enrichment guide](/guides/indoor-cat-enrichment).

@@ -83,6 +83,8 @@ The two terms get used interchangeably, but they solve slightly different proble
 
 If your goal is slowing meals and filling empty hours, a food dispenser toy that holds part of the daily kibble does more. If your goal is a short burst of fun, a treat toy is enough. Either way, take the food from your cat's daily allowance so the calories don't creep up. For bigger meal puzzles, see our guide to the [best puzzle feeders](/blog/best-puzzle-feeders-cats), and if your cat eats wet food, read [puzzle feeders for wet vs dry food](/blog/cat-puzzle-feeder-wet-food).
 
+If your goal is to pace a meal your cat gulps, our [slow-feeder bowl guide](/blog/best-slow-feeder-cat-bowls) compares dishes you can serve dinner in.
+
 ## Safety Rules
 
 Do not leave out toys with strings, elastic, loose feathers, bells that can detach, or small parts unless you know your cat uses them safely. Even then, inspect regularly.

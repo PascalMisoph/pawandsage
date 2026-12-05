@@ -14,4 +14,5 @@ Rules for anyone (human or agent) writing or editing articles in `src/content/bl
 
 ## Homepage and hero images
 
-- New articles must appear on the homepage automatically: the "New this week / Latest guides" section in `src/pages/index.astro` (plus `/blog` and the category hubs) is generated from the content collection by `pubDate`, so never hand-edit the homepage to add a post; just publish it with a correct `pubDate` and `draft: false`. Every new article must also ship with a hero image (`heroImage` + `heroAlt`, 1672×941 PNG in `public/blog/<slug>-hero.png`, same warm sage/cream editorial style).
+- The homepage uses a curated buying-guide list and a holiday featured block in `src/pages/index.astro`. Publish new articles with a correct `pubDate` and `draft: false` so they appear automatically on `/blog` and the category hubs. Homepage placement is curated separately.
+- Every new article must ship with a hero image (`heroImage` + `heroAlt`, 1672×941 PNG in `public/blog/<slug>-hero.png`, same warm sage/cream editorial style).

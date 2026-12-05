@@ -52,6 +52,10 @@ This is the most important rule of the first week: **don't change the food.** Wh
 
 If you want to switch food later, do it gradually over 7–10 days, mixing increasing amounts of new food into the old.
 
+If your kitten has loose stools after the move, check with your vet before adding anything to their food. If they recommend a supplement, our [guide to cat probiotics](/blog/best-cat-probiotics) explains the different formats.
+
+If you are fostering an unweaned kitten, ask your vet or rescue for a feeding plan and use our [kitten milk replacement guide](/blog/kitten-milk-replacement) to compare formula options.
+
 ### 3. Water bowl (or a small fountain)
 
 A wide, shallow ceramic bowl is fine. Many cats prefer running water. If your kitten ignores the bowl, the [Catit Flower Fountain](https://www.amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) is a practical starter option that's easy to clean. [Catit vs PetSafe fountain](/blog/catit-vs-petsafe-fountain) compares that classic with PetSafe's Drinkwell if you want a second option. Plastic bowls can cause chin acne over time and aren't recommended.
@@ -91,6 +95,8 @@ Thinking about a self-cleaning litter box later? Most need each cat to weigh at 
 Shopping for a friend who just adopted? Our [gifts for new cat owners](/blog/gifts-for-new-cat-owners) guide turns this checklist into practical week-one gift ideas.
 
 [See our full enrichment guide →](/categories/enrichment)
+
+If you are curious about your kitten’s ancestry once they have settled in, our [guide to cat DNA tests](/blog/best-cat-dna-tests) explains what breed-similarity reports can tell you.
 
 ## What you don't need yet (despite the marketing)
 

@@ -82,6 +82,8 @@ If your cat is alone for more than a day, ask the sitter to check the water stat
 
 **Arrange a real human.** For anything past two days, book a trusted sitter or ask a reliable friend to visit daily — to scoop litter, refresh water, top up food, and simply lay eyes on your cat. Leave your vet's details and an emergency contact.
 
+If you want to check in between sitter visits, our [cat camera guide](/blog/best-cat-cameras) compares live-view and recording options.
+
 ## How can I keep my cat cool while I’m away?
 
 Summer adds a layer most travel checklists miss: the house itself can get dangerously hot while you are away.

@@ -45,6 +45,8 @@ Real prey darts, freezes, scurries, and hides. That stop-start pattern is what t
 
 **What helps:** A wand toy you control directly lets you create that prey pattern on demand. The [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is a reliable starting point because the feather genuinely flutters and tumbles like a bird.
 
+If a feather lure gets ignored, compare [wand toys with different lures and movement](/blog/best-cat-wand-toys) for your next play session.
+
 ## 2. You're Moving It Toward the Cat
 
 This is the single most common technique mistake: dangling the toy in your cat's face. Prey never charges a predator. It flees.

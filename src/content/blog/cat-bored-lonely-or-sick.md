@@ -75,6 +75,8 @@ Stressed cats tend to hide, overgroom (sometimes to bald patches), become twitch
 
 **What helps:** Reduce the trigger where you can, keep routines steady, and consider pheromone support. A [Feliway Classic Diffuser](https://amazon.com/dp/B01AVIIFRA?tag=pawandsage21-20) releases a calming signal that helps some cats feel more secure during a stressful stretch.
 
+If your vet identifies anxiety and suggests an oral supplement, see how [cat calming chews and powders](/blog/best-calming-treats-for-cats) differ.
+
 ## The Quick Way to Tell Them Apart
 
 When you are unsure, run through three questions:
