@@ -38,7 +38,7 @@ Do not buy ten things. Build one route.
 
 A route might go from a low stool to a shelf to a window perch. Or from a scratching post to a wall step to a resting condo. The point is sequence: climb, pause, observe, descend.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) is useful when you want several vertical functions in one wall setup: steps, a condo, a scratch area, and a post. That is the difference between "a shelf" and an actual enrichment route.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) set is useful when you want several vertical functions in one wall setup: wooden shelves, a long perch and sisal posts. That is the difference between "a shelf" and an actual enrichment route.
 
 ## Put the Route Near Something Worth Watching
 

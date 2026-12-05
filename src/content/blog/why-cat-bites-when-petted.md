@@ -112,7 +112,7 @@ Daily play and foraging do not just make your cat tired. They give the hunting s
 
 **A cat with enough outlets is often easier to touch calmly.**
 
-For independent enrichment, [SmartyKat Hot Pursuit](https://amazon.com/dp/B06WP7F8YC?tag=pawandsage21-20) creates hidden prey movement, and [Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) gives your cat a foraging problem to solve. Our guide to [interactive toys that actually work](/blog/best-interactive-cat-toys) has more options by play style.
+For independent enrichment, [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) creates hidden prey movement, and [Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) gives your cat a foraging problem to solve. Our guide to [interactive toys that actually work](/blog/best-interactive-cat-toys) has more options by play style.
 
 **What helps:** Pair petting with a better daily routine: one short wand session, one foraging meal, and a clear place to retreat.
 

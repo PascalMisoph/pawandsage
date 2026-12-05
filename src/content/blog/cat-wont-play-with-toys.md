@@ -51,7 +51,7 @@ This is the single most common technique mistake: dangling the toy in your cat's
 
 When the toy moves *toward* your cat, instinct reads it as threatening or simply uninteresting. Drag it *away* instead, let it disappear around a chair leg, then have it peek back out. That hesitation is irresistible to most cats.
 
-**What helps:** A simple, erratic mover like the [Cat Dancer Original](https://amazon.com/dp/B0006N9I68?tag=pawandsage21-20) works well precisely because the springy wire is hard to control smoothly, so it twitches unpredictably away from your cat.
+**What helps:** A simple, erratic mover like the [Cat Dancer 101 (2-Pack)](https://www.amazon.com/dp/B0CJ4Y5R2R?tag=pawandsage21-20) works well precisely because the springy wire is hard to control smoothly, so it twitches unpredictably away from your cat.
 
 ## 3. You're Playing at the Wrong Time
 

@@ -33,7 +33,7 @@ Fleas are a summer problem because fleas love what summer offers: warmth and hum
 
 Before you treat, make sure fleas are the cause. The giveaway is **flea dirt** — the digested blood fleas leave behind, which looks like fine black pepper in the fur, especially around the tail base and neck.
 
-The reliable home test: comb your cat over a damp white paper towel and collect the specks. If they smear reddish-brown, that is flea dirt, and you have your answer even if you never see a live flea. A fine-toothed [flea comb](https://amazon.com/dp/B0002RJM7I?tag=pawandsage21-20) is the right tool for this, and it pulls live fleas and dirt out of the coat at the same time.
+The reliable home test: comb your cat over a damp white paper towel and collect the specks. If they smear reddish-brown, that is flea dirt, and you have your answer even if you never see a live flea. A fine-toothed [Safari Flea Comb for Cats](https://www.amazon.com/dp/B00LPL6YE4?tag=pawandsage21-20) is the right tool for this, and it pulls live fleas and dirt out of the coat at the same time.
 
 ## The Safe Way to Get Rid of Them
 
@@ -51,7 +51,7 @@ If a bath is part of your cleanup, our [cat shampoo guide](/blog/best-cat-shampo
 
 ### 2. Comb daily to clear the live fleas
 
-While the preventative does its work, a [flea comb](https://amazon.com/dp/B0002RJM7I?tag=pawandsage21-20) gives immediate relief and lets you track progress. Comb over a bowl of soapy water and dunk what you catch — fleas can jump back out of plain water. Daily combing also removes flea dirt that would otherwise irritate the skin. It is the gentlest tool there is, which makes it ideal for kittens too young for chemical treatments, under vet guidance.
+While the preventative does its work, a [Safari Flea Comb for Cats](https://www.amazon.com/dp/B00LPL6YE4?tag=pawandsage21-20) gives immediate relief and lets you track progress. Comb over a bowl of soapy water and dunk what you catch — fleas can jump back out of plain water. Daily combing also removes flea dirt that would otherwise irritate the skin. It is the gentlest tool there is, which makes it ideal for kittens too young for chemical treatments, under vet guidance.
 
 ### 3. Treat the home, where most of the fleas live
 

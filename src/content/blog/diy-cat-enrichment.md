@@ -61,7 +61,7 @@ Making your cat work for food is the highest-impact enrichment there is, and it 
 
 **5. The frozen lick.** Smear a little wet food or plain plumped tuna water into a shallow dish and freeze it. A long-lasting, low-mess treat for a hot afternoon.
 
-If you want foraging that survives an enthusiastic cat and lasts longer than a paper roll, a purpose-built digger like the [Catit Senses 2.0 Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) is the natural next step up from DIY.
+If you want foraging that survives an enthusiastic cat and lasts longer than a paper roll, a puzzle feeder like the [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20) is the natural next step up from DIY.
 
 **Who should skip it:** Your cat needs food in a shallow dish or is still learning a basic puzzle.
 

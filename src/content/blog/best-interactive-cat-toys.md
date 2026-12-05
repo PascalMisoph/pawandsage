@@ -57,7 +57,7 @@ This style of wand toy works especially well because it lets you mimic quick dir
 
 For more feather, ribbon, and wire teasers, see our [cat wand toy guide](/blog/best-cat-wand-toys).
 
-## 2. [Cat Dancer Original](https://amazon.com/dp/B0006N9I68?tag=pawandsage21-20) — Best Budget Pick
+## 2. [Cat Dancer 101 (2-Pack)](https://www.amazon.com/dp/B0CJ4Y5R2R?tag=pawandsage21-20) — Best Budget Pick
 
 This toy costs about $4. It's a wire with rolled cardboard at the end. It is also, somewhat absurdly, one of the cat toys that most reliably gets a response.
 
@@ -65,24 +65,22 @@ The Cat Dancer works because the wire creates completely unpredictable, twitchy 
 
 **Best for:** Budget-conscious households and kittens. Also ideal for cats who've gone "dead" to their current toys — the movement pattern is novel enough to re-engage them.
 
-<a class="affiliate-card" href="https://amazon.com/dp/B0006N9I68?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View Cat Dancer Original on Amazon">
+<a class="affiliate-card" href="https://www.amazon.com/dp/B0CJ4Y5R2R?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View Cat Dancer 101 (2-Pack) on Amazon">
   <span class="affiliate-card-label">Budget Favorite</span>
-  <span class="affiliate-card-title">Cat Dancer Original</span>
+  <span class="affiliate-card-title">Cat Dancer 101 (2-Pack)</span>
   <span class="affiliate-card-meta">Simple wire-and-cardboard design that stays weirdly irresistible.</span>
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
-## 3. [SmartyKat Hot Pursuit](https://amazon.com/dp/B06WP7F8YC?tag=pawandsage21-20) — Best for Busy Owners
+## 3. [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) — Best for Busy Owners
 
-If you can't always be on the other end of a wand, the SmartyKat Hot Pursuit is the closest thing to having someone else do it for you.
+SmartyKat lists the Hidden Hijinks as an electronic motion toy with a teaser wand and replaceable batteries. Start with a supervised session and put it away if your cat chews the attachment.
 
-An electronic motor moves a feathered attachment under a fabric cover in randomized, unpredictable patterns — simulating prey moving under leaves or grass. The cover matters: your cat only sees the shape, not the obvious plastic mechanism driving it. Two speed settings and a 15-minute auto-shutoff prevent overstimulation and keep the toy from becoming predictable.
+**Best for:** Cats who like a moving teaser.
 
-**Best for:** Cats who go stir-crazy while you're at work. Running a session during your commute gives them stimulation before you even get home.
-
-<a class="affiliate-card" href="https://amazon.com/dp/B06WP7F8YC?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View SmartyKat Hot Pursuit on Amazon">
+<a class="affiliate-card" href="https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View SmartyKat Hidden Hijinks on Amazon">
   <span class="affiliate-card-label">Busy Owner Pick</span>
-  <span class="affiliate-card-title">SmartyKat Hot Pursuit</span>
+  <span class="affiliate-card-title">SmartyKat Hidden Hijinks</span>
   <span class="affiliate-card-meta">Concealed-motion toy for cats that need prey movement without your hands.</span>
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
@@ -117,18 +115,16 @@ The Potaroma Flopping Fish is a plush fish that activates automatically when tou
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
-## 6. [PetFusion Ambush Electronic Toy](https://amazon.com/dp/B07F391BX2?tag=pawandsage21-20) — Best Automated Wand
+## 6. [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) — Best Mix of Motorized and Track Play
 
-The PetFusion Ambush takes the wand toy format and automates it — a feather wand rotates in unpredictable patterns out of a circular base, with varying speed and direction so the movement stays novel over time.
+The Amazon listing describes a moving feather, a fluttering butterfly and track balls, with USB charging. Try it during supervised play and see which movement your cat follows.
 
-What sets it apart from cheaper spinners is the feather itself: a natural feather on a flexible stem that moves the way a real wand does, not the stiff plastic of most electronic toys. The low-profile base lets your cat get close to the ground for a genuine ground-level stalk.
+**Best for:** Cats who like a mix of feather and track-ball play.
 
-**Best for:** High-drive cats who need extended play sessions you can't always provide manually, and multi-cat households where getting two cats to share time around one wand is impossible.
-
-<a class="affiliate-card" href="https://amazon.com/dp/B07F391BX2?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View PetFusion Ambush Electronic Toy on Amazon">
+<a class="affiliate-card" href="https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View ORSDA 3-in-1 Electronic Cat Toy on Amazon">
   <span class="affiliate-card-label">Automated Wand Pick</span>
-  <span class="affiliate-card-title">PetFusion Ambush Electronic Toy</span>
-  <span class="affiliate-card-meta">Randomized feather motion that keeps fast, high-drive cats engaged.</span>
+  <span class="affiliate-card-title">ORSDA 3-in-1 Electronic Cat Toy</span>
+  <span class="affiliate-card-meta">Moving feather, fluttering butterfly and track balls.</span>
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 

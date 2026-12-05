@@ -66,7 +66,7 @@ Some cats solve a rolling ball in a day. For those cats, a stationary puzzle wit
 
 These also work for cats who do not chase a ball but will happily dig and fish for food in one spot.
 
-**What helps:** A [Catit Senses Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) stands kibble up in tall tubes your cat has to paw and dig the food out of, mimicking the act of fishing prey out of a burrow. It works for dry food and larger treats, and resists being "solved" the way a simple ball can be. For the full comparison of designs, see our guide to the [best puzzle feeders for fast eaters](/blog/best-puzzle-feeders-cats).
+**What helps:** A [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20) has recessed food cups. The listing says it can hold wet or dry food and treats. For the full comparison of designs, see our guide to the [best puzzle feeders for fast eaters](/blog/best-puzzle-feeders-cats).
 
 ## How to Introduce Any Puzzle Feeder
 

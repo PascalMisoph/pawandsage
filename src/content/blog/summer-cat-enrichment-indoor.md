@@ -63,13 +63,13 @@ A window view is all-day passive enrichment that asks nothing of your cat physic
 
 On hot days, the best enrichment often uses height rather than speed. A shelf, tree, or wall route lets your cat climb, watch, scratch, and nap without turning the room into a racetrack. This matters most in small homes, where the floor plan gets boring fast.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) gives you a wall-mounted route with steps, a condo, a scratch area, and a post. Use it as a vertical-enrichment option, not a magic boredom cure: placement, secure mounting, and whether your cat enjoys height all matter.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) gives you a wall-mounted route with wooden shelves, a long perch and sisal posts. Use it as a vertical-enrichment option, not a magic boredom cure: placement, secure mounting, and whether your cat enjoys height all matter.
 
 ## 7. Turn a Doorway Into a Short Foraging Game
 
 If your cat still wants a little action, make the movement purposeful and brief. A treat-dispensing toy gives a cat something to investigate, paw, and solve without the sustained chase that can be too much during the hottest part of the day.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) fits the "short hunting puzzle" role: it hangs from a doorway and combines a treat dispenser with feathers and a bell. Check the attachment, supervise the first sessions, and inspect it regularly; hanging toys are enrichment only when they stay secure and your cat is using them safely.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) fits the "short hunting puzzle" role: it hangs from a doorway and combines a treat dispenser with a feather teaser. Check the attachment, supervise the first sessions, and inspect it regularly; hanging toys are enrichment only when they stay secure and your cat is using them safely.
 
 ## 8. Rotate Toys Instead of Adding Them
 

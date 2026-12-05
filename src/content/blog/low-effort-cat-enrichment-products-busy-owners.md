@@ -41,7 +41,7 @@ Hydration is not usually framed as enrichment, but for cats it can be. Moving wa
 <aside class="product-card" aria-label="Product pick: PETALPAW Wireless Cat Water Fountain">
 <span class="product-card-label">Top pick</span>
 <p class="product-card-name"><a class="product-card-title-link" href="https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&amp;campaignId=amzn1.campaign.I9OHHSB9H5MR&amp;linkCode=tr1&amp;tag=pawandsage21-20&amp;linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987" target="_blank" rel="sponsored nofollow noopener">PETALPAW Wireless Cat Water Fountain</a></p>
-<p class="product-card-why">A cordless stainless fountain with a visible water window and flow modes, so fresh moving water goes wherever your cat prefers to drink.</p>
+<p class="product-card-why">A wall-mounted wooden set with a long perch and sisal posts, per the listing.</p>
 <p class="product-card-best"><strong>Best for:</strong> Busy owners who want an easy hydration upgrade</p>
 <a class="product-card-cta" href="https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&amp;campaignId=amzn1.campaign.I9OHHSB9H5MR&amp;linkCode=tr1&amp;tag=pawandsage21-20&amp;linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
 <span class="product-card-note">Affiliate link. Prices and deals change often, so check the current price on Amazon.</span>
@@ -53,13 +53,13 @@ Use the [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK
 
 After setup, vertical space works every day. Your cat can climb, observe, scratch, and rest while you are busy.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) is useful because it creates a route with steps, a condo, scratch area, and post instead of one lonely shelf.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) set is useful because it creates a route with wooden shelves, a long perch and sisal posts instead of one lonely shelf.
 
 ## 3. Food Work You Can Repeat
 
 The best busy-owner enrichment turns part of a meal into work. Treat balls, lick mats, beginner puzzles, and short dispenser games all help if you rotate them.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) fits short supervised food-work sessions for cats who like pawing and movement. It is not the toy to leave out blindly before you know how your cat uses it.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) fits short supervised food-work sessions for cats who like pawing and movement. It is not the toy to leave out blindly before you know how your cat uses it.
 
 ## 4. A Window Setup
 

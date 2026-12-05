@@ -64,7 +64,7 @@ A slow feeder can help pace meals by making each bite take a little more work.
 
 - **Beginner who likes to bat things.** [PetSafe SlimCat](https://amazon.com/dp/B0018CE8LG?tag=pawandsage21-20).
 - **Cat prefers a stationary puzzle.** [TRIXIE Cat Activity Flip Board](https://amazon.com/dp/B08C53X29M?tag=pawandsage21-20).
-- **Cat already scoops kibble with a paw.** [Catit Senses 2.0 Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20).
+- **Cat already scoops kibble with a paw.** [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20).
 - **Cat has mastered an easy puzzle.** [Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20).
 
 Use a portion of your cat’s regular ration and start with food in plain sight. [AAFP feline feeding consensus](https://catvets.com/resource/how-to-feed-how-to-feed-a-cat-consensus-statement/).
@@ -150,15 +150,15 @@ It will not slow experienced cats as much as a harder feeder. Once they memorize
 
 **Best for:** Cats that like to use their paws, owners who want a stable feeder, and cats ready for a slight challenge.
 
-### [Catit Senses 2.0 Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20): Best for Pawing Cats
+### [Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20): Best for Pawing Cats
 
-[Catit Senses 2.0 Digger](https://amazon.com/dp/B015P13QMM?tag=pawandsage21-20) uses vertical tubes that your cat has to fish food out of with one paw.
+[Silicone Cat Digger Puzzle Feeder](https://www.amazon.com/dp/B0C5RMVHM2?tag=pawandsage21-20) has recessed food cups your cat can reach into with a paw.
 
 **Who should skip it:** Your cat will only eat food they can reach without pawing.
 
 That digging motion is satisfying for cats who already paw at water glasses, gaps, boxes, or couch cushions. It also creates a more focused feeding session than a simple bowl.
 
-The tubes can be too narrow for some larger cats, and it is still mainly a dry food feeder. But for paw motivated cats, it is a strong middle difficulty option.
+Check that your cat can reach into the cups comfortably. The listing says the feeder works with wet food, dry food and treats.
 
 **Best for:** Cats that fish and paw at objects, medium difficulty feeding, and rotating with flatter puzzle boards.
 

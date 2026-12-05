@@ -46,7 +46,7 @@ Many cats interrupt because they want proximity, not chaos. Put a bed, shelf, bo
 
 If floor space is tight, go vertical.
 
-**What helps:** The [Lynadri Cat Wall Shelves 5-in-1](https://www.amazon.com/dp/B0GWQ42WLQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.38JYHVPCJO618&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.38JYHVPCJO618_1782828464101) can turn a wall near the office into a climb-rest-watch route with steps, a condo, a scratch area, and a post. That gives your cat a place to be involved without occupying your laptop.
+**What helps:** The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) can turn a wall near the office into a climb-rest-watch route with wooden shelves, a long perch and sisal posts. That gives your cat a place to be involved without occupying your laptop.
 
 ## Use Food Work for Calls
 
@@ -54,7 +54,7 @@ Keep one quiet puzzle for meetings. It should be easy enough that your cat does 
 
 For more active cats, use a treat dispenser before the meeting rather than during it.
 
-**What helps:** The [NHCASURUE Hanging Door-Frame Treat Dispenser](https://www.amazon.com/dp/B0GVSZWH2B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1EX7RUBYS4MHA&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1EX7RUBYS4MHA_1782828550693) is better as a short pre-call hunting puzzle than an unsupervised all-day toy. Test it while you are home, check the attachment, and put it away if your cat chews parts.
+**What helps:** The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) is better as a short pre-call hunting puzzle than an unsupervised all-day toy. Test it while you are home, check the attachment, and put it away if your cat chews parts.
 
 ## Schedule Cat Breaks Before Cat Breakdowns
 
