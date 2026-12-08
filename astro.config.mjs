@@ -1,9 +1,32 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import rehypeAffiliateLinks from './src/lib/rehype-affiliate-links.mjs';
 import rehypeFunnelBox from './src/lib/rehype-funnel-box.mjs';
 import rehypeTableScroll from './src/lib/rehype-table-scroll.mjs';
+
+// lastmod for blog posts in the sitemap: frontmatter `updatedDate ?? pubDate`.
+// Other pages (home, hubs, guides, about...) get no lastmod rather than a fake build time.
+function readPostLastmods() {
+  const dir = path.resolve('./src/content/blog');
+  const lastmods = new Map();
+  for (const file of fs.readdirSync(dir)) {
+    if (!/\.mdx?$/.test(file)) continue;
+    const frontmatter = fs.readFileSync(path.join(dir, file), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+    const field = (name) => frontmatter.match(new RegExp(`^${name}:\\s*['"]?([^'"\\r\\n#]+?)['"]?\\s*$`, 'm'))?.[1];
+    const value = field('updatedDate') ?? field('pubDate');
+    if (!value) continue;
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) continue;
+    // Keep date-only values as dates; full timestamps stay full ISO timestamps.
+    const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : date.toISOString();
+    lastmods.set(file.replace(/\.mdx?$/, ''), lastmod);
+  }
+  return lastmods;
+}
+const postLastmods = readPostLastmods();
 
 export default defineConfig({
   site: 'https://www.pawandsage.com',
@@ -16,6 +39,16 @@ export default defineConfig({
     mdx(),
     sitemap({
       filter: (page) => !page.includes('/draft/') && !page.includes('/catplay'),
+      serialize(item) {
+        const slug = new URL(item.url).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
+        const lastmod = slug ? postLastmods.get(slug) : undefined;
+        if (lastmod) {
+          item.lastmod = lastmod;
+        } else {
+          delete item.lastmod;
+        }
+        return item;
+      },
     }),
   ],
   markdown: {
