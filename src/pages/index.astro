@@ -11,7 +11,15 @@ import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 
 const allPosts = await getBlogPosts(({ data }) => !data.draft);
 const postById = new Map(allPosts.map((post) => [post.id, post]));
-const featuredSlugs = ['cat-proof-christmas-tree', 'best-gifts-for-cat-lovers', 'best-automatic-litter-box-multiple-cats', 'litter-robot-alternatives'];
+// Holiday block: four Christmas guides plus the two litter-box money pages (2-column grid, 3 rows).
+const featuredSlugs = [
+  'cat-proof-christmas-tree',
+  'best-gifts-for-cat-lovers',
+  'cat-stocking-stuffers',
+  'holiday-plants-toxic-to-cats',
+  'best-automatic-litter-box-multiple-cats',
+  'litter-robot-alternatives',
+];
 const featuredPosts = featuredSlugs
   .map((slug) => postById.get(slug))
   .filter((post): post is (typeof allPosts)[number] => post !== undefined);
@@ -83,7 +91,7 @@ const schema = [
     path: '/',
     image: '/home-header-premium-wide.png',
     about: 'Cat behavior, indoor enrichment, and new cat care',
-    significantLinks: ['/blog', '/compare', '/blog/black-friday-cat-deals', '/start-here', '/how-we-pick', '/categories/behavior', '/categories/enrichment', '/categories/new-cat', '/indoor-cat-enrichment-checklist'],
+    significantLinks: ['/blog', '/compare', '/start-here', '/how-we-pick', '/categories/behavior', '/categories/enrichment', '/categories/new-cat', '/indoor-cat-enrichment-checklist'],
   }),
   buildFAQPageSchema(homeFaq),
   {
