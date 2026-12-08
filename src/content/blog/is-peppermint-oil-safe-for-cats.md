@@ -95,6 +95,8 @@ The Merck Veterinary Manual adds that signs can develop within minutes to hours,
 
 Never apply concentrated essential oils to a cat. Both the ASPCA and Merck say so directly.
 
+Peppermint-scented candles and diffuser blends tend to come out in candy-cane season along with the decorations. If you are decorating, also check our guide to [holiday plants toxic to cats](/blog/holiday-plants-toxic-to-cats).
+
 ## Related safety guides
 
 See the full traffic-light list of plants, foods and oils in our [cat safety hub](/guides/is-it-safe-for-cats), including [lavender](/blog/is-lavender-safe-for-cats), [eucalyptus](/blog/is-eucalyptus-safe-for-cats), [peppermint oil](/blog/is-peppermint-oil-safe-for-cats) and [tea tree oil](/blog/is-tea-tree-oil-safe-for-cats).

@@ -110,4 +110,6 @@ If you've made the three changes above and seen no improvement in three to four 
 
 For a full evening play routine that drains energy before bed, see [how to tire out a hyper cat](/blog/how-to-tire-out-a-cat). And if the wake-up call starts with your cat silently watching you from the foot of the bed, here is [why your cat stares at you](/blog/why-cat-stares-at-me).
 
+To turn that bedtime meal into a small hunt, serve the last meal of the evening in a [treat dispenser toy](/blog/best-treat-dispenser-toys-indoor-cats) so hunt, eat and sleep happen before you go to bed. If that meal is dry food, a [puzzle feeder](/blog/best-puzzle-feeders-cats) does the same job.
+
 If a scheduled feeder would help you hold the breakfast line, compare [PETLIBRO vs PetSafe automatic feeders](/blog/petlibro-vs-petsafe-automatic-feeder). For most cats, though, the 3 AM cat is a problem you accidentally created — and one you can deliberately untrain. The cycle exists for a reason. Match your evenings to it, and your nights get quiet.

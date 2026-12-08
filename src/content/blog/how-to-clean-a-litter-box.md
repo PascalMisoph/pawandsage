@@ -39,6 +39,8 @@ draft: false
 2. Top up litter to keep the depth cats prefer: **one to two inches** (ASPCA).
 3. Bag and bin the waste. The CDC recommends daily cleaning because the toxoplasmosis parasite becomes infectious 1 to 5 days after shedding. Wash your hands afterward.
 
+If daily scooping is hard to keep up, an [automatic litter box](/blog/best-automatic-litter-box) rakes waste for you, though it still needs emptying and regular deep cleaning.
+
 ## Weekly (or every few weeks): wash
 
 1. Empty all litter.
@@ -58,7 +60,7 @@ If a freshly washed box still smells, replace it. While you're at it, check size
 
 ## Accidents outside the box
 
-Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must be **neutralized, not just deodorized**, or the cat may return to the spot. If accidents keep happening, see [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box).
+Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must be **neutralized, not just deodorized**, or the cat may return to the spot. If accidents keep happening, see [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box), or our guide to a [cat peeing on the bed](/blog/cat-peeing-on-bed) if your bed has become the target.
 
 ## Make it easier
 

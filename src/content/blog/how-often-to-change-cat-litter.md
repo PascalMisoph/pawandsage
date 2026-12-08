@@ -44,13 +44,13 @@ draft: false
 
 ## Why daily scooping matters
 
-- **Your cat cares.** Cornell Feline Health Center says some cats refuse a box with any waste in it, and an unclean box is a top cause of avoidance.
+- **Your cat cares.** Cornell Feline Health Center says some cats refuse a box with any waste in it, and an unclean box is a top cause of avoidance. If that avoidance has already reached your duvet, read [why a cat pees on your bed](/blog/cat-peeing-on-bed).
 - **Your household's health.** The CDC advises changing the litter box **daily** because the toxoplasmosis parasite does not become infectious until **1 to 5 days** after it is shed in feces. If you are pregnant or have a weakened immune system, ask your doctor about litter box precautions.
 - **You spot problems early.** Scooping daily is how you notice more or bigger urine clumps, diarrhea, or no urine at all, all reasons to call your vet.
 
 ## Automatic litter boxes
 
-Self-cleaning boxes rake waste for you, but they still need emptying and periodic deep cleaning. The ASPCA notes many cats accept them readily, but if your cat starts eliminating outside the box, switch back to a traditional box. See [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4) and our [automatic litter box picks for multiple cats](/blog/best-automatic-litter-box-multiple-cats).
+Self-cleaning boxes rake waste for you, but they still need emptying and periodic deep cleaning. The ASPCA notes many cats accept them readily, but if your cat starts eliminating outside the box, switch back to a traditional box. See [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4) and our [automatic litter box picks for multiple cats](/blog/best-automatic-litter-box-multiple-cats). Still choosing your first [self-cleaning litter box](/blog/best-automatic-litter-box)? Start with our main picks.
 
 ## Picking a litter that is easy to maintain
 

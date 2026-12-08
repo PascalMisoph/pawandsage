@@ -57,11 +57,11 @@ The simplest game there is. Slide a plain ice cube across a hard floor and let y
 
 ## 5. The Floating Treat Bowl
 
-Half-fill a wide bowl or shallow tray with water and float a favorite kibble or a piece of cat-safe meat on top, or freeze a treat into a large ice block so it is revealed slowly. Your cat fishes, paws, and works the water — a cooling, low-energy puzzle that taps right into their hunting instinct. It pairs perfectly with the ideas in [water play for cats](/blog/cat-water-play-cooling-games).
+Half-fill a wide bowl or shallow tray with water and float a favorite kibble or a piece of cat-safe meat on top, or freeze a treat into a large ice block so it is revealed slowly. Your cat fishes, paws, and works the water — a cooling, low-energy puzzle that taps right into their hunting instinct. If your cat loves the fishing, [cat puzzle feeders](/blog/best-puzzle-feeders-cats) offer the same slow hunt without the water. It pairs perfectly with the ideas in [water play for cats](/blog/cat-water-play-cooling-games).
 
 ## 6. Frozen Toy Surprise
 
-Freeze a small cat-safe toy or a few treats inside a cup of water to make an "ice block," then set it in a shallow tray. As it melts, your cat gets a slow-reveal puzzle and a cool surface to bat at. It is mess-contained enrichment that can occupy a curious cat for ages.
+Freeze a small cat-safe toy or a few treats inside a cup of water to make an "ice block," then set it in a shallow tray. As it melts, your cat gets a slow-reveal puzzle and a cool surface to bat at. It is mess-contained enrichment that can occupy a curious cat for ages. On cooler days, skip the ice and hide the treats in one of these [treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) instead.
 
 ## Work These Into the Hot Hours
 
