@@ -5,7 +5,7 @@ import PostCard from '../components/PostCard.astro';
 import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { getBlogPosts } from '../lib/posts';
 import { pillars } from '../lib/pillars';
-import responsiveImageManifest from '../generated/responsive-image-manifest.json';
+import { buildImagePreloadHint } from '../lib/images';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_TAGLINE, SITE_URL } from '../lib/site';
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 
@@ -72,10 +72,10 @@ const homeFaq = [
   },
 ];
 const updatedDate = '2026-11-18';
-const heroEntry = responsiveImageManifest['/home-header-premium-wide.png'];
-const heroJpegVariants = heroEntry.variants.jpeg;
-const heroPreloadSrcset = heroJpegVariants.map((variant) => `${variant.src} ${variant.width}w`).join(', ');
-const heroPreloadHref = heroJpegVariants[heroJpegVariants.length - 1]?.src ?? '/home-header-premium-wide.png';
+// Preload exactly what <ResponsiveImage> renders (AVIF source, same sizes) so the hero downloads once.
+const heroPreloadHint = buildImagePreloadHint('/home-header-premium-wide.png', '100vw');
+// Card widths on this page: 1 column below 601px, 2 columns up to 900px, max 368px above.
+const cardSizes = '(min-width: 901px) 368px, (min-width: 601px) calc(50vw - 2.25rem), calc(100vw - 3rem)';
 const schema = [
   buildPageSchema({
     name: 'Paw & Sage',
@@ -107,14 +107,7 @@ const schema = [
   resourceHints={[
     { rel: 'dns-prefetch', href: '//www.pawandsage.com' },
     { rel: 'preconnect', href: SITE_URL, crossorigin: 'anonymous' },
-    {
-      rel: 'preload',
-      href: heroPreloadHref,
-      as: 'image',
-      imagesrcset: heroPreloadSrcset,
-      imagesizes: '100vw',
-      type: 'image/jpeg',
-    },
+    ...(heroPreloadHint ? [heroPreloadHint] : []),
   ]}
 >
   <section class="hero">
@@ -167,6 +160,7 @@ const schema = [
               readTime={post.data.readTime}
               image={post.data.heroImage}
               imageAlt={post.data.heroAlt}
+              imageSizes={cardSizes}
             />
           ))}
         </div>
@@ -192,6 +186,7 @@ const schema = [
               readTime={post.data.readTime}
               image={post.data.heroImage}
               imageAlt={post.data.heroAlt}
+              imageSizes={cardSizes}
             />
           ))}
         </div>

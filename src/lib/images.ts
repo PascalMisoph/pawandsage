@@ -31,26 +31,28 @@ export function getResponsiveImageMeta(src?: string) {
   return entry;
 }
 
+/**
+ * Preload hint for an LCP hero rendered with <ResponsiveImage>. It must describe the
+ * exact candidate the browser picks from the <picture>: the first <source> is AVIF, so
+ * preload the AVIF srcset with the same `sizes`. (Preloading the JPEG made the hero
+ * download twice.) Browsers without AVIF support skip a preload whose type they can't
+ * decode, so they don't waste a request either.
+ */
 export function buildImagePreloadHint(src: string, sizes: string) {
   const entry = getResponsiveImageMeta(src);
-  if (!entry?.variants.jpeg?.length) {
-    return null;
-  }
-
-  const srcset = entry.variants.jpeg.map((variant) => `${variant.src} ${variant.width}w`).join(', ');
-  const href = entry.variants.jpeg[entry.variants.jpeg.length - 1]?.src;
-
-  if (!href) {
+  const variants = entry?.variants.avif;
+  if (!variants?.length) {
     return null;
   }
 
   return {
     rel: 'preload',
-    href,
+    href: variants[variants.length - 1].src,
     as: 'image',
-    imagesrcset: srcset,
+    imagesrcset: variants.map((variant) => `${variant.src} ${variant.width}w`).join(', '),
     imagesizes: sizes,
-    type: 'image/jpeg',
+    type: 'image/avif',
+    fetchpriority: 'high',
   };
 }
 

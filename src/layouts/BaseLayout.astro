@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/fraunces';
-import '@fontsource-variable/fraunces/full-italic.css';
+import '@fontsource-variable/fraunces/opsz-italic.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { getShareImage } from '../lib/images';
@@ -31,6 +31,7 @@ export interface Props {
     imagesrcset?: string;
     imagesizes?: string;
     crossorigin?: string;
+    fetchpriority?: string;
   }>;
 }
 
@@ -152,7 +153,29 @@ const siteSchemas = [
       gtag('js', new Date());
       gtag('config', 'G-DSMFYSN9P6', { anonymize_ip: true });
     </script>
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-DSMFYSN9P6"></script>
+    <!-- gtag.js (~180 KB) is injected after the load event (+ idle time) so it doesn't compete with the hero image and fonts. Hits queued in dataLayer above are sent once it loads. -->
+    <script is:inline>
+      (function () {
+        function loadGtag() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DSMFYSN9P6';
+          document.head.appendChild(s);
+        }
+        function schedule() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadGtag, { timeout: 3000 });
+          } else {
+            setTimeout(loadGtag, 1500);
+          }
+        }
+        if (document.readyState === 'complete') {
+          schedule();
+        } else {
+          window.addEventListener('load', schedule, { once: true });
+        }
+      })();
+    </script>
     <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="8c9f1838-9f01-4fe0-ad14-077443c97ca5" data-domains="www.pawandsage.com"></script>
     <meta name="author" content={PERSON.name} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

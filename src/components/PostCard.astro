@@ -10,9 +10,20 @@ export interface Props {
   readTime?: string;
   image?: string;
   imageAlt?: string;
+  imageSizes?: string;
 }
 
-const { href, title, description, category, pubDate, readTime, image, imageAlt = '' } = Astro.props;
+const {
+  href,
+  title,
+  description,
+  category,
+  pubDate,
+  readTime,
+  image,
+  imageAlt = '',
+  imageSizes = '(min-width: 901px) 350px, (min-width: 601px) 50vw, 100vw',
+} = Astro.props;
 
 const formattedDate = pubDate.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -35,7 +46,7 @@ const categoryLabels = {
       <ResponsiveImage
         src={image}
         alt={imageAlt}
-        sizes="(min-width: 901px) 350px, (min-width: 601px) 50vw, 100vw"
+        sizes={imageSizes}
         loading="lazy"
         decoding="async"
         pictureClass="post-card-picture"
