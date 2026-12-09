@@ -84,6 +84,6 @@ For the bigger routine, use the [summer grooming checklist for indoor cats](/blo
 
 Cat wipes are best for surface messes on otherwise healthy skin. If the problem is repeated, painful, smelly, sticky, or medical-looking, wipes are the wrong level of response.
 
-Wipes help with the fur that is already loose. They do not replace brushing. For heavy shedding seasons, see [why cats shed so much in summer](/blog/cat-shedding-summer) and the brushing routine that controls it.
+Wipes help with the fur that is already loose. They do not replace brushing. For heavy shedding seasons, see [why cats shed so much in summer](/blog/cat-shedding-summer) and the brushing routine that controls it. To choose the brush itself, our [cat brushes for shedding guide](/blog/best-cat-brushes-for-shedding) matches slickers, combs and deshedding tools to coat type.
 
 Use them lightly. Keep them practical. Let your cat say no.

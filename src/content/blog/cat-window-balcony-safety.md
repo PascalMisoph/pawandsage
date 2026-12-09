@@ -51,7 +51,7 @@ You have a few good options, from simple to thorough:
 
 **Limit the opening.** Many windows can be opened just a few inches — too narrow for a cat to fit — and locked there. Top-opening (awning) windows are safer than ones a cat can reach the sill of.
 
-**Balconies need full enclosure.** A balcony is not safe with a railing alone; cats fit through and over gaps that look far too small. Netting or mesh across the whole space is the only reliable answer, and never leave a cat on an open balcony unsupervised.
+**Balconies need full enclosure.** A balcony is not safe with a railing alone; cats fit through and over gaps that look far too small. Netting or mesh across the whole space is the only reliable answer, and never leave a cat on an open balcony unsupervised. If you would rather give your cat a fully enclosed outdoor spot, our guide to [catios and outdoor cat enclosures](/blog/best-catio-outdoor-cat-enclosures) compares window boxes, wooden kits and DIY builds.
 
 ## Keep the View Without the Risk
 

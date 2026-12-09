@@ -22,6 +22,9 @@ sources:
   - title: "Litter Box Problems"
     url: "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/litter-box-problems"
     publisher: "ASPCA"
+  - title: "Feeding Orphaned Kittens"
+    url: "https://vcahospitals.com/know-your-pet/feeding-orphaned-kittens"
+    publisher: "VCA Animal Hospitals"
 faq:
   - question: "How long does it take to litter train a kitten?"
     answer: "Often not long. VCA says most cats prefer eliminating in litter and often find the box on their own. Keep the kitten in one room until they use it consistently."
@@ -57,6 +60,8 @@ VCA suggests trying a different litter, removing any cover, or moving the box, o
 VCA notes not all robotic litter boxes are suitable for young kittens. Check the age and weight limits before using one. More in our [Litter-Robot comparison](/blog/litter-robot-4-vs-5-vs-evo).
 
 ## Next steps
+
+A kitten still on the bottle is not ready for this yet: VCA says kittens cannot urinate or defecate on their own until about three weeks of age, so our [kitten milk replacement guide](/blog/kitten-milk-replacement) covers formula, bottle feeding and when to call a vet.
 
 - [New kitten checklist](/blog/new-kitten-checklist)
 - [Best cat litter](/blog/best-cat-litter)

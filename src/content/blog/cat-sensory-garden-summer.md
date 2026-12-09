@@ -68,6 +68,6 @@ You do not need a yard or a green thumb:
 
 ## A Safe Taste of the Outdoors
 
-If your cat longs to be outside but free roaming is not safe, a sensory garden is one of the best substitutes there is — a slice of the natural world they can touch, smell, and taste without any risk. Pair it with safe outdoor options from [letting your cat outside safely](/blog/let-cat-outside-safely), and a window view from [cat window and balcony safety](/blog/cat-window-balcony-safety), and even a fully indoor cat gets a rich, green summer.
+If your cat longs to be outside but free roaming is not safe, a sensory garden is one of the best substitutes there is — a slice of the natural world they can touch, smell, and taste without any risk. Pair it with safe outdoor options from [letting your cat outside safely](/blog/let-cat-outside-safely), and a window view from [cat window and balcony safety](/blog/cat-window-balcony-safety), and even a fully indoor cat gets a rich, green summer. Balcony and garden time can bring fleas and ticks indoors, so see [how to get rid of fleas on cats](/blog/get-rid-of-fleas-on-cats) for prevention and tick checks.
 
 *We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily enrichment and habits, so you can see what makes their day.*

@@ -99,7 +99,7 @@ Collapsible fabric tunnels are around $15 and unlock hours of stalking and ambus
 
 ### 13. A bird feeder outside the window
 
-Mount a bird feeder where your cat can see it. The first week you do this, you'll find your cat parked at the window for hours.
+Mount a bird feeder where your cat can see it. The first week you do this, you'll find your cat parked at the window for hours. If your cat wants more than the view, supervised outings in a [cat harness](/blog/best-cat-harness) or a [cat stroller](/blog/best-cat-strollers) add new sights and smells; practice indoors first and let your cat set the pace.
 
 ### 14. A small water fountain
 
