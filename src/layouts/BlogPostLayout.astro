@@ -8,6 +8,7 @@ import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { buildImageObject, buildImagePreloadHint } from '../lib/images';
 import { buildFAQPageSchema, buildItemListSchema, type ItemListEntry } from '../lib/schema';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_LANGUAGE, SITE_URL } from '../lib/site';
+import { merchantFor } from '../lib/rehype-affiliate-links.mjs';
 
 export interface RelatedPost {
   href: string;
@@ -60,6 +61,25 @@ const { frontmatter, relatedPosts = [], itemList = [] } = Astro.props as {
 
 const { clusterContext } = Astro.props as { clusterContext?: ClusterContext };
 const { title, seoTitle, description, pubDate, updatedDate, category, readTime, heroImage, heroAlt = '', tags = [], sources = [], faq = [], safety } = frontmatter;
+
+// Affiliate links in the frontmatter Sources list bypass the rehype plugin,
+// so tag them here with the same Umami attributes (position sources-N).
+const articleSlug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
+let sourceAffiliateCount = 0;
+const sourceLinks = sources.map((source) => {
+  const merchant = merchantFor(source.url);
+  if (!merchant) return { source, rel: 'noopener noreferrer', tracking: null };
+  sourceAffiliateCount += 1;
+  return {
+    source,
+    rel: 'sponsored nofollow noopener noreferrer',
+    tracking: {
+      merchant,
+      position: `sources-${sourceAffiliateCount}`,
+      product: String(source.title).replace(/\s+/g, ' ').trim().slice(0, 120),
+    },
+  };
+});
 const verdictText = { safe: 'Non-toxic / safe', caution: 'Use caution', toxic: 'Toxic to cats' } as const;
 
 const formattedDate = new Date(pubDate).toLocaleDateString('en-US', {
@@ -217,9 +237,18 @@ const schema = [
             This article cites {sources.length} source{sources.length === 1 ? '' : 's'} in the text. They are linked below.
           </p>
           <ul>
-            {sources.map((source) => (
+            {sourceLinks.map(({ source, rel, tracking }) => (
               <li>
-                <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
+                <a
+                  href={source.url}
+                  target="_blank"
+                  rel={rel}
+                  data-umami-event={tracking ? 'affiliate-click' : undefined}
+                  data-umami-event-merchant={tracking?.merchant}
+                  data-umami-event-article={tracking ? articleSlug : undefined}
+                  data-umami-event-position={tracking?.position}
+                  data-umami-event-product={tracking?.product}
+                >{source.title}</a>
                 {source.publisher && <span> ({source.publisher})</span>}
               </li>
             ))}
