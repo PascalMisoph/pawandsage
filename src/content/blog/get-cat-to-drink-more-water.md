@@ -2,7 +2,7 @@
 title: "How to Get Your Cat to Drink More Water in Summer (9 Tricks)"
 description: "Cats are poor drinkers, and summer heat makes mild dehydration risky. Nine vet-informed tricks to get your cat drinking more, from fountains to food."
 pubDate: 2026-07-10
-updatedDate: 2026-07-10
+updatedDate: 2026-12-12
 category: "seasonal"
 tags: ["summer", "hydration", "water", "cat health", "kidney health"]
 readTime: "7 min read"
@@ -29,6 +29,10 @@ draft: false
 ---
 
 Cats are terrible at drinking water, and it is not their fault. They descend from desert animals built to extract moisture from prey, so they have a weak thirst drive and tend to run slightly dehydrated even on a normal day. Add summer heat, and that small daily deficit becomes a real risk — for urinary and kidney health especially, both of which depend on a well-hydrated cat. The good news is that most cats will happily drink more; you just have to make the water worth their attention. Here are nine ways to do exactly that.
+
+Watch for warning signs that need a vet, including lethargy, sunken eyes, skin that stays "tented" when pinched, or noticeably less urine in the litter box. Cats with kidney or urinary history need extra attention in summer, so loop in your vet if you are concerned.
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 ## 1. Switch to a Fountain
 
@@ -80,7 +84,7 @@ Spread a thin layer of wet food, a watery topper, or a cat-safe broth on a [Lick
 
 ## How to Tell If It's Working
 
-A well-hydrated cat has moist gums, elastic skin that springs back when gently lifted, and produces normal amounts of urine. Watch for warning signs that need a vet: lethargy, sunken eyes, skin that stays "tented" when pinched, or noticeably less urine in the litter box. Cats with kidney or urinary history need extra attention in summer, so loop in your vet if you are concerned.
+A well-hydrated cat has moist gums, elastic skin that springs back when gently lifted, and produces normal amounts of urine.
 
 Hydration is one piece of the warm-weather picture. Pair it with a cool retreat and good airflow — see [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather) — and watch for the [warning signs of heatstroke](/blog/heatstroke-in-cats), since dehydration and overheating tend to arrive together.
 

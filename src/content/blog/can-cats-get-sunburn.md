@@ -2,7 +2,7 @@
 title: "Can Cats Get Sunburn? Sun Safety for Cats in Summer"
 description: "Yes, cats can get sunburned, and for some it's a real skin-cancer risk. Which cats are most vulnerable, the warning signs, and how to protect them."
 pubDate: 2026-07-15
-updatedDate: 2026-07-15
+updatedDate: 2026-12-12
 category: "seasonal"
 tags: ["summer", "sun safety", "cat health", "skin", "cat safety"]
 readTime: "6 min read"
@@ -54,6 +54,8 @@ Sunburn and early sun damage in cats show up as:
 That last group matters most. **Any sore, scab, or lesion on a cat's ear or nose that does not heal deserves a prompt vet visit**, because early squamous cell carcinoma is very treatable and late disease is not.
 
 ## How to Protect Your Cat Safely
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 The safest protection is not a product — it is managing exposure:
 

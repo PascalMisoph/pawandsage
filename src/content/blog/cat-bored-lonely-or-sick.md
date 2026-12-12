@@ -3,7 +3,7 @@ title: "Bored, Lonely, or Sick? How to Tell What's Wrong With Your Cat"
 seoTitle: "Is My Cat Bored, Lonely, or Sick? How to Tell the Difference"
 description: "Boredom, loneliness and illness can look alike in cats. How to tell the difference, what to do for each, and when a behavior change needs a vet."
 pubDate: 2026-05-29
-updatedDate: 2026-05-29
+updatedDate: 2026-12-12
 category: "behavior"
 tags: ["behavior", "health", "boredom", "indoor cats", "enrichment"]
 readTime: "7 min read"
@@ -56,6 +56,8 @@ Only once health is reasonably ruled out should you work through the behavioral 
 Boredom is the most common and the most fixable. The tell is *context*: it gets worse on flat, inactive days and better the moment you add stimulation.
 
 A bored cat often overeats or obsesses over food, gets destructive, picks fights with your ankles, or "creates" excitement by knocking things off shelves. Crucially, these cats respond fast to enrichment. Add a couple of outlets and you see improvement within days.
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 **What helps:** Start with foraging and play. Moving part of a meal into a puzzle like the [PetSafe SlimCat](https://amazon.com/dp/B0018CE8LG?tag=pawandsage21-20) gives the brain a job. For the full checklist of symptoms, see the [signs your cat is bored](/blog/signs-cat-is-bored) guide.
 

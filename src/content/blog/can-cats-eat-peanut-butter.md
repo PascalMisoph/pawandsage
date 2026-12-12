@@ -3,7 +3,7 @@ title: "Can Cats Eat Peanut Butter? Xylitol, Fat and Better Treats"
 seoTitle: "Can Cats Eat Peanut Butter? Xylitol & Safer Treats"
 description: "Peanut butter isn't toxic to cats unless it has xylitol, but it's a poor treat: high in fat and calories. Check the label, how much is too much, safer swaps."
 pubDate: 2026-11-18T16:00:00Z
-updatedDate: 2026-12-09T00:00:00Z
+updatedDate: 2026-12-12
 category: "health-safety"
 tags: ["can cats eat peanut butter?", "human foods for cats", "cat treats", "aspca people foods"]
 readTime: "4 min read"
@@ -44,7 +44,7 @@ faq:
   - question: "Does my peanut butter contain xylitol?"
     answer: "Read the ingredient list on your jar. Pet Poison Helpline notes xylitol may be described as a sugar alcohol; if in doubt, ask the manufacturer. We can't confirm the recipe of any specific brand."
   - question: "Is xylitol toxic to cats?"
-    answer: "Treat it as dangerous. The ASPCA says xylitol can cause low blood sugar and potentially liver damage in pets, and Pet Poison Helpline says low blood sugar can start within 10 to 15 minutes. Call a vet or poison line right away."
+    answer: "Most data on how quickly xylitol poisoning develops come from dogs, and data in cats are limited. VCA advises avoiding foods with xylitol. Treat any suspected exposure as an emergency and call your veterinarian, ASPCA Poison Control at (888) 426-4435, or Pet Poison Helpline at (855) 764-7661 immediately."
   - question: "Can cats eat peanut butter cookies or crackers?"
     answer: "No. Baked goods add sugar, salt, fat and sometimes xylitol or chocolate. The ASPCA lists xylitol, chocolate and excessively salty foods among foods to avoid."
   - question: "My cat licked a bit of plain peanut butter. Is that an emergency?"
@@ -61,7 +61,7 @@ Peanut butter itself is not on the ASPCA's list of toxic foods. Two things make 
 
 | Issue | Risk | Source |
 |---|---|---|
-| Xylitol (in some brands) | Low blood sugar and potential liver damage | ASPCA, Pet Poison Helpline, VCA |
+| Xylitol (in some brands) | Low blood sugar and potential liver damage reported in dogs. Data in cats are limited. | ASPCA, Pet Poison Helpline, VCA |
 | High fat | Vomiting, diarrhea, potentially pancreatitis | ASPCA (nuts) |
 | Calorie density | Easily blows the daily treat budget | VCA, WSAVA |
 | Sticky texture | Hard to swallow; WSAVA advises treats of a safe size and shape to reduce choking risk | WSAVA |
@@ -71,10 +71,10 @@ Peanut butter itself is not on the ASPCA's list of toxic foods. Two things make 
 
 Xylitol is a sugar substitute. Pet Poison Helpline lists it in [gums, mints, candies, baked goods, sauces, jams, toothpastes, chewable vitamins and more](https://www.petpoisonhelpline.com/poison/xylitol/), and VCA specifically mentions some peanut butters.
 
-- The ASPCA says xylitol can cause **low blood sugar (hypoglycemia) and potentially liver damage**, depending on the amount. Early signs include **vomiting, lethargy and loss of coordination**, which can progress to **seizures**. Liver damage can occur within **12 to 24 hours**.
-- Pet Poison Helpline says enough xylitol can cause **life-threatening low blood sugar, even within 10 to 15 minutes**, and **acute liver failure**, and that xylitol content varies widely between products.
+Most data on how quickly xylitol poisoning develops come from dogs, and data in cats are limited. VCA advises avoiding foods with xylitol. **Treat any suspected exposure as an emergency.** Call your veterinarian, [ASPCA Poison Control at (888) 426-4435](tel:+18884264435), or [Pet Poison Helpline at (855) 764-7661](tel:+18557647661) immediately.
 
-Most poison data on xylitol comes from dogs, and the sources above speak about "pets." Treat any xylitol exposure in a cat as urgent and call.
+- The ASPCA describes **low blood sugar (hypoglycemia)** and **vomiting, lethargy and loss of coordination**, which can progress to **seizures**. It reports possible liver damage within **12 to 24 hours**. [ASPCA guidance](https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets)
+- Pet Poison Helpline reports **life-threatening low blood sugar within as little as 10 to 15 minutes** and possible **acute liver failure** in its guidance on dogs. Xylitol content varies widely between products. [Pet Poison Helpline guidance](https://www.petpoisonhelpline.com/poison/xylitol/)
 
 ### Does my brand contain xylitol?
 
@@ -110,7 +110,7 @@ VCA lists foods such as **cooked meats, cooked eggs, cooked seafood and seedless
 
 ## When to call the vet
 
-Call your veterinarian if your cat vomits repeatedly, has diarrhea that does not settle, seems lethargic or stops eating, or if the food contained anything toxic such as onion, garlic, chocolate, grapes or xylitol. If xylitol is involved, call immediately: the ASPCA Animal Poison Control Center at [(888) 426-4435](tel:+18884264435) (a consultation fee may apply) or Pet Poison Helpline at [(855) 764-7661](tel:+18557647661) (an incident fee applies).
+Call your veterinarian if your cat vomits repeatedly, has diarrhea that does not settle, seems lethargic or stops eating, or if the food contained anything toxic such as onion, garlic, chocolate, grapes or xylitol. For any suspected xylitol exposure, call your veterinarian, the ASPCA Animal Poison Control Center at [(888) 426-4435](tel:+18884264435) (a consultation fee may apply), or Pet Poison Helpline at [(855) 764-7661](tel:+18557647661) (an incident fee applies) immediately.
 
 ## More cat food safety
 

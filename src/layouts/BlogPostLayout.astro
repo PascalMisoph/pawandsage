@@ -9,6 +9,7 @@ import { buildImageObject, buildImagePreloadHint } from '../lib/images';
 import { buildFAQPageSchema, buildItemListSchema, type ItemListEntry } from '../lib/schema';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_LANGUAGE, SITE_URL } from '../lib/site';
 import { merchantFor } from '../lib/rehype-affiliate-links.mjs';
+import { isUrgentHealthPost } from '../lib/funnels.mjs';
 
 export interface RelatedPost {
   href: string;
@@ -65,6 +66,7 @@ const { title, seoTitle, description, pubDate, updatedDate, category, readTime, 
 // Affiliate links in the frontmatter Sources list bypass the rehype plugin,
 // so tag them here with the same Umami attributes (position sources-N).
 const articleSlug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
+const showHealthSourcingNote = category === 'health-safety' || isUrgentHealthPost(articleSlug);
 let sourceAffiliateCount = 0;
 const sourceLinks = sources.map((source) => {
   const merchant = merchantFor(source.url);
@@ -234,7 +236,9 @@ const schema = [
         <section class="sources">
           <h2>Sources</h2>
           <p class="sources-note">
-            This article cites {sources.length} source{sources.length === 1 ? '' : 's'} in the text. They are linked below.
+            {showHealthSourcingNote
+              ? 'Pascal Misoph wrote this guide using the sources listed below. A licensed veterinarian has not reviewed this article. For advice about your cat, contact your veterinarian.'
+              : `This article cites ${sources.length} source${sources.length === 1 ? '' : 's'} in the text. They are linked below.`}
           </p>
           <ul>
             {sourceLinks.map(({ source, rel, tracking }) => (

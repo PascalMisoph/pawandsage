@@ -2,7 +2,7 @@
 title: "How Much Water Should a Cat Drink in Hot Weather?"
 description: "A practical summer hydration guide for cats: what normal drinking looks like, when to worry, and how to set up water stations without panic."
 pubDate: 2026-07-07
-updatedDate: 2026-07-07
+updatedDate: 2026-12-12
 category: "seasonal"
 tags: ["hydration", "summer", "cat health", "water"]
 readTime: "8 min read"
@@ -53,6 +53,8 @@ Start with the basics:
 Then decide whether a fountain solves a real problem.
 
 ## When a Fountain Helps
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 A fountain is useful when water needs to be more visible, more interesting, or easier to place away from the food bowl. It is not a medical device and it should not be framed as one.
 

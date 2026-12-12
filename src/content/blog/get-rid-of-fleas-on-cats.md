@@ -3,7 +3,7 @@ title: "How to Get Rid of Fleas on Cats: A Safe 3-Step Plan (Plus Tick Checks)"
 seoTitle: "How to Get Rid of Fleas on Cats: A Safe 3-Step Plan"
 description: "Treat the cat, comb daily, clean the home: the vet-backed way to end fleas on cats, the dog-product mistake that poisons cats, and how to check for ticks."
 pubDate: 2026-07-08
-updatedDate: 2026-12-09
+updatedDate: 2026-12-12
 category: "seasonal"
 tags: ["fleas", "ticks", "flea season", "cat health", "parasites", "cat safety"]
 readTime: "8 min read"
@@ -59,9 +59,9 @@ draft: false
 
 **Updated December 2026**
 
-**Quick answer:** Get rid of fleas on a cat in three steps at the same time: **(1)** treat the cat with a **vet-recommended flea product labeled for cats**, **(2)** **comb daily** with a fine flea comb, and **(3)** **wash bedding and vacuum** for several weeks, because most of the flea life cycle lives in your home, not on your cat. **Never use a dog flea product on a cat**: many contain permethrin, which PDSA calls extremely poisonous to cats. If your cat goes outdoors, add a **daily tick check** (CDC).
-
 > **Call your vet today if:** your cat is a young kitten with fleas (Cornell warns heavy flea loads can cause anemia in kittens), your cat has had a dog flea product applied or groomed a freshly treated dog, or you see drooling, wobbling, twitching, tremors or seizures after a flea treatment, which PDSA lists as signs of permethrin poisoning. These are not wait-and-see situations.
+
+**Quick answer:** Get rid of fleas on a cat in three steps at the same time: **(1)** treat the cat with a **vet-recommended flea product labeled for cats**, **(2)** **comb daily** with a fine flea comb, and **(3)** **wash bedding and vacuum** for several weeks, because most of the flea life cycle lives in your home, not on your cat. **Never use a dog flea product on a cat**: many contain permethrin, which PDSA calls extremely poisonous to cats. If your cat goes outdoors, add a **daily tick check** (CDC).
 
 Fleas thrive on warmth and humidity, which is why they feel like a summer problem. The Merck Veterinary Manual says a single female flea can lay up to 50 eggs a day, and the eggs, larvae and pupae live off the cat, in carpet, bedding and floor cracks. Only the adults stay on your cat. That is why fleas feel impossible to beat if you only treat the cat. Win the flea fight by treating the cat *and* the environment at the same time, and by avoiding one dangerous mistake.
 

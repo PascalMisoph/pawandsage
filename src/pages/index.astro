@@ -8,15 +8,18 @@ import { pillars } from '../lib/pillars';
 import { buildImagePreloadHint } from '../lib/images';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_TAGLINE, SITE_URL } from '../lib/site';
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
+import { showChristmasGuides } from '../lib/seasonal';
 
 const allPosts = await getBlogPosts(({ data }) => !data.draft);
 const postById = new Map(allPosts.map((post) => [post.id, post]));
-// Holiday block: four Christmas guides plus the two litter-box money pages (2-column grid, 3 rows).
+const includeChristmasGuides = showChristmasGuides();
 const featuredSlugs = [
-  'cat-proof-christmas-tree',
-  'best-gifts-for-cat-lovers',
-  'cat-stocking-stuffers',
-  'holiday-plants-toxic-to-cats',
+  ...(includeChristmasGuides ? [
+    'cat-proof-christmas-tree',
+    'best-gifts-for-cat-lovers',
+    'cat-stocking-stuffers',
+    'holiday-plants-toxic-to-cats',
+  ] : []),
   'best-automatic-litter-box-multiple-cats',
   'litter-robot-alternatives',
 ];
@@ -154,8 +157,8 @@ const schema = [
     <section class="recent-posts featured-guides">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Holiday picks</span>
-          <h2>Christmas guides and litter-box picks.</h2>
+          {includeChristmasGuides && <span class="eyebrow">Holiday picks</span>}
+          <h2>{includeChristmasGuides ? 'Christmas guides and litter-box picks.' : 'Featured litter-box guides.'}</h2>
         </div>
         <div class="posts-grid">
           {featuredPosts.map((post) => (

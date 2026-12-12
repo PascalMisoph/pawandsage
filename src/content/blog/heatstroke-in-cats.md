@@ -2,7 +2,7 @@
 title: "Heatstroke in Cats: The Warning Signs and What to Do Fast"
 description: "Heatstroke in cats can turn serious in minutes. The early warning signs, emergency steps that buy time, and how to cool a cat safely on the way to the vet."
 pubDate: 2026-07-03
-updatedDate: 2026-07-03
+updatedDate: 2026-12-12
 category: "seasonal"
 tags: ["summer", "heat", "cat health", "emergency", "cat safety"]
 readTime: "7 min read"
@@ -27,6 +27,20 @@ faq:
     answer: "Do not count on it. Mild overheating may resolve with cooling, but true heatstroke damages organs in ways that are not visible from the outside and can worsen for hours. Any cat showing heatstroke signs needs to be seen by a vet, even if it seems to improve after cooling."
 draft: false
 ---
+
+## What to Do Right Now
+
+**If you suspect heatstroke, call your veterinarian or an emergency clinic right away.**
+
+The goal is to cool your cat *gradually* while you arrange veterinary care. Cooling too aggressively can cause its own problems, so the method matters.
+
+1. **Move them somewhere cool and shaded immediately.** A tiled room, in front of a fan, out of any direct sun.
+2. **Offer water, but do not force it.** Let them drink if they will. Never pour water into the mouth of a wobbly or unresponsive cat.
+3. **Wet the fur with cool — not ice-cold — water.** Use a damp cloth or your hands on the paw pads, belly, ears, and armpits. Ice-cold water makes surface blood vessels clamp shut and can trap heat inside. Cool and steady wins.
+4. **Add airflow.** A fan over the damp fur dramatically speeds safe cooling through evaporation.
+5. **Call your vet as you go.** Tell them you are coming in with a suspected heatstroke. This is a same-hour emergency, not a wait-and-see.
+
+Stop active cooling once your cat seems more comfortable and is breathing more normally — over-cooling on the way to the clinic is a real risk. The vet still needs to check them even if they rally, because the dangerous damage from heatstroke happens on the inside.
 
 Heatstroke is the summer emergency most cat owners do not see coming, because cats are quiet about distress. A dog in trouble pants loudly and looks panicked. A cat in trouble goes still, breathes with its mouth open, and finds the coldest floor in the house. To an untrained eye it can look like a cat just being lazy in the heat. It is not. Open-mouth breathing in a cat is a red flag, and from there things can move fast.
 
@@ -62,18 +76,6 @@ Heatstroke is a progression. Catching it at the top of this list is what keeps i
 
 If you are seeing anything in the "worsening" or "emergency" groups, you are past prevention and into first aid plus an immediate vet trip.
 
-## What to Do Right Now
-
-The goal is to cool your cat *gradually* while you arrange veterinary care. Cooling too aggressively can cause its own problems, so the method matters.
-
-1. **Move them somewhere cool and shaded immediately.** A tiled room, in front of a fan, out of any direct sun.
-2. **Offer water, but do not force it.** Let them drink if they will. Never pour water into the mouth of a wobbly or unresponsive cat.
-3. **Wet the fur with cool — not ice-cold — water.** Use a damp cloth or your hands on the paw pads, belly, ears, and armpits. Ice-cold water makes surface blood vessels clamp shut and can trap heat inside. Cool and steady wins.
-4. **Add airflow.** A fan over the damp fur dramatically speeds safe cooling through evaporation.
-5. **Call your vet as you go.** Tell them you are coming in with a suspected heatstroke. This is a same-hour emergency, not a wait-and-see.
-
-Stop active cooling once your cat seems more comfortable and is breathing more normally — over-cooling on the way to the clinic is a real risk. The vet still needs to check them even if they rally, because the dangerous damage from heatstroke happens on the inside.
-
 ## The Cats at Highest Risk
 
 Some cats cross from hot to heatstroke far sooner, and deserve extra watching on a hot day:
@@ -87,6 +89,8 @@ Some cats cross from hot to heatstroke far sooner, and deserve extra watching on
 If your cat is in any of these groups, the prevention steps below are not optional in a heatwave.
 
 ## Preventing It in the First Place
+
+*We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 Almost all feline heatstroke is preventable with a few habits:
 

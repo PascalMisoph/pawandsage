@@ -1,8 +1,10 @@
 ---
+import { shoppingNavItem } from '../lib/seasonal';
+
 const navItems = [
   { href: '/blog', label: 'Journal' },
   { href: '/compare', label: 'Compare' },
-  { href: '/blog/black-friday-cat-deals', label: 'Black Friday' },
+  shoppingNavItem(),
   { href: '/categories/enrichment', label: 'Enrichment' },
   { href: '/categories/new-cat', label: 'New Cat' },
   { href: '/categories/behavior', label: 'Behavior' },
