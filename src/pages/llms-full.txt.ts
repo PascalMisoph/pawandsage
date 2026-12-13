@@ -20,7 +20,7 @@ export async function GET() {
     '## Site identity',
     `- Site URL: ${SITE_URL}`,
     '- Publisher: Paw & Sage',
-    '- Author and editor: Pascal Misoph',
+    '- Author and editor: Pascal Paternoga',
     `- About: ${SITE_URL}/about`,
     `- Editorial policy: ${SITE_URL}/editorial-policy`,
     `- Disclosure: ${SITE_URL}/disclosure`,

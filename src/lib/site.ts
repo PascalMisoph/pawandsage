@@ -29,9 +29,9 @@ export const ORGANIZATION_REFERENCE = {
 } as const;
 
 export const PERSON = {
-  name: 'Pascal Misoph',
+  name: 'Pascal Paternoga',
   givenName: 'Pascal',
-  familyName: 'Misoph',
+  familyName: 'Paternoga',
   url: `${SITE_URL}/author/pascal-misoph`,
   id: `${SITE_URL}/author/pascal-misoph#person`,
   jobTitle: 'Founder, writer, and editor',

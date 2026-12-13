@@ -6,7 +6,7 @@ Affiliate blog + Pinterest + Short-Form Video in the cat behavior niche.
 Part of a broader Financial Independence strategy alongside the CatPlay iOS app.
 
 ## Owner
-Pascal Misoph, 28 (born June 11, 1997). Project Manager at Wirtschaftsförderung Sachsen GmbH (WFS) in Dresden.
+Pascal Paternoga, 28 (born June 11, 1997). Project Manager at Wirtschaftsförderung Sachsen GmbH (WFS) in Dresden.
 Building Paw & Sage and CatPlay as side projects alongside full-time job.
 Long-term goal: emigrate with partner Pauline, achieve financial independence through location-independent digital income.
 Target: €6-8k net/month by age 32-34, €10-12k by 35.
