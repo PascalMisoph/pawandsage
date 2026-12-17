@@ -1,0 +1,60 @@
+---
+import { getTuftAndPawPromo, TUFT_AND_PAW_PROMO } from '../lib/promos.mjs';
+
+const promo = getTuftAndPawPromo();
+---
+
+<p>{TUFT_AND_PAW_PROMO.fallback}</p>
+{promo && <div data-tuft-and-paw-cutoff={promo.cutoff} hidden></div>}
+
+<script>
+  import type { getTuftAndPawPromo } from '../lib/promos.mjs';
+
+  const container = document.querySelector<HTMLElement>('[data-tuft-and-paw-cutoff]');
+  const buildCutoff = Number(container?.dataset.tuftAndPawCutoff);
+  if (container && Date.now() < buildCutoff) showOffers(container, buildCutoff);
+
+  async function showOffers(container: HTMLElement, buildCutoff: number) {
+    // Keep codes out of static HTML and reject offers even when an older build is served.
+    try {
+      const response = await fetch('/data/tuft-and-paw-offers.json');
+      if (!response.ok) return;
+      const promo: ReturnType<typeof getTuftAndPawPromo> = await response.json();
+      if (!promo) return;
+      const cutoff = Math.min(buildCutoff, promo.cutoff);
+      if (Date.now() >= cutoff) return;
+
+      const intro = document.createElement('p');
+      intro.textContent = `Tuft & Paw’s affiliate program listed these offers through ${promo.lastDay}. Confirm the terms at checkout.`;
+      const list = document.createElement('ul');
+      for (const { code, terms } of promo.offers) {
+        const item = document.createElement('li');
+        const label = document.createElement('strong');
+        label.textContent = code;
+        item.append(label, ` · ${terms}`);
+        list.append(item);
+      }
+      container.replaceChildren(intro, list);
+      container.hidden = false;
+
+      let timeout: number;
+      function expireOffers() {
+        window.clearTimeout(timeout);
+        const remaining = cutoff - Date.now();
+        if (remaining > 0) {
+          timeout = window.setTimeout(expireOffers, Math.min(remaining, 2_147_483_647));
+        } else {
+          container.hidden = true;
+          container.replaceChildren();
+          window.removeEventListener('pageshow', expireOffers);
+          document.removeEventListener('visibilitychange', expireOffers);
+        }
+      }
+      window.addEventListener('pageshow', expireOffers);
+      document.addEventListener('visibilitychange', expireOffers);
+      expireOffers();
+    } catch {
+      // The evergreen copy is already visible if the offers cannot be loaded.
+    }
+  }
+</script>

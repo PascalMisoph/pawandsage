@@ -31,18 +31,6 @@ export function buildDate(now: Date = new Date()): { year: number; month: number
   return { year, month, day };
 }
 
-// The 2026 promotion ran from Amazon's November 19 kickoff through Cyber Week on December 1.
-// Each campaign needs its own dates so the archive never becomes next year's seasonal link.
-const blackFridayStart = new Date('2026-11-19T00:00:00-05:00');
-const blackFridayEnd = new Date('2026-12-02T00:00:00-05:00');
-
-export function shoppingNavItem(now: Date = new Date()) {
-  if (now >= blackFridayStart && now < blackFridayEnd) {
-    return { href: '/blog/black-friday-cat-deals', label: 'Black Friday' };
-  }
-  return { href: '/guides/litter-box', label: 'Litter Box Guide' };
-}
-
 export function showChristmasGuides(now: Date = new Date()) {
   const { month, day } = buildDate(now);
   return month === 11 && day <= 26;

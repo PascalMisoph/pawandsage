@@ -11,10 +11,15 @@ const slug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
 const s = stickyFor(slug);
 ---
 {s && (
-  <div class="sticky-cta" id="sticky-cta" hidden role="complementary" aria-label="Recommended for this article">
+  <div class:list={['sticky-cta', { 'sticky-cta-affiliate': s.kind === 'affiliate' }]} id="sticky-cta" hidden role="complementary" aria-label="Recommended for this article">
     <div class="sticky-cta-body">
       <span class="sticky-cta-label">{s.label}</span>
-      {s.kind === 'affiliate' && <span class="sticky-cta-name">{s.name}</span>}
+      {s.kind === 'affiliate' && (
+        <>
+          <span class="sticky-cta-name">{s.name}</span>
+          <p class="sticky-cta-disclosure" id="sticky-cta-disclosure">We may earn a commission if you buy through this link.</p>
+        </>
+      )}
     </div>
     {s.kind === 'internal' ? (
       <a
@@ -29,6 +34,7 @@ const s = stickyFor(slug);
       <a
         class="sticky-cta-btn"
         href={s.href}
+        aria-describedby="sticky-cta-disclosure"
         target="_blank"
         rel="sponsored nofollow noopener"
         data-umami-event="affiliate-click"

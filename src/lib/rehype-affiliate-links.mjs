@@ -191,5 +191,47 @@ function visit(node, state, context = 'inline') {
 export default function rehypeAffiliateLinks() {
   return (tree, file) => {
     visit(tree, { article: slugFromFile(file), counts: {} });
+    ensureEarlyDisclosure(tree);
   };
+}
+
+const COMMISSION_DISCLOSURE = /\b(?:earn|receive|get) (?:\S+\s+){0,4}commissions?\b|\bas an Amazon Associate\b[^.]*\bearn\b/i;
+
+function firstAffiliateContext(node) {
+  if (
+    node.properties?.dataUmamiEvent === 'affiliate-click' ||
+    (node.type === 'raw' && /data-umami-event="affiliate-click"/i.test(node.value)) ||
+    node.name === 'ProductCard'
+  ) return 'link';
+
+  for (const child of node.children ?? []) {
+    const context = firstAffiliateContext(child);
+    if (context) return context;
+  }
+
+  // Check standalone disclosure paragraphs after their children so a link in
+  // the same paragraph still triggers an earlier notice.
+  if (node.tagName === 'p' && COMMISSION_DISCLOSURE.test(textOf(node))) return 'disclosure';
+  return null;
+}
+
+function ensureEarlyDisclosure(tree) {
+  for (const [index, node] of tree.children.entries()) {
+    const context = firstAffiliateContext(node);
+    if (context === 'disclosure') return;
+    if (context === 'link') {
+      // Placing this immediately before the purchase block keeps earlier
+      // editorial guidance, including urgent action, in reading order.
+      tree.children.splice(index, 0, {
+        type: 'element',
+        tagName: 'p',
+        properties: { className: ['disclosure'] },
+        children: [{
+          type: 'text',
+          value: 'We may earn a commission if you buy through links on this page, at no extra cost to you.',
+        }],
+      });
+      return;
+    }
+  }
 }

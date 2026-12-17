@@ -6,7 +6,7 @@ import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { getBlogPosts } from '../lib/posts';
 import { pillars } from '../lib/pillars';
 import { buildImagePreloadHint } from '../lib/images';
-import { ORGANIZATION_REFERENCE, PERSON, SITE_TAGLINE, SITE_URL } from '../lib/site';
+import { DEFAULT_SOCIAL_IMAGE, SITE_TAGLINE_LINES, SITE_URL } from '../lib/site';
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 import { showChristmasGuides } from '../lib/seasonal';
 
@@ -46,6 +46,14 @@ const buyingGuidePosts = buyingGuideSlugs
   .filter((slug) => !featuredSlugs.includes(slug))
   .map((slug) => postById.get(slug))
   .filter((post): post is (typeof allPosts)[number] => post !== undefined);
+const buyingTopics = [
+  { label: 'Automatic litter boxes', href: '/blog/best-automatic-litter-box' },
+  { label: 'Cat litter', href: '/blog/best-cat-litter' },
+  { label: 'Automatic feeders', href: '/blog/best-automatic-cat-feeders' },
+  { label: 'Water fountains', href: '/blog/best-cat-water-fountains-cats-not-drinking-enough' },
+  { label: 'Cat trees & furniture', href: '/blog/best-modern-cat-trees' },
+  { label: 'Cat cameras', href: '/blog/best-cat-cameras' },
+];
 // Topic guides (pillars) and quick-check chip lists so every cluster article is one click from home.
 const guideCards = pillars.map((pillar) => ({ href: `/guides/${pillar.slug}`, title: pillar.title.split(':')[0], description: pillar.description }));
 const safetyPosts = allPosts
@@ -69,7 +77,7 @@ const homeFaq = [
   {
     question: 'What kind of cat advice does Paw & Sage cover?',
     answer:
-      'Paw & Sage focuses on cat behavior, indoor enrichment, and the first weeks with a new cat, with an emphasis on practical routines that work in real homes.',
+      'Paw & Sage publishes research-based buying guides and product comparisons for cat essentials. The journal covers cat behavior, indoor enrichment, and the first weeks with a new cat.',
   },
   {
     question: 'Who writes Paw & Sage?',
@@ -79,40 +87,37 @@ const homeFaq = [
   {
     question: 'Where should I start if I am new here?',
     answer:
-      'Start with the journal if you want the latest articles, or go straight to Start Here if you want the best first reads for behavior, enrichment, and new cat care.',
+      'Browse the buying guides by product type or open Compare for side-by-side guides. If you are settling in with a new cat, Start Here brings together the guides you will need first.',
   },
 ];
 const updatedDate = '2026-11-18';
+const homeTitle = 'Independent Cat Buying Guides & Comparisons';
+const homeDescription = 'Research-based cat buying guides and product comparisons for litter boxes, feeders, fountains, and more. Find what fits your cat, home, and budget.';
+const heroAlt = 'A cat sits by a sunlit window in a warm living room.';
+const heroSizes = '100vw';
+const [claimOpening, claimPromise] = SITE_TAGLINE_LINES;
 // Preload exactly what <ResponsiveImage> renders (AVIF source, same sizes) so the hero downloads once.
-const heroPreloadHint = buildImagePreloadHint('/home-header-premium-wide.png', '100vw');
+const heroPreloadHint = buildImagePreloadHint(DEFAULT_SOCIAL_IMAGE, heroSizes);
 // Card widths on this page: 1 column below 601px, 2 columns up to 900px, max 368px above.
 const cardSizes = '(min-width: 901px) 368px, (min-width: 601px) calc(50vw - 2.25rem), calc(100vw - 3rem)';
 const schema = [
   buildPageSchema({
     name: 'Paw & Sage',
-    description: 'Calm, considered writing on cat behavior, indoor enrichment, and new cat care.',
+    description: homeDescription,
     path: '/',
-    image: '/home-header-premium-wide.png',
-    about: 'Cat behavior, indoor enrichment, and new cat care',
+    image: DEFAULT_SOCIAL_IMAGE,
+    about: 'Cat buying guides, product comparisons, behavior, and indoor enrichment',
     significantLinks: ['/blog', '/compare', '/start-here', '/how-we-pick', '/categories/behavior', '/categories/enrichment', '/categories/new-cat', '/indoor-cat-enrichment-checklist'],
   }),
   buildFAQPageSchema(homeFaq),
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Person',
-    name: PERSON.name,
-    url: PERSON.url,
-    description: PERSON.description,
-    jobTitle: PERSON.jobTitle,
-    worksFor: ORGANIZATION_REFERENCE,
-  },
 ];
 ---
 
 <BaseLayout
-  title="Cat Behavior, Enrichment & New Cat Care"
-  description={`Practical guides to cat behavior, indoor enrichment, and new cat care for a calmer home. ${SITE_TAGLINE}`}
-  image="/home-header-premium-wide.png"
+  title={homeTitle}
+  description={homeDescription}
+  image={DEFAULT_SOCIAL_IMAGE}
+  imageAlt={heroAlt}
   breadcrumbs={[{ name: 'Home', path: '/' }]}
   schema={schema}
   resourceHints={[
@@ -124,25 +129,25 @@ const schema = [
   <section class="hero">
     <div class="hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow">A journal for thoughtful cat people</span>
+        <span class="eyebrow">Independent cat buying guides</span>
         <h1 class="hero-title">
-          Understand the cat <span class="italic">in your home.</span>
+          {claimOpening} <span class="italic">{claimPromise}</span>
         </h1>
-        <p class="hero-tagline">{SITE_TAGLINE}</p>
+        <p class="hero-tagline">Research-based guides and comparisons to help you choose what fits your cat, your home, and your budget.</p>
         <div class="hero-actions">
-          <a href="/blog" class="btn btn-primary">Read the journal</a>
-          <a href="/start-here" class="btn btn-outline">New here? Start here</a>
+          <a href="#buying-guides" class="btn btn-primary">Explore buying guides</a>
+          <a href="/compare" class="btn btn-outline">Compare products</a>
         </div>
         <p class="hero-note">
-          Warm, research-aware guidance for the quiet cues that shape a richer indoor life.
+          Reader-supported · <a href="/how-we-pick">How we pick</a>
         </p>
       </div>
 
       <figure class="hero-visual-wrap">
         <ResponsiveImage
-          src="/home-header-premium-wide.png"
-          alt="A wide sunlit home interior with a cat seated by a window in a calm editorial setting."
-          sizes="100vw"
+          src={DEFAULT_SOCIAL_IMAGE}
+          alt={heroAlt}
+          sizes={heroSizes}
           loading="eager"
           decoding="async"
           fetchpriority="high"
@@ -150,6 +155,15 @@ const schema = [
           imgClass="hero-visual"
         />
       </figure>
+    </div>
+  </section>
+
+  <section id="buying-guides" class="quick-checks buying-topics" aria-labelledby="buying-guides-title" tabindex="-1">
+    <div class="container">
+      <h2 id="buying-guides-title">Find what fits your cat.</h2>
+      <ul class="chip-list">
+        {buyingTopics.map(({ label, href }) => <li><a href={href} class="chip">{label}</a></li>)}
+      </ul>
     </div>
   </section>
 
@@ -283,7 +297,7 @@ const schema = [
   <section class="trust-section">
     <div class="container trust-grid">
       <div class="trust-copy">
-        <span class="eyebrow">Why trust this journal</span>
+        <span class="eyebrow">Our method</span>
         <h2>Clear guidance, visible sources, and real editorial standards.</h2>
         <p>
           Paw &amp; Sage is written and edited by <a href="/about">Pascal Paternoga</a> and built around published feline welfare guidance, veterinary behavior resources, and practical home routines that are actually usable.
@@ -367,12 +381,12 @@ const schema = [
   }
 
   .hero-copy {
-    max-width: 31rem;
+    max-width: 33rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     min-height: inherit;
-    width: min(31rem, calc(100vw - 3rem));
+    width: min(33rem, calc(100vw - 3rem));
     padding: clamp(7rem, 10vw, 9rem) 0 clamp(3rem, 6vw, 4.5rem);
     position: relative;
     z-index: 2;
@@ -385,14 +399,16 @@ const schema = [
 
   .hero-title {
     margin-bottom: 1.25rem;
-    max-width: 10.5ch;
+    max-width: 14ch;
     font-size: clamp(3.25rem, 7vw, 5.3rem);
     line-height: 0.98;
     letter-spacing: -0.04em;
   }
 
   .hero-title .italic {
-    color: var(--terra-500);
+    display: block;
+    color: var(--terra-700);
+    text-wrap: balance;
   }
 
   .hero-tagline {
@@ -400,7 +416,7 @@ const schema = [
     font-style: italic;
     font-weight: 300;
     font-size: clamp(1.1rem, 2vw, 1.34rem);
-    color: var(--ink-soft);
+    color: var(--ink);
     line-height: 1.5;
     max-width: 29rem;
     margin: 0 0 2rem;
@@ -888,6 +904,7 @@ const schema = [
 
   .guides-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
   .quick-checks { padding: 3rem 0; }
+  .buying-topics { background: var(--cream-200); }
   .chip-list { list-style: none; padding: 0; margin: 1.25rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.45rem 0.85rem; border: 1px solid var(--color-border, #e3ddd2); border-radius: 999px; background: var(--color-surface, #fff); color: inherit; text-decoration: none; font-size: 0.92rem; line-height: 1.2; min-height: 44px; }
   .chip:hover { border-color: currentColor; }

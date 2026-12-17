@@ -77,7 +77,7 @@ If floor space is tight, use the wall instead of adding another piece of furnitu
 
 ## Best Cat Window Perch for Large Cats
 
-Big cats need a perch with a real weight rating, not a guess. The [Tuft & Paw Cloud Nine Window Hammock](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fcloud-nine-window-hammock) is rated by the maker for up to 30 lb and must be mounted on glass. Code **PURR20** is listed through December 31, 2026. Whatever you buy:
+Big cats need a perch with a real weight rating, not a guess. The [Tuft & Paw Cloud Nine Window Hammock](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fcloud-nine-window-hammock) is rated by the maker for up to 30 lb and must be mounted on glass. Whatever you buy:
 
 - Check the maker's weight limit and leave a margin above your cat's weight.
 - Mount suction cups on clean, smooth glass only, and press them again every week or two.

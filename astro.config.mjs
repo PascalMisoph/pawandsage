@@ -55,8 +55,8 @@ export default defineConfig({
     // Bump `version` whenever the plugin changes: it alters the config digest so
     // Astro's content cache (also restored on Vercel) re-renders every article.
     rehypePlugins: [
-      [rehypeFunnelBox, { version: 6 }],
-      [rehypeAffiliateLinks, { version: 4 }],
+      [rehypeFunnelBox, { version: 7 }],
+      [rehypeAffiliateLinks, { version: 5 }],
       [rehypeTableScroll, { version: 1 }],
     ],
     shikiConfig: {

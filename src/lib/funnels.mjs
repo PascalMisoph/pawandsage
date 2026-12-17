@@ -27,7 +27,7 @@ export const MONEY_PAGES = {
     cta: 'Compare the best cat litters',
     picks: [
       { name: "Dr. Elsey's Ultra Unscented", href: A('B0009X0QSY'), note: 'Unscented clumping clay' },
-      { name: 'Really Great Cat Litter OdorStop', href: TP('really-great-cat-litter-odorstop'), note: 'Odor-first, multi-cat (code TOFULITTER20)' },
+      { name: 'Really Great Cat Litter OdorStop', href: TP('really-great-cat-litter-odorstop'), note: 'Odor control for multi-cat homes' },
       { name: 'Fresh Step Simply Unscented Multi Cat', href: A('B07ZK3V87N'), note: 'Budget multi-cat clay' },
     ],
   },
@@ -116,7 +116,7 @@ export const MONEY_PAGES = {
     cta: 'See the window perch picks',
     picks: [
       { name: 'K&H Heated Kitty Sill Window Perch', href: A('B07PF1L6LP'), note: 'Heated sill perch' },
-      { name: 'Tuft & Paw Cloud Nine Window Hammock', href: TP('cloud-nine-window-hammock'), note: 'Rated to 30 lb (code PURR20)' },
+      { name: 'Tuft & Paw Cloud Nine Window Hammock', href: TP('cloud-nine-window-hammock'), note: 'Rated to 30 lb on glass' },
     ],
   },
   'cat-window-perch': {
@@ -217,7 +217,7 @@ export const MONEY_PAGES = {
     picks: [
       { name: 'Go Cat Da Bird Wand Toy', href: A('B001BOVEU4'), note: 'The toy cats actually use' },
       { name: 'K&H Thermo-Kitty Heated Cat Bed', href: A('B07HMVNXXS'), note: 'Winter warmth' },
-      { name: 'Tuft & Paw Cloud Nine Window Hammock', href: TP('cloud-nine-window-hammock'), note: 'Design gift (code PURR20)' },
+      { name: 'Tuft & Paw Cloud Nine Window Hammock', href: TP('cloud-nine-window-hammock'), note: 'Window perch for sunbathing' },
     ],
   },
 };

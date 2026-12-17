@@ -8,6 +8,8 @@ import { funnelFor } from './funnels.mjs';
 
 const el = (tagName, properties = {}, children = []) => ({ type: 'element', tagName, properties, children });
 const text = (value) => ({ type: 'text', value });
+const purchaseDisclosure = () =>
+  el('p', { className: ['funnel-note'] }, [text('Affiliate links. We may earn a commission at no extra cost to you.')]);
 
 function slugFromFile(file) {
   const path = file?.path ?? file?.history?.[file.history.length - 1] ?? '';
@@ -40,6 +42,7 @@ function topBox(slug, f) {
       internal(href, m.title, slug, 'funnel-top-text', f.target),
       text(':'),
     ]),
+    purchaseDisclosure(),
     el(
       'ul',
       { className: ['funnel-picks'] },
@@ -51,7 +54,6 @@ function topBox(slug, f) {
       ),
     ),
     internal(href, `${m.cta} →`, slug, 'funnel-top', f.target, 'funnel-cta'),
-    el('p', { className: ['funnel-note'] }, [text('Affiliate links. We may earn a commission at no extra cost to you.')]),
   ]);
 }
 
@@ -62,6 +64,7 @@ function endBlocks(slug, f) {
     out.push(
       el('aside', { className: ['funnel-box', 'funnel-box-end'], ariaLabel: 'Next step' }, [
         el('p', { className: ['funnel-eyebrow'] }, [text('Next step')]),
+        purchaseDisclosure(),
         el('p', { className: ['funnel-intro'] }, [
           text(`${m.problem} Start with our top pick, `),
           el('a', { href: m.picks[0].href, className: ['funnel-pick'] }, [text(m.picks[0].name)]),

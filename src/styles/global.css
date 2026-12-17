@@ -103,7 +103,8 @@ em,
 .skip-link {
   position: absolute;
   left: 1rem;
-  top: -3rem;
+  top: 1rem;
+  transform: translateY(calc(-100% - 1.25rem));
   z-index: 1000;
   padding: 0.75rem 1rem;
   background: var(--sage-900);
@@ -113,7 +114,7 @@ em,
 }
 
 .skip-link:focus {
-  top: 1rem;
+  transform: none;
 }
 
 .container {
@@ -574,6 +575,7 @@ a.funnel-cta {
 .sticky-cta-body { flex: 1; min-width: 0; display: grid; line-height: 1.25; }
 .sticky-cta-label { font-size: 0.8rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sticky-cta-name { font-size: 0.88rem; font-weight: 600; color: var(--sage-900); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sticky-cta-disclosure { margin-top: 0.25rem; font-size: 0.8rem; color: var(--ink-soft); }
 .sticky-cta-btn {
   flex: none;
   padding: 0.55rem 0.9rem;
@@ -599,6 +601,20 @@ a.funnel-cta {
   border-radius: 50%;
 }
 .sticky-cta-close:focus-visible, .sticky-cta-btn:focus-visible { outline: 2px solid var(--terra-500); outline-offset: 2px; }
+@media (max-width: 600px) {
+  .sticky-cta-affiliate:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .sticky-cta-affiliate .sticky-cta-btn {
+    grid-area: 2 / 1;
+    justify-self: start;
+  }
+  .sticky-cta-affiliate .sticky-cta-close {
+    grid-area: 1 / 2;
+    align-self: start;
+  }
+}
 @media (min-width: 1100px) {
   .sticky-cta {
     left: auto;
