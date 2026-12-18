@@ -1,0 +1,45 @@
+---
+import type { z } from 'zod';
+import { AFFILIATE_DISCLOSURE } from '../lib/affiliate-disclosure.mjs';
+import { affiliateAnchorProps, resolveOffers, type offerSchema } from '../lib/affiliate-links.mjs';
+
+interface Props {
+  offers: readonly z.input<typeof offerSchema>[];
+  productLabel: string;
+  pageSlug: string;
+  position: string;
+  productKey?: string;
+  limit?: 1 | 2;
+  disclosure?: 'local' | 'article';
+}
+
+const {
+  offers, productLabel, pageSlug, position, productKey, limit = 1, disclosure = 'local',
+} = Astro.props;
+const links = resolveOffers(offers, {
+  pageSlug,
+  position,
+  productKey,
+  productLabel,
+  pagePath: Astro.url.pathname,
+}).slice(0, limit);
+---
+
+{links.length ? (
+  <div class="offer-buttons" role="group" aria-label={productLabel} data-offer-disclosure={disclosure}>
+    {disclosure === 'local' && <p class="disclosure">{AFFILIATE_DISCLOSURE}</p>}
+    <div class="offer-buttons-links">
+      {links.map(link => <a class="product-card-cta" {...affiliateAnchorProps(link)}>{link.label}</a>)}
+    </div>
+  </div>
+) : (
+  <span data-affiliate-gap={productKey ?? productLabel}>{productLabel}</span>
+)}
+
+<style>
+  .offer-buttons-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+</style>

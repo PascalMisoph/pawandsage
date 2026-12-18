@@ -3,6 +3,7 @@ import path from 'node:path';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
+import { getRegistryDigest } from './src/lib/merchants.mjs';
 import rehypeAffiliateLinks from './src/lib/rehype-affiliate-links.mjs';
 import rehypeFunnelBox from './src/lib/rehype-funnel-box.mjs';
 import rehypeTableScroll from './src/lib/rehype-table-scroll.mjs';
@@ -27,6 +28,7 @@ function readPostLastmods() {
   return lastmods;
 }
 const postLastmods = readPostLastmods();
+const registryDigest = getRegistryDigest();
 
 export default defineConfig({
   site: 'https://www.pawandsage.com',
@@ -55,8 +57,8 @@ export default defineConfig({
     // Bump `version` whenever the plugin changes: it alters the config digest so
     // Astro's content cache (also restored on Vercel) re-renders every article.
     rehypePlugins: [
-      [rehypeFunnelBox, { version: 7 }],
-      [rehypeAffiliateLinks, { version: 5 }],
+      [rehypeFunnelBox, { version: 8, registryDigest }],
+      [rehypeAffiliateLinks, { version: 6, registryDigest }],
       [rehypeTableScroll, { version: 1 }],
     ],
     shikiConfig: {

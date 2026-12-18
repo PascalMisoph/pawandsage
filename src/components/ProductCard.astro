@@ -1,6 +1,6 @@
 ---
 /**
- * ProductCard: an Amazon affiliate pick for use inside MDX articles.
+ * ProductCard: an affiliate pick for use inside MDX articles.
  *
  * Usage (MDX):
  *   import ProductCard from '../../components/ProductCard.astro';
@@ -9,11 +9,17 @@
  *     bestFor="Cats who ignore still bowls" label="Top pick" />
  *
  * Plain .md articles can use the same markup (see global.css .product-card).
- * Prices are never hardcoded: the CTA always says "Check price on Amazon".
+ * The CTA uses a retailer label with no hardcoded price.
  *
  * The CTA and optional image link directly to the product. Each has its own
  * Umami position (productcard-N or image-N).
  */
+import { AFFILIATE_DISCLOSURE } from '../lib/affiliate-disclosure.mjs';
+import {
+  AMAZON_TAG, affiliateAnchorProps, affiliateNetworkForUrl, buildAmazonHref,
+  decorateLegacyAffiliate, inspectLegacyAffiliate,
+} from '../lib/affiliate-links.mjs';
+
 export interface Props {
   name: string;
   why: string;
@@ -32,61 +38,52 @@ export interface Props {
   store?: string;
 }
 
-const AMAZON_TAG = 'pawandsage21-20';
 const { name, why, bestFor, asin, href, label, image, imageAlt, store } = Astro.props;
 const position = Astro.props.position ?? 'productcard';
-const imagePosition = position.replace(/^productcard/, 'image');
+const imagePosition = position.startsWith('productcard') ? position.replace(/^productcard/, 'image') : `image-${position}`;
 const article =
-  Astro.props.article ?? Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '') ?? 'unknown';
+  Astro.props.article ?? (Astro.url.pathname.replace(/^\/blog\//, '/').split('/').filter(Boolean).join('-') || 'home');
 
 if (!asin && !href) {
   throw new Error(`ProductCard "${name}" needs an asin or href.`);
 }
 
-const url = href ?? `https://www.amazon.com/dp/${asin}?tag=${AMAZON_TAG}`;
-const isAmazon = /amazon\.|amzn\.to/i.test(url);
-const isAwin = /(^|\.)awin1?\.com$/i.test(new URL(url).hostname);
-const merchant = isAmazon ? 'amazon' : isAwin ? 'awin' : new URL(url).hostname.replace(/^www\./, '');
-const storeName = isAmazon ? 'Amazon' : store ?? 'the retailer';
+const url = href ?? buildAmazonHref(asin);
+const legacy = inspectLegacyAffiliate(url);
+const network = affiliateNetworkForUrl(url);
+const isAmazon = legacy?.merchantKey === 'amazon';
+const amazonHost = URL.parse(url)?.hostname;
+if (!isAmazon && (network === 'amazon' || amazonHost === 'www.amazon.com' || amazonHost === 'amazon.com')) {
+  throw new Error(`ProductCard "${name}" requires an Amazon US link with tag=${AMAZON_TAG}.`);
+}
+if (!legacy && network !== 'awin') throw new Error(`ProductCard "${name}" non-Amazon link must be an Awin tracking link.`);
 
-if (isAmazon && !url.includes(`tag=${AMAZON_TAG}`)) {
-  throw new Error(`ProductCard "${name}" link is missing tag=${AMAZON_TAG}.`);
-}
-if (!isAmazon && !isAwin) {
-  throw new Error(`ProductCard "${name}" non-Amazon link must be an Awin tracking link.`);
-}
+const context = { pageSlug: article, pagePath: Astro.url.pathname, productLabel: name };
+const link = decorateLegacyAffiliate(url, { ...context, position });
+const imageLink = image && link && decorateLegacyAffiliate(url, { ...context, position: imagePosition });
+const storeName = isAmazon ? 'Amazon' : store ?? 'the retailer';
+const productImage = image && { src: image, alt: imageAlt ?? name };
 ---
 
-<aside class="product-card" aria-label={`Product pick: ${name}`}>
+<aside class="product-card" aria-label={`Product pick: ${name}`} data-affiliate-gap={link ? undefined : url}>
+  {link && !Astro.props.article && <p class="disclosure">{AFFILIATE_DISCLOSURE}</p>}
   {label && <span class="product-card-label">{label}</span>}
-  {image && (
-    <a
-      class="product-card-image-link"
-      href={url}
-      target="_blank"
-      rel="sponsored nofollow noopener"
-      data-umami-event="affiliate-click"
-      data-umami-event-merchant={merchant}
-      data-umami-event-article={article}
-      data-umami-event-position={imagePosition}
-      data-umami-event-product={name}
-    ><img class="product-card-image" src={image} alt={imageAlt ?? name} loading="lazy" decoding="async" /></a>
-  )}
+  {productImage && (imageLink ? (
+    <a class="product-card-image-link" {...affiliateAnchorProps(imageLink)}>
+      <img class="product-card-image" {...productImage} loading="lazy" decoding="async" />
+    </a>
+  ) : (
+    <img class="product-card-image" {...productImage} loading="lazy" decoding="async" />
+  ))}
   <p class="product-card-name">{name}</p>
   <p class="product-card-why">{why}</p>
   {bestFor && (
     <p class="product-card-best"><strong>Best for:</strong> {bestFor}</p>
   )}
-  <a
-    class="product-card-cta"
-    href={url}
-    target="_blank"
-    rel="sponsored nofollow noopener"
-    data-umami-event="affiliate-click"
-    data-umami-event-merchant={merchant}
-    data-umami-event-article={article}
-    data-umami-event-position={position}
-    data-umami-event-product={name}
-  >Check price on {storeName}</a>
-  <span class="product-card-note">Affiliate link. Prices and deals change often, so check the current price on {storeName}.</span>
+  {link && (
+    <>
+      <a class="product-card-cta" {...affiliateAnchorProps(link)}>{isAmazon ? link.label : `Check price on ${storeName}`}</a>
+      <span class="product-card-note">Affiliate link. Prices and deals change often, so check the current price on {storeName}.</span>
+    </>
+  )}
 </aside>

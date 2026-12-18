@@ -8,7 +8,8 @@ import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { buildImageObject, buildImagePreloadHint } from '../lib/images';
 import { buildFAQPageSchema, buildItemListSchema, type ItemListEntry } from '../lib/schema';
 import { ORGANIZATION_REFERENCE, PERSON, SITE_LANGUAGE, SITE_URL } from '../lib/site';
-import { merchantFor } from '../lib/rehype-affiliate-links.mjs';
+import { AFFILIATE_DISCLOSURE } from '../lib/affiliate-disclosure.mjs';
+import { affiliateAnchorProps, decorateLegacyAffiliate, inspectLegacyAffiliate } from '../lib/affiliate-links.mjs';
 import { isUrgentHealthPost } from '../lib/funnels.mjs';
 
 export interface RelatedPost {
@@ -69,17 +70,18 @@ const articleSlug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '
 const showHealthSourcingNote = category === 'health-safety' || isUrgentHealthPost(articleSlug);
 let sourceAffiliateCount = 0;
 const sourceLinks = sources.map((source) => {
-  const merchant = merchantFor(source.url);
-  if (!merchant) return { source, rel: 'noopener noreferrer', tracking: null };
+  const legacy = inspectLegacyAffiliate(source.url);
+  if (!legacy) return { source, legacy, link: null };
   sourceAffiliateCount += 1;
   return {
     source,
-    rel: 'sponsored nofollow noopener noreferrer',
-    tracking: {
-      merchant,
+    legacy,
+    link: decorateLegacyAffiliate(source.url, {
+      pageSlug: articleSlug,
+      pagePath: Astro.url.pathname,
       position: `sources-${sourceAffiliateCount}`,
-      product: String(source.title).replace(/\s+/g, ' ').trim().slice(0, 120),
-    },
+      productLabel: source.title,
+    }),
   };
 });
 const verdictText = { safe: 'Non-toxic / safe', caution: 'Use caution', toxic: 'Toxic to cats' } as const;
@@ -240,19 +242,17 @@ const schema = [
               ? 'Pascal Paternoga wrote this guide using the sources listed below. A licensed veterinarian has not reviewed this article. For advice about your cat, contact your veterinarian.'
               : `This article cites ${sources.length} source${sources.length === 1 ? '' : 's'} in the text. They are linked below.`}
           </p>
+          {sourceLinks.some(({ link }) => link) && <p class="disclosure">{AFFILIATE_DISCLOSURE}</p>}
           <ul>
-            {sourceLinks.map(({ source, rel, tracking }) => (
+            {sourceLinks.map(({ source, legacy, link }) => (
               <li>
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel={rel}
-                  data-umami-event={tracking ? 'affiliate-click' : undefined}
-                  data-umami-event-merchant={tracking?.merchant}
-                  data-umami-event-article={tracking ? articleSlug : undefined}
-                  data-umami-event-position={tracking?.position}
-                  data-umami-event-product={tracking?.product}
-                >{source.title}</a>
+                {link ? (
+                  <a {...affiliateAnchorProps(link, 'noreferrer')}>{source.title}</a>
+                ) : legacy ? (
+                  <span data-affiliate-gap={legacy.merchantKey}>{source.title}</span>
+                ) : (
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
+                )}
                 {source.publisher && <span> ({source.publisher})</span>}
               </li>
             ))}

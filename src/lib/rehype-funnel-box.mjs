@@ -2,7 +2,7 @@
 //   feeder pages (informational): "Recommended solution" box before the first H2
 //                                 + "Next step" box and "Related comparisons" at the end
 //   money pages: "Related comparisons" block at the end only
-// Runs BEFORE rehype-affiliate-links so the pick links get rel/target/Umami attributes.
+// The affiliate plugin resolves and decorates each pick after this block is built.
 // Internal links carry data-umami-event="funnel-click".
 import { funnelFor } from './funnels.mjs';
 
@@ -10,6 +10,9 @@ const el = (tagName, properties = {}, children = []) => ({ type: 'element', tagN
 const text = (value) => ({ type: 'text', value });
 const purchaseDisclosure = () =>
   el('p', { className: ['funnel-note'] }, [text('Affiliate links. We may earn a commission at no extra cost to you.')]);
+const purchasePick = ({ href, name }) => href
+  ? el('a', { href, className: ['funnel-pick'] }, [text(name)])
+  : el('span', { dataAffiliateGap: name }, [text(name)]);
 
 function slugFromFile(file) {
   const path = file?.path ?? file?.history?.[file.history.length - 1] ?? '';
@@ -48,7 +51,7 @@ function topBox(slug, f) {
       { className: ['funnel-picks'] },
       m.picks.slice(0, 3).map((p) =>
         el('li', {}, [
-          el('a', { href: p.href, className: ['funnel-pick'] }, [text(p.name)]),
+          purchasePick(p),
           el('span', { className: ['funnel-pick-note'] }, [text(p.note)]),
         ]),
       ),
@@ -67,7 +70,7 @@ function endBlocks(slug, f) {
         purchaseDisclosure(),
         el('p', { className: ['funnel-intro'] }, [
           text(`${m.problem} Start with our top pick, `),
-          el('a', { href: m.picks[0].href, className: ['funnel-pick'] }, [text(m.picks[0].name)]),
+          purchasePick(m.picks[0]),
           text(', or compare every option in our guide '),
           internal(`/blog/${f.target}`, m.title, slug, 'funnel-end-text', f.target),
           text('.'),

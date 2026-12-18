@@ -1,0 +1,91 @@
+{
+  "amazon": {
+    "displayName": "Amazon US",
+    "defaultCtaLabel": "Check price on Amazon",
+    "network": "amazon",
+    "active": true,
+    "markets": ["US"],
+    "advertiserId": null,
+    "tag": "pawandsage21-20"
+  },
+  "tuft-and-paw": {
+    "displayName": "Tuft & Paw",
+    "defaultCtaLabel": "Check price on Tuft & Paw",
+    "network": "awin",
+    "active": true,
+    "markets": ["US", "CA"],
+    "advertiserId": "59149",
+    "publisherId": "3141803",
+    "destinationHosts": ["www.tuftandpaw.com", "tuftandpaw.com"]
+  },
+  "prettylitter": {
+    "displayName": "PrettyLitter",
+    "defaultCtaLabel": "Check price on PrettyLitter",
+    "network": "awin",
+    "active": true,
+    "markets": ["US"],
+    "advertiserId": "126553",
+    "publisherId": "3141803",
+    "destinationHosts": ["www.prettylitter.com", "prettylitter.com"]
+  },
+  "petscosset": {
+    "displayName": "Petscosset",
+    "defaultCtaLabel": "Check price on Petscosset",
+    "network": "awin",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": null,
+    "publisherId": "3141803",
+    "destinationHosts": ["www.petscosset.com", "petscosset.com"]
+  },
+  "neakasa": {
+    "displayName": "Neakasa",
+    "defaultCtaLabel": "Check price on Neakasa",
+    "network": "awin",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": "37918",
+    "publisherId": "3141803",
+    "destinationHosts": ["www.neakasa.com", "neakasa.com"]
+  },
+  "whisker": {
+    "displayName": "Whisker / Litter-Robot",
+    "defaultCtaLabel": "Check price on Whisker",
+    "network": "impact",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": null,
+    "destinationHosts": ["www.litter-robot.com", "litter-robot.com", "www.whisker.com", "whisker.com"],
+    "template": null
+  },
+  "petlibro": {
+    "displayName": "PETLIBRO",
+    "defaultCtaLabel": "Check price on PETLIBRO",
+    "network": "impact",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": null,
+    "destinationHosts": ["www.petlibro.com", "petlibro.com"],
+    "template": null
+  },
+  "petsafe": {
+    "displayName": "PetSafe",
+    "defaultCtaLabel": "Check price on PetSafe",
+    "network": "partnerize",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": null,
+    "destinationHosts": ["www.petsafe.com", "petsafe.com"],
+    "template": null
+  },
+  "petkit": {
+    "displayName": "PETKIT",
+    "defaultCtaLabel": "Check price on PETKIT",
+    "network": "cj",
+    "active": false,
+    "markets": ["US"],
+    "advertiserId": null,
+    "destinationHosts": ["www.petkit.com", "petkit.com", "us.petkit.com"],
+    "template": null
+  }
+}

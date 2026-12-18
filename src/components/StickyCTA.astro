@@ -7,8 +7,17 @@
  * Umami: funnel-click (internal) or affiliate-click with position "sticky".
  */
 import { stickyFor } from '../lib/funnels.mjs';
+import { affiliateAnchorProps, decorateLegacyAffiliate } from '../lib/affiliate-links.mjs';
+
 const slug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
-const s = stickyFor(slug);
+const candidate = stickyFor(slug);
+const link = candidate?.kind === 'affiliate' ? decorateLegacyAffiliate(candidate.href, {
+  pageSlug: slug,
+  pagePath: Astro.url.pathname,
+  position: 'sticky',
+  productLabel: candidate.name,
+}) : null;
+const s = candidate?.kind === 'internal' || link ? candidate : null;
 ---
 {s && (
   <div class:list={['sticky-cta', { 'sticky-cta-affiliate': s.kind === 'affiliate' }]} id="sticky-cta" hidden role="complementary" aria-label="Recommended for this article">
@@ -30,19 +39,12 @@ const s = stickyFor(slug);
         data-umami-event-position="sticky"
         data-umami-event-target={s.target}
       >{s.text}</a>
-    ) : (
+    ) : link && (
       <a
         class="sticky-cta-btn"
-        href={s.href}
         aria-describedby="sticky-cta-disclosure"
-        target="_blank"
-        rel="sponsored nofollow noopener"
-        data-umami-event="affiliate-click"
-        data-umami-event-merchant={s.merchant}
-        data-umami-event-article={slug}
-        data-umami-event-position="sticky"
-        data-umami-event-product={s.name}
-      >{s.text}</a>
+        {...affiliateAnchorProps(link)}
+      >{link.label}</a>
     )}
     <button type="button" class="sticky-cta-close" aria-label="Dismiss recommendation">×</button>
   </div>

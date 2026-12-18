@@ -1,5 +1,6 @@
 ---
 import { litterBoxCost, usd } from '../lib/litter-box-cost';
+import { affiliateAnchorProps, buildAffiliateLink } from '../lib/affiliate-links.mjs';
 
 const fields = [
   { name: 'device', label: 'Device price', value: 699, source: 'https://www.whisker.com/litter-robot-4', basis: 'Whisker base device starting price' },
@@ -18,6 +19,18 @@ const example = [1, 3, 5].map(years => {
   const automatic = litterBoxCost(years, defaults.device + defaults.warranty, monthly);
   const regular = litterBoxCost(years, defaults.box, defaults.baselineLitter);
   return { years, automatic, regular, difference: automatic - regular };
+});
+const productName = 'Litter-Robot 4';
+const productLink = buildAffiliateLink({
+  key: 'amazon-b0b7835c46',
+  merchantKey: 'amazon',
+  market: 'US',
+  target: { kind: 'asin', asin: 'B0B7835C46' },
+}, {
+  pageSlug: Astro.url.pathname.split('/').filter(Boolean).at(-1) ?? 'home',
+  pagePath: Astro.url.pathname,
+  position: 'inline-calculator',
+  productLabel: productName,
 });
 ---
 <p>Automatic box total = device + one-time warranty or plan + years × 12 × (monthly bags + filters + litter + subscription).</p>
@@ -56,7 +69,7 @@ const example = [1, 3, 5].map(years => {
 </table>
 
 <p>
-  The <a href="https://www.amazon.com/dp/B0B7835C46?tag=pawandsage21-20" rel="sponsored nofollow noopener" target="_blank" data-umami-event="affiliate-click" data-umami-event-merchant="amazon" data-umami-event-article="best-automatic-litter-box" data-umami-event-position="inline-calculator" data-umami-event-product="Litter-Robot 4">Litter-Robot 4</a>
+  The {productLink ? <a {...affiliateAnchorProps(productLink)}>{productName}</a> : <span data-affiliate-gap={productName}>{productName}</span>}
   annual running cost in this example is <strong>{usd.format(monthly * 12)}</strong> for bags, filters and litter. Use your actual monthly consumption to estimate your household’s cost.
 </p>
 

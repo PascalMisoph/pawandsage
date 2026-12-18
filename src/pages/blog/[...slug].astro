@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import { getBlogPosts } from '../../lib/posts';
 import BlogPostLayout from '../../layouts/BlogPostLayout.astro';
 import { clusterConfigBySlug } from '../../lib/clusters';
+import { buildAmazonHref, legacyItemListHref } from '../../lib/affiliate-links.mjs';
 
 export async function getStaticPaths() {
   const posts = await getBlogPosts(({ data }) => !data.draft);
@@ -65,7 +66,6 @@ const { post, relatedPosts, clusterContext } = Astro.props;
 // Products named on the page (ProductCard components in MDX, product-card markup in .md),
 // used for ItemList schema on best-of / comparison / deal pages. Names and URLs only:
 // no prices or ratings.
-const AMAZON_TAG = 'pawandsage21-20';
 const itemList: { name: string; url?: string }[] = [];
 const seen = new Set<string>();
 const addItem = (name: string, url?: string) => {
@@ -80,10 +80,11 @@ for (const match of body.matchAll(/<ProductCard\b([\s\S]*?)\/>/g)) {
   const name = attrs.match(/\bname="([^"]+)"/)?.[1];
   const asin = attrs.match(/\basin="([^"]+)"/)?.[1];
   const href = attrs.match(/\bhref="([^"]+)"/)?.[1];
-  if (name) addItem(name, href ?? (asin ? `https://www.amazon.com/dp/${asin}?tag=${AMAZON_TAG}` : undefined));
+  const literal = href?.replace(/&amp;/g, '&') ?? (asin ? buildAmazonHref(asin) : undefined);
+  if (name) addItem(name, literal && legacyItemListHref(literal));
 }
 for (const match of body.matchAll(/class="product-card-title-link" href="([^"]+)"[^>]*>([^<]+)</g)) {
-  addItem(match[2].replace(/&amp;/g, '&'), match[1].replace(/&amp;/g, '&'));
+  addItem(match[2].replace(/&amp;/g, '&'), legacyItemListHref(match[1].replace(/&amp;/g, '&')));
 }
 const isListPage = /(^best-|-vs-|deal|coupon|gifts|stocking|advent|alternatives|review|window-perch|tree-skirt|products)/.test(post.id);
 const { Content } = await render(post);

@@ -3,11 +3,9 @@
 // blocks) and StickyCTA. Plain JS so the rehype plugin can import it.
 // Picks reuse ASINs / Awin links already verified on the target money page. No prices.
 
-const A = (asin) => `https://www.amazon.com/dp/${asin}?tag=pawandsage21-20`;
-const TP = (handle) =>
-  `https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=${encodeURIComponent(
-    `https://www.tuftandpaw.com/products/${handle}`,
-  )}`;
+import { buildAmazonHref as A, buildAwinHref } from './affiliate-links.mjs';
+
+const TP = (handle) => buildAwinHref('tuft-and-paw', `https://www.tuftandpaw.com/products/${handle}`);
 
 /** Money pages: target slug -> label, CTA text and 2-3 top picks from that page. */
 export const MONEY_PAGES = {
@@ -470,20 +468,20 @@ function relatedFor(group, slug, target) {
 
 /** Sticky CTA top pick for money pages without a MONEY_PAGES entry. */
 export const STICKY_TOP = {
-  'tuft-and-paw-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter'), store: 'Tuft & Paw' },
-  'really-great-cat-litter-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter'), store: 'Tuft & Paw' },
-  'really-great-cat-litter-vs-pidan': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter'), store: 'Tuft & Paw' },
-  'tofu-vs-clay-cat-litter': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter'), store: 'Tuft & Paw' },
-  'tuft-and-paw-cove-vs-cubby': { name: 'Tuft & Paw Cubby Litter Box', href: TP('cubby-litter-box'), store: 'Tuft & Paw' },
-  'tuft-and-paw-coupon-code': { name: 'Tuft & Paw', href: 'https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=' + encodeURIComponent('https://www.tuftandpaw.com/'), store: 'Tuft & Paw' },
-  'worlds-best-cat-litter-review': { name: "World's Best Multiple Cat Unscented", href: A('B07DGYXWX1'), store: 'Amazon' },
-  'litter-robot-3-vs-4': { name: 'Whisker Litter-Robot 4', href: A('B0B7835C46'), store: 'Amazon' },
-  'best-automatic-litter-box-multiple-cats': { name: 'Whisker Litter-Robot 4', href: A('B0B7835C46'), store: 'Amazon' },
-  'litter-robot-alternatives': { name: 'Neakasa M1 Plus Open-Top', href: A('B0CSKBWBF6'), store: 'Amazon' },
-  'best-litter-for-litter-robot': { name: 'Tidy Cats Designed for Litter-Robot', href: A('B0DVZD2LJR'), store: 'Amazon' },
-  'best-cat-carrier-for-car-travel': { name: 'Tuft & Paw Porto Cat Carrier', href: TP('porto-cat-carrier'), store: 'Tuft & Paw' },
-  'catit-vs-petsafe-fountain': { name: 'Catit LED Flower Fountain', href: A('B0146QXOB0'), store: 'Amazon' },
-  'self-warming-vs-heated-cat-bed': { name: 'K&H Thermo-Kitty Heated Cat Bed', href: A('B07HMVNXXS'), store: 'Amazon' },
+  'tuft-and-paw-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
+  'really-great-cat-litter-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
+  'really-great-cat-litter-vs-pidan': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
+  'tofu-vs-clay-cat-litter': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
+  'tuft-and-paw-cove-vs-cubby': { name: 'Tuft & Paw Cubby Litter Box', href: TP('cubby-litter-box') },
+  'tuft-and-paw-coupon-code': { name: 'Tuft & Paw', href: buildAwinHref('tuft-and-paw', 'https://www.tuftandpaw.com/') },
+  'worlds-best-cat-litter-review': { name: "World's Best Multiple Cat Unscented", href: A('B07DGYXWX1') },
+  'litter-robot-3-vs-4': { name: 'Whisker Litter-Robot 4', href: A('B0B7835C46') },
+  'best-automatic-litter-box-multiple-cats': { name: 'Whisker Litter-Robot 4', href: A('B0B7835C46') },
+  'litter-robot-alternatives': { name: 'Neakasa M1 Plus Open-Top', href: A('B0CSKBWBF6') },
+  'best-litter-for-litter-robot': { name: 'Tidy Cats Designed for Litter-Robot', href: A('B0DVZD2LJR') },
+  'best-cat-carrier-for-car-travel': { name: 'Tuft & Paw Porto Cat Carrier', href: TP('porto-cat-carrier') },
+  'catit-vs-petsafe-fountain': { name: 'Catit LED Flower Fountain', href: A('B0146QXOB0') },
+  'self-warming-vs-heated-cat-bed': { name: 'K&H Thermo-Kitty Heated Cat Bed', href: A('B07HMVNXXS') },
 };
 
 /** Sticky CTA data for an article: internal money page (feeders) or top affiliate pick (money pages). */
@@ -493,7 +491,7 @@ export function stickyFor(slug) {
   if (f.kind === 'feeder') {
     return { kind: 'internal', label: f.money.problem, text: f.money.cta, href: `/blog/${f.target}`, target: f.target };
   }
-  const pick = f.money?.picks?.[0] ? { ...f.money.picks[0], store: /amazon\./.test(f.money.picks[0].href) ? 'Amazon' : 'Tuft & Paw' } : STICKY_TOP[slug];
+  const pick = f.money?.picks[0] ?? STICKY_TOP[slug];
   if (!pick) return null;
-  return { kind: 'affiliate', label: 'Our top pick', name: pick.name, text: `Check price on ${pick.store}`, href: pick.href, merchant: /amazon\./.test(pick.href) ? 'amazon' : 'awin' };
+  return { kind: 'affiliate', label: 'Our top pick', name: pick.name, href: pick.href };
 }
