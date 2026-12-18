@@ -1,6 +1,7 @@
 ---
 title: "7 Signs Your Cat Is Bored (And What to Do About It)"
-description: "Bored cats are not always quiet. They may overeat, bite, meow, scratch, or seem flat. Here are the signs and the enrichment fixes that help."
+seoTitle: "7 Signs Your Cat Is Bored and How to Help"
+description: "Spot seven signs of boredom, from extra meowing to destructive play. See enrichment ideas and when a change in behavior warrants a vet check."
 pubDate: 2026-05-04
 updatedDate: 2026-05-04
 category: "enrichment"

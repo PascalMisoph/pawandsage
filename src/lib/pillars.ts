@@ -6,7 +6,7 @@
  */
 export interface PillarSection {
   heading: string;
-  blurb: string;
+  blurb: string | { before: string; slug: string; anchor: string; after: string };
   slugs: string[];
 }
 
@@ -191,7 +191,12 @@ export const pillars: Pillar[] = [
     sections: [
       {
         heading: 'Communication and affection',
-        blurb: 'How cats say hello, claim you and ask for things.',
+        blurb: {
+          before: 'Learn ',
+          slug: 'why-does-my-cat-headbutt-me',
+          anchor: 'why cats headbutt you',
+          after: ' and what other ways of saying hello can tell you.',
+        },
         slugs: ['why-cat-stares-at-me', 'why-does-my-cat-headbutt-me', 'why-does-my-cat-knead', 'why-does-my-cat-stare-at-the-wall'],
       },
       {
@@ -201,13 +206,23 @@ export const pillars: Pillar[] = [
       },
       {
         heading: 'Problem behavior and how to redirect it',
-        blurb: 'Biting, knocking things over, scratching furniture and destructive boredom.',
+        blurb: {
+          before: 'See ',
+          slug: 'why-cat-bites-when-petted',
+          anchor: 'why cats bite during petting',
+          after: ' and find ways to redirect behaviors like scratching furniture and knocking things over.',
+        },
         slugs: ['why-cat-bites-when-petted', 'why-cat-knocks-things-off-tables', 'how-to-stop-cat-scratching-furniture', 'cat-destroying-everything', 'best-cat-scratchers'],
       },
       {
         heading: 'Mood, boredom and loneliness',
-        blurb: 'Telling a bored cat from a lonely or unwell one.',
-        slugs: ['cat-bored-lonely-or-sick', 'signs-cat-is-bored', 'indoor-cat-depression', 'do-single-cats-get-lonely'],
+        blurb: {
+          before: 'Start with ',
+          slug: 'signs-cat-is-bored',
+          anchor: '7 signs your cat is bored',
+          after: ' to help tell boredom from loneliness or illness.',
+        },
+        slugs: ['signs-cat-is-bored', 'cat-bored-lonely-or-sick', 'indoor-cat-depression', 'do-single-cats-get-lonely'],
       },
       {
         heading: 'Litter box behavior',
@@ -263,7 +278,12 @@ export const pillars: Pillar[] = [
       },
       {
         heading: '5. Ideas and checklists',
-        blurb: 'Quick wins and DIY projects.',
+        blurb: {
+          before: 'Try these ',
+          slug: 'indoor-cat-enrichment-ideas',
+          anchor: 'indoor cat enrichment ideas',
+          after: ' for activities you can set up with things you already have.',
+        },
         slugs: ['indoor-cat-enrichment-ideas', 'diy-cat-enrichment', 'winter-enrichment-indoor-cats'],
       },
     ],
@@ -286,7 +306,7 @@ export const pillars: Pillar[] = [
     title: 'New Cat Guide: The First Weeks, Supplies and Setup',
     seoTitle: 'New Cat Guide: First Weeks, Supplies & Setup',
     description:
-      'Bringing home a kitten or cat? Every Paw & Sage new-cat guide in one place: the checklist, litter training, box setup, feeding, carriers and safety at home.',
+      'Bringing home a kitten or cat? Every Paw & Sage new-cat guide in one place: the checklist, litter training, box setup, feeding, carriers and home safety.',
     eyebrow: 'Pillar guide',
     intro: [
       'The first weeks set the habits. VCA Animal Hospitals recommends keeping a new kitten in one room, ideally the room where its litter box will stay, and only letting it roam unsupervised once it uses the box consistently. The guides below follow that order: prepare, settle in, then upgrade.',
@@ -295,8 +315,13 @@ export const pillars: Pillar[] = [
     sections: [
       {
         heading: '1. Before the cat comes home',
-        blurb: 'What to buy, in the order you need it.',
-        slugs: ['new-kitten-checklist', 'gifts-for-new-cat-owners', 'best-cat-carrier-for-car-travel'],
+        blurb: {
+          before: 'Start with the supplies below. If you’re curious about your cat’s ancestry, learn ',
+          slug: 'best-cat-dna-tests',
+          anchor: 'what cat DNA tests can tell you',
+          after: ' before you buy a kit.',
+        },
+        slugs: ['new-kitten-checklist', 'gifts-for-new-cat-owners', 'best-cat-carrier-for-car-travel', 'best-cat-dna-tests'],
       },
       {
         heading: '2. Litter box basics',

@@ -51,6 +51,8 @@ Freeze plain, unsalted, onion- and garlic-free broth into cubes. Drop one in the
 
 Spread a thin layer of wet food or a watery topper across a [LickiMat](https://amazon.com/dp/B089DN2HY7?tag=pawandsage21-20) and freeze it flat. The frozen texture makes your cat work much longer to lick it free — turning a thirty-second snack into a satisfying, self-soothing, cooling session. It is the single best frozen-enrichment tool because it lasts.
 
+If you're choosing a lickable topper, compare [Churu vs. Delectables lickable treats](/blog/churu-vs-delectables) by recipe and calories.
+
 ## 4. Ice Cube Hockey
 
 The simplest game there is. Slide a plain ice cube across a hard floor and let your cat chase, bat, and "hunt" it. The cube moves unpredictably as it melts, which keeps it interesting, and a few licks along the way cool them down. Supervise so your cat bats rather than chews, and stick to a smooth floor.

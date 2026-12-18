@@ -83,6 +83,8 @@ In summer, also avoid direct sun. Warm water gets ignored fast.
 
 A small fountain in a quiet bedroom can be perfect for one cat. A larger shared station may make more sense in a multi-pet home, especially during hot weather or short trips.
 
+Once you know where the fountain will go, [compare cat water fountains by size and material](/blog/best-cat-water-fountains-cats-not-drinking-enough).
+
 **What helps:** The [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) is a better match when the water station needs to serve more than one animal or sit away from an outlet. Its large reservoir, stainless basin, motion sensing, and cordless placement make it a practical main station, not the only water source.
 
 ## Where should I put a cat water fountain in winter?
@@ -114,6 +116,6 @@ This takes the guesswork out. Your cat's behavior is the data.
 
 A perfectly placed dirty fountain loses the whole point. Rinse the basin, change filters on schedule, and check the pump or water line regularly. If the fountain is annoying to clean, you will clean it less, and your cat will notice before you do.
 
-Not sure which fountain to buy? Our guide to the [best cat water fountains](/blog/best-cat-water-fountains-cats-not-drinking-enough) matches fountain types to the problem you are solving. If you are still deciding whether a fountain is worth it at all, read [cat water bowl vs fountain](/blog/cat-water-bowl-vs-fountain-summer), and for the full hydration plan see [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+If you are still deciding whether a fountain is worth it at all, read [cat water bowl vs fountain](/blog/cat-water-bowl-vs-fountain-summer). For the full hydration plan, see [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
 
 Placement gets the cat to the water. Maintenance keeps them coming back.

@@ -122,7 +122,11 @@ const schema = [
       {sections.map((section) => (
         <section class="pillar-section">
           <h2>{section.heading}</h2>
-          <p class="section-blurb">{section.blurb}</p>
+          <p class="section-blurb">
+            {typeof section.blurb === 'string'
+              ? section.blurb
+              : <>{section.blurb.before}<a href={`/blog/${section.blurb.slug}`}>{section.blurb.anchor}</a>{section.blurb.after}</>}
+          </p>
           <ul class="pillar-list">
             {section.posts.map((post) => (
               <li>

@@ -77,7 +77,7 @@ The good news: many catnip-immune cats respond strongly to **silvervine**, a dif
 
 Cats habituate fast. A toy that has been sitting out for two weeks is, to your cat, part of the furniture. The novelty that made it interesting is gone.
 
-Keep three or four toys in rotation and put the rest away. Swap them weekly. A toy stored in a closet for seven days comes back out as something "new."
+Keep three or four toys in rotation and put the rest away. Swap them weekly. A toy stored in a closet for seven days comes back out as something "new." See our guide to [toy rotation for cats](/blog/do-cats-get-bored-of-their-toys) for a simple schedule.
 
 **What helps:** Rotating in a completely different *type* of motion resets interest. A self-propelled toy like the [Potaroma Flopping Fish](https://amazon.com/dp/B083S3ZXDF?tag=pawandsage21-20) moves in a way wand toys cannot, which can re-engage a cat bored of feathers.
 

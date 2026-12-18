@@ -60,7 +60,9 @@ If a freshly washed box still smells, replace it. While you're at it, check size
 
 ## Accidents outside the box
 
-Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must be **neutralized, not just deodorized**, or the cat may return to the spot. If accidents keep happening, see [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box), or our guide to a [cat peeing on the bed](/blog/cat-peeing-on-bed) if your bed has become the target.
+If the accident is on bedding, see [what to do when your cat pees on the bed](/blog/cat-peeing-on-bed) for cleanup and when to call the vet.
+
+Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must be **neutralized, not just deodorized**, or the cat may return to the spot. If accidents keep happening, see [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box).
 
 ## Make it easier
 

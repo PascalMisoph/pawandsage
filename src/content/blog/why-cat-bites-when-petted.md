@@ -1,7 +1,7 @@
 ---
-title: "Why Does My Cat Bite Me When I Pet Her? (Overstimulation Explained)"
-seoTitle: "Why Does My Cat Bite Me When I Pet Her? Overstimulation"
-description: "Your cat is not biting out of nowhere. Petting can tip into overstimulation fast. Here is how to read the warning signs and keep touch relaxed."
+title: "Why Does My Cat Bite Me During Petting?"
+seoTitle: "Why Does My Cat Bite When Petted? Overstimulation"
+description: "See how petting can lead to overstimulation, which warning signs come before a bite, and how to adjust your petting routine."
 pubDate: 2026-05-04
 updatedDate: 2026-05-04
 category: "behavior"

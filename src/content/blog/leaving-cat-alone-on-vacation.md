@@ -68,7 +68,7 @@ The things that actually go wrong on a trip — illness, injury, a knocked-over 
 
 The best approach pairs reliable equipment with a daily visitor.
 
-**Automate the food.** A programmable feeder keeps meals on schedule so your cat is not gorging or starving around a sitter's timing. A [PetSafe Healthy Pet Simply Feed](https://amazon.com/dp/B00VIXRB6O?tag=pawandsage21-20) dispenses portioned meals at set times and holds enough for a long weekend, which also keeps routine-driven cats calmer. Compare that button-programmed model with an app-connected hopper in [PETLIBRO vs PetSafe automatic feeders](/blog/petlibro-vs-petsafe-automatic-feeder).
+**Automate the food.** A programmable feeder keeps meals on schedule so your cat is not gorging or starving around a sitter's timing. Compare [automatic cat feeders by food type](/blog/best-automatic-cat-feeders) to match what your sitter will serve. A [PetSafe Healthy Pet Simply Feed](https://amazon.com/dp/B00VIXRB6O?tag=pawandsage21-20) dispenses portioned meals at set times and holds enough for a long weekend, which also keeps routine-driven cats calmer. Compare that button-programmed model with an app-connected hopper in [PETLIBRO vs PetSafe automatic feeders](/blog/petlibro-vs-petsafe-automatic-feeder).
 
 **Secure the water.** Put out more than one water source so a single failure is not a crisis. A [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) keeps water fresh and appealing — important in summer when intake matters more — and a backup bowl or two covers you if it stops. Our [hydration guide](/blog/get-cat-to-drink-more-water) has more on keeping a cat drinking.
 

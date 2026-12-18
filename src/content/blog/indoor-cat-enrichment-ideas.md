@@ -38,7 +38,7 @@ A cat who knocks a glass off the counter at 3 AM isn't always being mischievous.
 
 This is the cost of indoor life: safer than outdoors, but rarely as interesting. The good news is that fixing it doesn't require a catio or a wall of climbing shelves. Most of what cats actually need is novelty, a sense of agency, and something that taps into their hunting instincts.
 
-Here are 20 ways to deliver that, sorted by how quickly you can set them up.
+Here are 20 activities, sorted by how quickly you can set them up. For more on play routines, feeding and indoor spaces, start with the [indoor cat enrichment guide](/guides/indoor-cat-enrichment).
 
 ## Things you can do in the next 10 minutes (using what you have)
 

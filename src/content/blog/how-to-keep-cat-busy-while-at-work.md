@@ -115,6 +115,8 @@ You do not need every item above. Here is the minimum effective routine:
 
 None of this requires being home. It requires a little setup the night before and a few minutes in the morning, and it replaces the empty stretch that used to end with a knocked-over plant.
 
+For another solo foraging option, choose [cat treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) your cat can use safely once you've watched them try.
+
 ## How to Keep a Kitten Entertained While You're at Work
 
 Kittens need the same plan with tighter safety margins. They have more energy, less judgment, and smaller stomachs, so a few things change:
@@ -134,7 +136,7 @@ A few adjustments help:
 
 - **Move the window perch to the brightest window** and add a warm blanket so it stays a place your cat wants to be. Our guide to [window perches](/blog/cat-window-perch) covers placement and safe mounting.
 - **Make the after-work session non-negotiable.** In winter it is often the only active play of the day, so do it before you start dinner or open your laptop.
-- **Lean on food puzzles for the dark hours.** Foraging and [treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) do not depend on daylight the way bird-watching does.
+- **Lean on food puzzles for the dark hours.** Foraging and treat dispenser toys do not depend on daylight the way bird-watching does.
 
 If you work from home part of the week, the routine is slightly different. See [how to keep an indoor cat busy while you work from home](/blog/how-to-keep-indoor-cat-busy-while-working-from-home). If you have an only cat who seems clingy when you return, [do single cats get lonely?](/blog/do-single-cats-get-lonely) helps you tell loneliness from boredom. And for trips longer than a workday, read [leaving your cat home alone on vacation](/blog/leaving-cat-alone-on-vacation). For a Friday-to-Sunday trip, use [can you leave a cat alone for a weekend](/blog/can-i-leave-my-cat-alone-for-a-weekend). In winter, a [heated window perch](/blog/heated-cat-window-perch) can keep that brightest window in use after the glass turns cold.
 

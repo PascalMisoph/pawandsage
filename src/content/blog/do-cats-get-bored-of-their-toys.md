@@ -1,7 +1,7 @@
 ---
 title: "Do Cats Get Bored of Their Toys? The Rotation System That Works"
-seoTitle: "Do Cats Get Bored of Their Toys? A Toy Rotation That Works"
-description: "Yes, cats habituate to toys fast. The simple toy rotation system that makes old toys feel new again, plus which toys are worth keeping in the lineup."
+seoTitle: "Do Cats Get Bored of Toys? Try This Toy Rotation"
+description: "Learn why cats lose interest in familiar toys and how to set up a simple rotation to make playtime interesting again."
 pubDate: 2026-06-17
 updatedDate: 2026-06-17
 category: "enrichment"

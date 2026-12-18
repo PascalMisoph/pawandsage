@@ -200,7 +200,7 @@ For more on wand storage and lure care, see our [cat wand toy guide](/blog/best-
 
 If you're unsure where to begin, start with the **[Da Bird wand](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20)** for structured play sessions and the **[Tower of Tracks](https://amazon.com/dp/B00DT2WL26?tag=pawandsage21-20)** for independent play. That combination covers both modes — human-led and solo. Check today's price on both.
 
-If your cat has gone cold on their current toys, don't add more of the same. Rotate two or three on a weekly cycle and keep the others completely out of sight. Novelty matters more than variety.
+If your cat has gone cold on their current toys, rotate two or three on a weekly cycle and keep the others completely out of sight. See [how to rotate your cat’s toys](/blog/do-cats-get-bored-of-their-toys) for a simple schedule.
 
 Consistent play also helps with more than boredom. If your cat is [knocking things off tables](/blog/why-cat-knocks-things-off-tables), waking you up at night, or getting destructive, a 15-minute wand session before their evening meal is one of the most useful habits you can build. For a full picture of keeping an indoor cat stimulated, see our [guide to indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
 

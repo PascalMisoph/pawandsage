@@ -1,7 +1,7 @@
 ---
 title: "DIY Cat Enrichment: 15 Toys & Games From Stuff You Already Have"
-seoTitle: "DIY Cat Enrichment: 15 Toys & Games From Household Stuff"
-description: "Fifteen DIY cat toys and enrichment games you can make from boxes, paper, and kitchen items, plus the few low-cost upgrades worth buying when DIY runs out."
+seoTitle: "DIY Cat Enrichment: 15 Easy Homemade Toys & Games"
+description: "Make 15 simple cat enrichment activities with boxes, paper and everyday items, from foraging games to hideouts. See which toys need supervision."
 pubDate: 2026-05-29
 updatedDate: 2026-12-04
 category: "enrichment"

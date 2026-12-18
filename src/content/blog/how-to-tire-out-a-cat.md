@@ -60,6 +60,8 @@ In the wild the sequence ends with a kill and a meal, which triggers grooming an
 
 You cannot be the only source of exercise, especially for a high-drive young cat. Self-play gear lets your cat burn energy when you are busy, at work, or asleep.
 
+Try simple [DIY cat enrichment games](/blog/diy-cat-enrichment) with boxes or hidden treats, and check which activities need supervision.
+
 **What helps:** An automatic toy like the [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) moves a wand in unpredictable patterns on a timer, so your cat gets short bursts of chase through the day rather than one big dump of stimulation. A safety note: never leave string or laser toys running unsupervised.
 
 ## Let Them Actually Run

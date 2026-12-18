@@ -1,7 +1,7 @@
 ---
 title: "Why Is My Cat Peeing on My Bed? Causes and What to Do"
-seoTitle: "Why Is My Cat Peeing on My Bed? Causes & What to Do"
-description: "Why is my cat peeing on the bed? Medical causes first, then box problems, soft-surface preference and stress. Cleanup and fixes from Cornell, ASPCA and AAFP."
+seoTitle: "Why Is My Cat Peeing on My Bed? Causes and Next Steps"
+description: "Learn why cats pee on beds, when to call the vet, and how to clean the bedding and check litter box setup after medical causes are addressed."
 pubDate: 2026-11-18T16:00:00Z
 updatedDate: 2026-11-18T16:00:00Z
 category: "behavior"

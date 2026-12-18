@@ -1,7 +1,7 @@
 ---
 title: "Why Does My Cat Knead? \"Making Biscuits,\" Explained"
 seoTitle: "Why Does My Cat Knead? Making Biscuits, Explained"
-description: "Why do cats knead? It starts with nursing; adults knead to self-soothe, show contentment and scent-mark with paw glands. VCA and AAHA explain, plus claw tips."
+description: "Why do cats knead? It starts with nursing. Adults knead to self-soothe, show contentment and scent-mark. VCA and AAHA explain, with tips for sharp claws."
 pubDate: 2026-11-18T16:00:00Z
 updatedDate: 2026-11-18T16:00:00Z
 category: "behavior"
@@ -35,6 +35,8 @@ draft: false
 - **Scent marking.** Cats have scent glands around their paws and claws (VCA); kneading favorite bedding, places or people leaves their scent (AAHA).
 - **Nesting.** VCA notes cats' ancestors didn't have cozy beds and blankets; kneading may echo preparing a resting spot.
 
+Kneading and bunting can both express affection and leave a familiar scent. See [what cat headbutting means](/blog/why-does-my-cat-headbutt-me) for how cats use their head and cheeks.
+
 ## When kneading means something else
 
 Both sources mention **self-soothing**: VCA says cats that aren't feeling well may purr and knead, and AAHA says stressed cats or cats in pain may knead to comfort themselves. If kneading suddenly increases along with hiding, appetite changes or other new behavior, check in with your vet.
@@ -45,6 +47,5 @@ Both sources mention **self-soothing**: VCA says cats that aren't feeling well m
 - **Give a designated kneading blanket.** AAHA suggests a thick, plush blanket as your cat's kneading surface; VCA suggests redirecting to a designated area with treats, toys and pheromone sprays.
 - **Don't punish.** It's normal behavior.
 
-Related: [why does my cat headbutt me?](/blog/why-does-my-cat-headbutt-me)
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources; ask your veterinarian about any sudden change in behavior.*

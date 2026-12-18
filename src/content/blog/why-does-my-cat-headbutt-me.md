@@ -1,7 +1,7 @@
 ---
 title: "Why Does My Cat Headbutt Me? (Bunting, Explained)"
-seoTitle: "Why Does My Cat Headbutt Me? Bunting, Explained"
-description: "Why do cats headbutt you? VCA explains bunting: scent glands on the cheeks, forehead and chin mark you as family. A sign of trust, and when to see a vet."
+seoTitle: "Why Does My Cat Headbutt Me? Cat Bunting Explained"
+description: "Learn what cat headbutting, or bunting, says about scent and social behavior, and when a sudden change is worth a vet call."
 pubDate: 2026-11-18T16:00:00Z
 updatedDate: 2026-11-18T16:00:00Z
 category: "behavior"
