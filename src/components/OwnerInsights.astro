@@ -1,0 +1,60 @@
+---
+const headings = {
+  love: 'What owners love',
+  regret: 'What owners regret',
+  longTerm: 'Common problems after 12 months',
+  costs: 'Maintenance and replacement costs',
+  skip: 'Who should skip this product',
+  alternatives: 'Best alternatives',
+} as const;
+
+interface Source {
+  source: string;
+  model: string;
+  sampleSize: number;
+  url?: string;
+}
+interface Props {
+  timeframe: string;
+  sources: Source[];
+  findings: Record<keyof typeof headings, string>;
+}
+
+const { timeframe, sources, findings } = Astro.props;
+const sections = Object.entries(headings).map(([key, title]) => ({
+  title, body: findings[key as keyof typeof headings],
+}));
+if (!timeframe?.trim() || !sources?.length ||
+    sources.some(s => !s.source?.trim() || !s.model?.trim() ||
+      !Number.isInteger(s.sampleSize) || s.sampleSize < 1) ||
+    sections.some(s => !s.body?.trim())) {
+  throw new Error('Owner Insights requires dated samples, model attribution and all six findings.');
+}
+---
+<section class="insights">
+  <h2>Paw &amp; Sage Owner Insights</h2>
+  <p>We summarized external owner reviews and comments collected {timeframe}. Paw &amp; Sage did no independent hands-on testing. These selected accounts cannot establish how often a problem occurs.</p>
+  <ul>
+    {sources.map(s => (
+      <li>{s.url ? <a href={s.url}>{s.source}</a> : s.source} · {s.model} (n = {s.sampleSize})</li>
+    ))}
+  </ul>
+  {sections.map(({ title, body }) => (
+    <div><h3>{title}</h3><p>{body}</p></div>
+  ))}
+</section>
+
+<style>
+  .insights {
+    margin-block: 2rem;
+    padding: clamp(1rem, 4vw, 1.75rem);
+    background: var(--sage-50);
+    border: 1px solid var(--sage-300);
+    border-radius: 1rem;
+    overflow-wrap: anywhere;
+  }
+  .insights h2, .insights h3 { margin: 0 0 .45rem; color: var(--sage-900); }
+  .insights ul { font-size: .9em; color: var(--ink-soft); }
+  .insights div { border-top: 1px solid var(--sage-100); padding-top: 1rem; margin-top: 1rem; }
+  .insights p { margin: 0; }
+</style>
