@@ -1,0 +1,1695 @@
+[
+  {
+    "facts": {
+      "slug": "litter-robot-4",
+      "brand": "Whisker",
+      "model": "Litter-Robot 4",
+      "category": "automatic-litter-box",
+      "releaseYear": {
+        "value": 2022,
+        "sourceKeys": ["whisker-model-history"]
+      },
+      "status": "current",
+      "sources": [
+        {
+          "key": "whisker-product",
+          "url": "https://www.whisker.com/litter-robot-4",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-comparison",
+          "url": "https://www.whisker.com/litter-robot-comparison-chart",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-model-history",
+          "url": "https://www.whisker.com/blog/history-of-litter-robot",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-guarantee",
+          "url": "https://www.whisker.com/founders-guarantee",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-returns",
+          "url": "https://www.whisker.com/returns",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-liners",
+          "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-filters",
+          "url": "https://www.whisker.com/litter-robot-carbon-filters",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-litter",
+          "url": "https://www.whisker.com/greatlitter",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whiskercare-lr4",
+          "url": "https://www.whisker.com/whiskercare-litter-robot-4",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-lr4-cost-example",
+          "url": "https://www.pawandsage.com/blog/best-automatic-litter-box",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "enclosed-globe",
+          "sourceKeys": ["whisker-product"]
+        },
+        "dimensions": {
+          "value": {
+            "widthIn": 22,
+            "depthIn": 27,
+            "heightIn": 29.5
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "unitWeightLb": {
+          "value": 24,
+          "sourceKeys": ["whisker-product"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": 15.75,
+            "heightIn": 15.75,
+            "stepIn": 6.9,
+            "innerGlobeHeightIn": 16.5
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": null,
+            "claimedDays": 8,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": 4,
+            "maxRecognizedCats": null,
+            "notes": "Whisker rates the unit for up to 4 cats."
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 3,
+            "maxRecommendedLb": 25,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": null,
+            "restrictions": "Automatic mode starts at 3 lb. Whisker directs owners of lighter kittens to supervised semi-automatic use."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": false,
+            "notes": "A firm surface gives the most accurate weights. Whisker lists the optional Carpet Tray for better readings on carpet or uneven floors."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "Whisker",
+            "wifiGHz": [2.4]
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "safetySensors": {
+          "value": [
+            "Laser cat detection",
+            "Weight sensors",
+            "Anti-obstruction detection"
+          ],
+          "sourceKeys": ["whisker-product"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Standard-weight clumping clay litter"
+          ],
+          "sourceKeys": ["whisker-product"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 12,
+            "scope": "Whisker direct, US",
+            "terms": "WhiskerCare includes 12 months of device coverage."
+          },
+          "sourceKeys": ["whisker-guarantee"]
+        },
+        "trial": {
+          "value": {
+            "days": 90,
+            "scope": "Whisker direct, US",
+            "terms": "In-home trial. Return the unit clean and pay return shipping for a refund."
+          },
+          "sourceKeys": ["whisker-guarantee", "whisker-returns"]
+        },
+        "returns": {
+          "value": {
+            "days": 90,
+            "returnShipping": "buyer",
+            "scope": "Whisker direct, US",
+            "terms": "Return within 90 days of receipt with an approved return. Whisker can deduct a prepaid label or an applicable cleaning fee."
+          },
+          "sourceKeys": ["whisker-returns"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 69900,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "whisker-comparison"
+        },
+        "extendedWarranty": {
+          "months": 36,
+          "price": {
+            "currency": "USD",
+            "cents": 12900,
+            "priceVerifiedOn": "2026-12-18",
+            "sourceKey": "whiskercare-lr4"
+          },
+          "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
+        },
+        "scenarioCats": 1,
+        "coverage": "complete",
+        "monthlyItems": [
+          {
+            "key": "waste-drawer-liners",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 50,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3500,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-liners"
+            },
+            "unitsPerMonth": 4,
+            "basis": "The Paw & Sage one-cat scenario uses four liners per month. Whisker lists 50 liners at the regular pack price.",
+            "optional": false,
+            "sourceKeys": ["whisker-liners", "paw-and-sage-lr4-cost-example"]
+          },
+          {
+            "key": "carbon-filters",
+            "kind": "carbon-filter",
+            "unit": "each",
+            "unitsPerPack": 6,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-filters"
+            },
+            "unitsPerMonth": 1,
+            "basis": "Whisker lists a six-pack and recommends changing the filter monthly.",
+            "optional": false,
+            "sourceKeys": ["whisker-filters"]
+          },
+          {
+            "key": "lit-clumping-clay",
+            "kind": "litter",
+            "unit": "lb",
+            "unitsPerPack": 20,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-litter"
+            },
+            "unitsPerMonth": 20,
+            "basis": "The Paw & Sage one-cat scenario uses one 20 lb bag per month. Whisker publishes the regular 20 lb bag price.",
+            "optional": false,
+            "sourceKeys": ["whisker-litter", "paw-and-sage-lr4-cost-example"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "litter-robot-4-whisker-us",
+        "merchantKey": "whisker",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://www.whisker.com/litter-robot-4"
+        }
+      },
+      {
+        "key": "litter-robot-4-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0B7835C46"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "litter-robot-evo",
+      "brand": "Whisker",
+      "model": "Litter-Robot EVO",
+      "category": "automatic-litter-box",
+      "releaseYear": {
+        "value": 2025,
+        "sourceKeys": ["whisker-launch-2025"]
+      },
+      "status": "current",
+      "sources": [
+        {
+          "key": "whisker-product",
+          "url": "https://www.whisker.com/litter-robot-evo",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-comparison",
+          "url": "https://www.whisker.com/litter-robot-comparison-chart",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-launch-2025",
+          "url": "https://www.whisker.com/blog/whisker-launches-next-generation-litter-robot-line",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-guarantee",
+          "url": "https://www.whisker.com/founders-guarantee",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-returns",
+          "url": "https://www.whisker.com/returns",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-liners",
+          "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-filters",
+          "url": "https://www.whisker.com/litter-robot-carbon-filters",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-litter",
+          "url": "https://www.whisker.com/greatlitter",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "enclosed-globe",
+          "sourceKeys": ["whisker-product"]
+        },
+        "dimensions": {
+          "value": {
+            "widthIn": 20.6,
+            "depthIn": 24.3,
+            "heightIn": 27.6
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "unitWeightLb": {
+          "value": 21.5,
+          "sourceKeys": ["whisker-product"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": 14.85,
+            "heightIn": 14.85,
+            "stepIn": 5.6,
+            "innerGlobeHeightIn": 14.5
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": null,
+            "claimedDays": 7,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": 2,
+            "maxRecognizedCats": null,
+            "notes": "Whisker rates the unit for up to 2 cats."
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 3,
+            "maxRecommendedLb": 19,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": null,
+            "restrictions": "Automatic mode starts at 3 lb. Whisker directs owners of lighter kittens to supervised semi-automatic use."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": false,
+            "notes": "Whisker supports carpet and hard flooring. The Carpet Tray is built in."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "Whisker",
+            "wifiGHz": [2.4]
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "safetySensors": {
+          "value": [
+            "Weight sensors",
+            "Anti-obstruction detection"
+          ],
+          "sourceKeys": ["whisker-product"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Standard-weight clumping clay litter"
+          ],
+          "sourceKeys": ["whisker-product"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 12,
+            "scope": "Whisker direct, US",
+            "terms": "WhiskerCare includes 12 months of device coverage."
+          },
+          "sourceKeys": ["whisker-guarantee"]
+        },
+        "trial": {
+          "value": {
+            "days": 90,
+            "scope": "Whisker direct, US",
+            "terms": "In-home trial. Return the unit clean and pay return shipping for a refund."
+          },
+          "sourceKeys": ["whisker-guarantee", "whisker-returns"]
+        },
+        "returns": {
+          "value": {
+            "days": 90,
+            "returnShipping": "buyer",
+            "scope": "Whisker direct, US",
+            "terms": "Return within 90 days of receipt with an approved return. Whisker can deduct a prepaid label or an applicable cleaning fee."
+          },
+          "sourceKeys": ["whisker-returns"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 59900,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "whisker-comparison"
+        },
+        "extendedWarranty": {
+          "months": 36,
+          "price": {
+            "currency": "USD",
+            "cents": 9900,
+            "priceVerifiedOn": "2026-12-18",
+            "sourceKey": "whisker-product"
+          },
+          "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
+        },
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "waste-drawer-liners",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 50,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3500,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-liners"
+            },
+            "unitsPerMonth": null,
+            "basis": "Whisker lists a 50-liner pack compatible with this model. Change the liner when emptying the drawer.",
+            "optional": false,
+            "sourceKeys": ["whisker-liners", "whisker-comparison"]
+          },
+          {
+            "key": "carbon-filters",
+            "kind": "carbon-filter",
+            "unit": "each",
+            "unitsPerPack": 6,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-filters"
+            },
+            "unitsPerMonth": 1,
+            "basis": "Whisker lists a six-pack and recommends changing the filter monthly.",
+            "optional": false,
+            "sourceKeys": ["whisker-filters"]
+          },
+          {
+            "key": "lit-clumping-clay",
+            "kind": "litter",
+            "unit": "lb",
+            "unitsPerPack": 20,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-litter"
+            },
+            "unitsPerMonth": 20,
+            "basis": "Whisker estimates one 20 lb bag of Lit per month for a single cat.",
+            "optional": false,
+            "sourceKeys": ["whisker-litter"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "litter-robot-evo-whisker-us",
+        "merchantKey": "whisker",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://www.whisker.com/litter-robot-evo"
+        }
+      },
+      {
+        "key": "litter-robot-evo-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0G6GDJVYB"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "litter-robot-5",
+      "brand": "Whisker",
+      "model": "Litter-Robot 5",
+      "category": "automatic-litter-box",
+      "releaseYear": {
+        "value": 2025,
+        "sourceKeys": ["whisker-launch-2025"]
+      },
+      "status": "current",
+      "sources": [
+        {
+          "key": "whisker-product",
+          "url": "https://www.whisker.com/litter-robot-5",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-comparison",
+          "url": "https://www.whisker.com/litter-robot-comparison-chart",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-launch-2025",
+          "url": "https://www.whisker.com/blog/whisker-launches-next-generation-litter-robot-line",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-guarantee",
+          "url": "https://www.whisker.com/founders-guarantee",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-returns",
+          "url": "https://www.whisker.com/returns",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-liners",
+          "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-filters",
+          "url": "https://www.whisker.com/litter-robot-carbon-filters",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "whisker-litter",
+          "url": "https://www.whisker.com/greatlitter",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "enclosed-globe",
+          "sourceKeys": ["whisker-product"]
+        },
+        "dimensions": {
+          "value": {
+            "widthIn": 22,
+            "depthIn": 27,
+            "heightIn": 29.9
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "unitWeightLb": {
+          "value": 28.7,
+          "sourceKeys": ["whisker-product"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": 15.75,
+            "heightIn": 15.75,
+            "stepIn": 7,
+            "innerGlobeHeightIn": 17.5
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": null,
+            "claimedDays": 10,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": 5,
+            "maxRecognizedCats": null,
+            "notes": "Whisker rates the unit for up to 5 cats."
+          },
+          "sourceKeys": ["whisker-comparison"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 3,
+            "maxRecommendedLb": 30,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": null,
+            "restrictions": "Automatic mode starts at 3 lb. Whisker directs owners of lighter kittens to supervised semi-automatic use."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": false,
+            "notes": "Whisker supports carpet and hard flooring. The Carpet Tray is built in."
+          },
+          "sourceKeys": ["whisker-product", "whisker-comparison"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "Whisker",
+            "wifiGHz": [2.4]
+          },
+          "sourceKeys": ["whisker-product"]
+        },
+        "safetySensors": {
+          "value": [
+            "Laser cat detection",
+            "Weight sensors",
+            "Anti-obstruction detection"
+          ],
+          "sourceKeys": ["whisker-product"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Standard-weight clumping clay litter"
+          ],
+          "sourceKeys": ["whisker-product"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 12,
+            "scope": "Whisker direct, US",
+            "terms": "WhiskerCare includes 12 months of device coverage."
+          },
+          "sourceKeys": ["whisker-guarantee"]
+        },
+        "trial": {
+          "value": {
+            "days": 90,
+            "scope": "Whisker direct, US",
+            "terms": "In-home trial. Return the unit clean and pay return shipping for a refund."
+          },
+          "sourceKeys": ["whisker-guarantee", "whisker-returns"]
+        },
+        "returns": {
+          "value": {
+            "days": 90,
+            "returnShipping": "buyer",
+            "scope": "Whisker direct, US",
+            "terms": "Return within 90 days of receipt with an approved return. Whisker can deduct a prepaid label or an applicable cleaning fee."
+          },
+          "sourceKeys": ["whisker-returns"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 79900,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "whisker-comparison"
+        },
+        "extendedWarranty": {
+          "months": 36,
+          "price": {
+            "currency": "USD",
+            "cents": 14900,
+            "priceVerifiedOn": "2026-12-18",
+            "sourceKey": "whisker-product"
+          },
+          "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
+        },
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "waste-drawer-liners",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 50,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3500,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-liners"
+            },
+            "unitsPerMonth": null,
+            "basis": "Whisker lists a 50-liner pack compatible with this model. Change the liner when emptying the drawer.",
+            "optional": false,
+            "sourceKeys": ["whisker-liners", "whisker-comparison"]
+          },
+          {
+            "key": "carbon-filters",
+            "kind": "carbon-filter",
+            "unit": "each",
+            "unitsPerPack": 6,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-filters"
+            },
+            "unitsPerMonth": 1,
+            "basis": "Whisker lists a six-pack and recommends changing the filter monthly.",
+            "optional": false,
+            "sourceKeys": ["whisker-filters"]
+          },
+          {
+            "key": "lit-clumping-clay",
+            "kind": "litter",
+            "unit": "lb",
+            "unitsPerPack": 20,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 3000,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "whisker-litter"
+            },
+            "unitsPerMonth": 20,
+            "basis": "Whisker estimates one 20 lb bag of Lit per month for a single cat.",
+            "optional": false,
+            "sourceKeys": ["whisker-litter"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "litter-robot-5-whisker-us",
+        "merchantKey": "whisker",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://www.whisker.com/litter-robot-5"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "neakasa-m1-plus",
+      "brand": "Neakasa",
+      "model": "M1 Plus",
+      "category": "automatic-litter-box",
+      "releaseYear": null,
+      "status": "current",
+      "sources": [
+        {
+          "key": "neakasa-m1-plus-us",
+          "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box?variant=47782719652139",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "neakasa-linked-m1-manual",
+          "url": "https://cdn.shopify.com/s/files/1/0600/4736/0185/files/Neakasa_M1_Manual.pdf?v=1706772466",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "neakasa-m1-plus-comparison",
+          "url": "https://eu.neakasa.com/blogs/all/neakasa-m1-vs-m1-lite",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "neakasa-warranty",
+          "url": "https://neakasa.com/pages/warranty-policy",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "neakasa-returns",
+          "url": "https://neakasa.com/pages/return-refund-policy",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "neakasa-m1-bags",
+          "url": "https://neakasa.com/products/m1-waste-bags",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "open-top",
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "dimensions": null,
+        "unitWeightLb": {
+          "value": 22.81,
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": null,
+            "heightIn": 13.86,
+            "stepIn": null,
+            "innerGlobeHeightIn": null
+          },
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "noise": {
+          "value": {
+            "db": 50,
+            "weighting": "unspecified",
+            "basis": "Neakasa lists an operating ceiling of 50 dB. It gives no measurement method.",
+            "distanceM": null
+          },
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "wasteDrawer": {
+          "value": {
+            "liters": 11.23,
+            "claimedDays": 14,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": null,
+            "maxRecognizedCats": null,
+            "notes": "Neakasa describes multi-cat use with weight tracking in the app. It gives no numeric household limit."
+          },
+          "sourceKeys": ["neakasa-m1-plus-us", "neakasa-m1-plus-comparison"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 2.2,
+            "maxRecommendedLb": 33,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": null,
+            "restrictions": "Neakasa recommends up to approximately 33 lb. Below 2.2 lb, use Kitten Mode with automatic cleaning off."
+          },
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": true,
+            "notes": "Use a clean, flat, hard surface per the manual linked from the M1 Plus page."
+          },
+          "sourceKeys": ["neakasa-linked-m1-manual", "neakasa-m1-plus-us"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "Neakasa",
+            "wifiGHz": [2.4]
+          },
+          "sourceKeys": ["neakasa-m1-plus-us", "neakasa-m1-plus-comparison"]
+        },
+        "safetySensors": {
+          "value": [
+            "Six sweeping infrared sensor sets",
+            "Four weight sensors"
+          ],
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Fast-clumping, scoopable litter",
+            "Sifter limit: 3 mm diameter and 10 mm length"
+          ],
+          "sourceKeys": ["neakasa-m1-plus-us"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 24,
+            "scope": "Neakasa direct or authorized retailers, US",
+            "terms": "Limited warranty on eligible M1 Plus purchases from January 1, 2026."
+          },
+          "sourceKeys": ["neakasa-warranty"]
+        },
+        "trial": null,
+        "returns": {
+          "value": {
+            "days": 30,
+            "returnShipping": "varies",
+            "scope": "Neakasa direct, US",
+            "terms": "Return within 30 days of receipt, clean and complete in the original packaging. Buyer pays for preference returns. Neakasa covers verified quality issues."
+          },
+          "sourceKeys": ["neakasa-returns"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 54999,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "neakasa-m1-plus-us"
+        },
+        "extendedWarranty": null,
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "m1-waste-bags",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 30,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1999,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "neakasa-m1-bags"
+            },
+            "unitsPerMonth": null,
+            "basis": "Two 15-bag rolls. Neakasa also allows any bag that fits the drawer.",
+            "optional": false,
+            "sourceKeys": ["neakasa-m1-bags", "neakasa-m1-plus-us"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "neakasa-m1-plus-neakasa-us",
+        "merchantKey": "neakasa",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://neakasa.com/products/neakasa-m1-cat-litter-box?variant=47782719652139",
+          "sku": "m1plus-us-grey"
+        }
+      },
+      {
+        "key": "neakasa-m1-plus-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0CSKBWBF6"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "petlibro-luma",
+      "brand": "PETLIBRO",
+      "model": "Luma",
+      "category": "automatic-litter-box",
+      "releaseYear": {
+        "value": 2025,
+        "sourceKeys": ["petlibro-luma-launch"]
+      },
+      "status": "current",
+      "sources": [
+        {
+          "key": "petlibro-luma-us",
+          "url": "https://petlibro.com/products/luma-smart-litter-box",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petlibro-luma-dimension-diagram",
+          "url": "https://petlibro.com/cdn/shop/files/PDP-LB001-Overview-PC-12_214a37c7-1625-4eb1-a87f-4c1340941173.jpg?v=1767606908",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petlibro-luma-launch",
+          "url": "https://petlibro.com/blogs/all/meet-luma-the-ai-powered-litter-box",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petlibro-luma-liners",
+          "url": "https://petlibro.com/products/luma-waste-drawer-liners",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petlibro-luma-cloud-plan",
+          "url": "https://petlibro.com/pages/do-i-need-a-video-cloud-ai-subscription-to-use-luma",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "open-top",
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "dimensions": {
+          "value": {
+            "widthIn": 23.3,
+            "depthIn": 22.5,
+            "heightIn": 28.1
+          },
+          "sourceKeys": ["petlibro-luma-us", "petlibro-luma-dimension-diagram"]
+        },
+        "unitWeightLb": {
+          "value": 33.01,
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": 17.4,
+            "heightIn": null,
+            "stepIn": 5.5,
+            "innerGlobeHeightIn": null
+          },
+          "sourceKeys": ["petlibro-luma-us", "petlibro-luma-dimension-diagram"]
+        },
+        "noise": {
+          "value": {
+            "db": 47,
+            "weighting": "unspecified",
+            "basis": "PETLIBRO lists 35–47 dB depending on fan speed. The value is the upper end.",
+            "distanceM": null
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "wasteDrawer": {
+          "value": {
+            "liters": 11,
+            "claimedDays": 7,
+            "catsForClaim": 2
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": null,
+            "maxRecognizedCats": 10,
+            "notes": "PETLIBRO specifies up to 10 profiles for camera recognition. The drawer test used two cats."
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 2.2,
+            "maxRecommendedLb": 22,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": 6,
+            "restrictions": "Disable automatic cleaning for cats under 2.2 lb, kittens under six months, and pregnant or nursing cats."
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": true,
+            "notes": "Place on a hard, level surface with at least 4 inches of clearance around the unit. The included step extends 10.9 inches in front of the 22.5-inch-deep body."
+          },
+          "sourceKeys": ["petlibro-luma-us", "petlibro-luma-dimension-diagram"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "PETLIBRO",
+            "wifiGHz": [2.4, 5]
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "safetySensors": {
+          "value": [
+            "Camera",
+            "Infrared sensors",
+            "Weight sensors"
+          ],
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Small-grained clumping litter with round-hole sifter",
+            "Tofu or mixed clumping litter with long-pellet sifter"
+          ],
+          "sourceKeys": ["petlibro-luma-us"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 24,
+            "scope": "PETLIBRO direct, US",
+            "terms": "PETLIBRO lists a 24-month warranty for Luma."
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "trial": {
+          "value": {
+            "days": 90,
+            "scope": "Luma bought from PETLIBRO direct, US",
+            "terms": "In-home trial with a clean-unit return and buyer-paid postage for preference returns."
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        },
+        "returns": {
+          "value": {
+            "days": 90,
+            "returnShipping": "varies",
+            "scope": "Luma bought from PETLIBRO direct, US",
+            "terms": "Return with original packaging and accessories. PETLIBRO deducts postage from refunds for returns unrelated to a malfunction."
+          },
+          "sourceKeys": ["petlibro-luma-us"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 59999,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "petlibro-luma-us"
+        },
+        "extendedWarranty": null,
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "luma-drawer-liners",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 20,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1999,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "petlibro-luma-liners"
+            },
+            "unitsPerMonth": 3.5294117647058822,
+            "basis": "Uses the midpoint of PETLIBRO’s 7–10 day liner interval for one cat, in a 30-day month.",
+            "optional": false,
+            "sourceKeys": ["petlibro-luma-liners"]
+          },
+          {
+            "key": "luma-carbon-deodorizer",
+            "kind": "carbon-filter",
+            "unit": "each",
+            "unitsPerPack": 1,
+            "packPrice": null,
+            "unitsPerMonth": 0.3333333333333333,
+            "basis": "PETLIBRO includes one carbon deodorizer and advises changing it about every three months for one cat. Standalone refill price is unverified.",
+            "optional": false,
+            "sourceKeys": ["petlibro-luma-us"]
+          },
+          {
+            "key": "video-cloud-ai",
+            "kind": "subscription",
+            "unit": "month",
+            "unitsPerPack": 1,
+            "packPrice": null,
+            "unitsPerMonth": null,
+            "basis": "Optional for video recordings, playback and analysis. Subscription tier and price are unspecified in this scenario.",
+            "optional": true,
+            "sourceKeys": ["petlibro-luma-cloud-plan"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "petlibro-luma-petlibro-us",
+        "merchantKey": "petlibro",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://petlibro.com/products/luma-smart-litter-box?variant=44650694017071",
+          "sku": "PL-LB001-01W"
+        }
+      },
+      {
+        "key": "petlibro-luma-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0G599SG3B"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "catlink-scooper-open-x",
+      "brand": "CATLINK",
+      "model": "Scooper Open-X",
+      "variant": "Multi-Cat",
+      "category": "automatic-litter-box",
+      "releaseYear": null,
+      "status": "current",
+      "sources": [
+        {
+          "key": "catlink-open-x-multi-cat",
+          "url": "https://www.catlinkus.com/products/scooper-open-x",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-open-x-verified-specs",
+          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-open-x-placement",
+          "url": "https://www.pawandsage.com/blog/best-automatic-litter-box-multiple-cats",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "catlink-us-returns",
+          "url": "https://www.catlinkus.com/policies/refund-policy",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "catlink-us-warranty",
+          "url": "https://www.catlinkus.com/pages/warranty",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "catlink-open-x-bags",
+          "url": "https://www.catlinkus.com/products/catlink-waste-bag-for-scooper-open-x",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "open-top",
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        },
+        "dimensions": null,
+        "unitWeightLb": null,
+        "entry": null,
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": 12,
+            "claimedDays": 15,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": null,
+            "maxRecognizedCats": null,
+            "notes": "CATLINK markets this edition for multi-cat households. The page gives conflicting counts for individual profiles."
+          },
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": 3.3,
+            "maxRecommendedLb": 22,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": 6,
+            "restrictions": "CATLINK specifies automatic use for cats older than six months. Kitten Mode disables automatic cycles for younger or lighter cats."
+          },
+          "sourceKeys": ["catlink-open-x-multi-cat", "paw-and-sage-open-x-verified-specs"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": true,
+            "notes": "Use a hard, level floor and keep 6 inches of clearance around the unit."
+          },
+          "sourceKeys": ["catlink-open-x-multi-cat", "paw-and-sage-open-x-placement"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "CATLINK",
+            "wifiGHz": [2.4, 5]
+          },
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        },
+        "safetySensors": {
+          "value": [
+            "Infrared sensor",
+            "Weight sensor",
+            "Anti-pinch sensor"
+          ],
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Clumping clay litter"
+          ],
+          "sourceKeys": ["catlink-open-x-multi-cat"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 12,
+            "scope": "CATLINK direct, US",
+            "terms": "Manufacturer warranty for the original purchaser of a new unit, covering manufacturing defects."
+          },
+          "sourceKeys": ["catlink-us-warranty"]
+        },
+        "trial": null,
+        "returns": {
+          "value": {
+            "days": 90,
+            "returnShipping": "buyer",
+            "scope": "CATLINK direct, US",
+            "terms": "Return within 90 days of receipt with original packaging and contents. An unclean unit can incur a cleaning fee."
+          },
+          "sourceKeys": ["catlink-us-returns"]
+        }
+      },
+      "costs": {
+        "msrp": {
+          "currency": "USD",
+          "cents": 19900,
+          "priceVerifiedOn": "2026-12-18",
+          "sourceKey": "catlink-open-x-multi-cat"
+        },
+        "extendedWarranty": null,
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "open-x-waste-bags",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 40,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1990,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "catlink-open-x-bags"
+            },
+            "unitsPerMonth": null,
+            "basis": "The two-roll pack includes 40 liners and is labelled for Open-X.",
+            "optional": false,
+            "sourceKeys": ["catlink-open-x-bags"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "catlink-scooper-open-x-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0FVF2V63V"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "petsafe-scoopfree-crystal-classic",
+      "brand": "PetSafe",
+      "model": "ScoopFree Crystal Classic",
+      "category": "automatic-litter-box",
+      "releaseYear": null,
+      "status": "current",
+      "sources": [
+        {
+          "key": "petsafe-pal00-17296",
+          "url": "https://www.petsafe.com/p/scoopfree-classic-self-cleaning-litter-box/PAL00-17296/",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petsafe-us-return-warranty",
+          "url": "https://www.petsafe.com/support/policies-and-terms/return-and-warranty-information/",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petsafe-fresh-crystal-three-pack",
+          "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-3-pack/PAC00-14231/",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-crystal-classic-verified-specs",
+          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "rake",
+          "sourceKeys": ["paw-and-sage-crystal-classic-verified-specs"]
+        },
+        "dimensions": null,
+        "unitWeightLb": null,
+        "entry": null,
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": null,
+            "claimedDays": 30,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["petsafe-fresh-crystal-three-pack", "paw-and-sage-crystal-classic-verified-specs"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": null,
+            "maxRecognizedCats": null,
+            "notes": "PetSafe describes single-cat or multi-cat use. The up-to-30-day tray claim applies to one cat."
+          },
+          "sourceKeys": ["petsafe-pal00-17296", "petsafe-fresh-crystal-three-pack"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": null,
+            "maxRecommendedLb": 15,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": 6,
+            "restrictions": "PetSafe advises leaving the unit unplugged for kittens under six months."
+          },
+          "sourceKeys": ["petsafe-pal00-17296"]
+        },
+        "floor": null,
+        "connectivity": {
+          "value": {
+            "app": null,
+            "wifiGHz": []
+          },
+          "sourceKeys": ["paw-and-sage-crystal-classic-verified-specs"]
+        },
+        "safetySensors": {
+          "value": [
+            "Cat-presence safety sensors"
+          ],
+          "sourceKeys": ["petsafe-pal00-17296"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "PetSafe ScoopFree crystal litter trays"
+          ],
+          "sourceKeys": ["petsafe-pal00-17296", "petsafe-fresh-crystal-three-pack"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 12,
+            "scope": "PetSafe direct or authorized retailers, US",
+            "terms": "Non-transferable limited warranty for the original purchaser from delivery."
+          },
+          "sourceKeys": ["petsafe-us-return-warranty"]
+        },
+        "trial": null,
+        "returns": {
+          "value": {
+            "days": 45,
+            "returnShipping": "buyer",
+            "scope": "PetSafe direct website or Customer Care phone orders, US",
+            "terms": "Return within 45 days of purchase. Standard returns must be resellable and sent prepaid in original packaging."
+          },
+          "sourceKeys": ["petsafe-us-return-warranty"]
+        }
+      },
+      "costs": {
+        "msrp": null,
+        "extendedWarranty": null,
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "fresh-crystal-trays",
+            "kind": "crystal-tray",
+            "unit": "each",
+            "unitsPerPack": 3,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 7349,
+              "priceVerifiedOn": "2026-12-18",
+              "sourceKey": "petsafe-fresh-crystal-three-pack"
+            },
+            "unitsPerMonth": 1,
+            "basis": "One tray per 30-day month is the one-cat scenario based on PetSafe’s maximum interval. Each tray includes crystal litter. Replace sooner if needed.",
+            "optional": false,
+            "sourceKeys": ["petsafe-fresh-crystal-three-pack", "paw-and-sage-crystal-classic-verified-specs"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "petsafe-scoopfree-crystal-classic-petsafe-us",
+        "merchantKey": "petsafe",
+        "market": "US",
+        "target": {
+          "kind": "brand",
+          "canonicalUrl": "https://www.petsafe.com/p/scoopfree-classic-self-cleaning-litter-box/PAL00-17296/",
+          "sku": "PAL00-17296"
+        }
+      },
+      {
+        "key": "petsafe-scoopfree-crystal-classic-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0CFRY7VYN"
+        }
+      }
+    ]
+  },
+  {
+    "facts": {
+      "slug": "petkit-puramax-2",
+      "brand": "PETKIT",
+      "model": "PuraMax 2",
+      "category": "automatic-litter-box",
+      "releaseYear": null,
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "key": "petkit-puramax-2-manual",
+          "url": "https://instructions.petkit.com/App%20Manual/T4-2/20260202/T4-2_User%20Manual_EN_V1.3_20260202.pdf",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petkit-2026-buying-guide",
+          "url": "https://www.petkit.com/blogs/blog/2026-petkit-best-automatic-litter-boxes-ultimate-buying-guide",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petkit-us-warranty",
+          "url": "https://www.petkit.com/pages/warranty-policy",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-puramax-2-comparison",
+          "url": "https://www.pawandsage.com/blog/petkit-pura-max-2-vs-litter-robot-4",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "paw-and-sage-puramax-2-us-listing",
+          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "testingStatus": "research-based",
+      "specs": {
+        "design": {
+          "value": "enclosed-drum",
+          "sourceKeys": ["petkit-puramax-2-manual", "paw-and-sage-puramax-2-comparison"]
+        },
+        "dimensions": {
+          "value": {
+            "widthIn": 24.41,
+            "depthIn": 21.18,
+            "heightIn": 21.73
+          },
+          "sourceKeys": ["petkit-puramax-2-manual"]
+        },
+        "unitWeightLb": {
+          "value": 22,
+          "sourceKeys": ["petkit-puramax-2-manual"]
+        },
+        "entry": {
+          "value": {
+            "widthIn": null,
+            "heightIn": 7.87,
+            "stepIn": null,
+            "innerGlobeHeightIn": null
+          },
+          "sourceKeys": ["petkit-2026-buying-guide"]
+        },
+        "noise": null,
+        "wasteDrawer": {
+          "value": {
+            "liters": 7,
+            "claimedDays": 15,
+            "catsForClaim": 1
+          },
+          "sourceKeys": ["petkit-2026-buying-guide", "paw-and-sage-puramax-2-comparison"]
+        },
+        "suitability": {
+          "value": {
+            "maxRecommendedCats": null,
+            "maxRecognizedCats": null,
+            "notes": "PETKIT positions this model for one or two cats. Its comparison guide does not state a supported maximum."
+          },
+          "sourceKeys": ["petkit-2026-buying-guide"]
+        },
+        "catWeight": {
+          "value": {
+            "minAutoCycleLb": null,
+            "maxRecommendedLb": 22,
+            "minSensorLb": null,
+            "maxSensorLb": null,
+            "minAutoCycleAgeMonths": 6,
+            "restrictions": "The manual specifies cats older than six months and advises against use below 3.3 lb (1.5 kg). It gives no separate automatic-cycle weight threshold."
+          },
+          "sourceKeys": ["petkit-puramax-2-manual", "petkit-2026-buying-guide"]
+        },
+        "floor": {
+          "value": {
+            "hardLevelRequired": true,
+            "notes": "Use a hard, flat floor. Leave the unit clear of the wall and do not tilt it."
+          },
+          "sourceKeys": ["petkit-puramax-2-manual"]
+        },
+        "connectivity": {
+          "value": {
+            "app": "PETKIT",
+            "wifiGHz": [2.4]
+          },
+          "sourceKeys": ["petkit-2026-buying-guide", "paw-and-sage-puramax-2-comparison"]
+        },
+        "safetySensors": {
+          "value": [
+            "Proximity sensor",
+            "Base weight sensors"
+          ],
+          "sourceKeys": ["petkit-puramax-2-manual"]
+        },
+        "compatibleLitter": {
+          "value": [
+            "Clumping tofu or mixed litter with the standard sifter",
+            "Clumping mineral or clay litter with the fine sifter",
+            "PETKIT advises against litter over 12 mm long"
+          ],
+          "sourceKeys": ["petkit-puramax-2-manual", "paw-and-sage-puramax-2-comparison"]
+        }
+      },
+      "policies": {
+        "warranty": {
+          "value": {
+            "months": 24,
+            "scope": "PETKIT direct or authorized distributors, US",
+            "terms": "Limited warranty on eligible PuraMax 2 purchases from January 1, 2025."
+          },
+          "sourceKeys": ["petkit-us-warranty"]
+        },
+        "trial": null,
+        "returns": null
+      },
+      "costs": {
+        "msrp": null,
+        "extendedWarranty": null,
+        "scenarioCats": 1,
+        "coverage": "partial",
+        "monthlyItems": [
+          {
+            "key": "n50-odor-eliminator",
+            "kind": "odor-supply",
+            "unit": "each",
+            "unitsPerPack": 1,
+            "packPrice": null,
+            "unitsPerMonth": null,
+            "basis": "The manual lists one included N50 2.0 eliminator. Replacement price and cadence are unverified.",
+            "optional": true,
+            "sourceKeys": ["petkit-puramax-2-manual"]
+          }
+        ]
+      }
+    },
+    "offers": [
+      {
+        "key": "petkit-puramax-2-amazon-us",
+        "merchantKey": "amazon",
+        "market": "US",
+        "target": {
+          "kind": "asin",
+          "asin": "B0DFYF2D7D"
+        }
+      }
+    ]
+  }
+]

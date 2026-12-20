@@ -1,28 +1,35 @@
 ---
 import type { z } from 'zod';
+import { getEditorialLitterBox, litterBoxLabel, resolveLitterBoxOffers } from '../data/products/index.mjs';
 import { AFFILIATE_DISCLOSURE } from '../lib/affiliate-disclosure.mjs';
 import { affiliateAnchorProps, resolveOffers, type offerSchema } from '../lib/affiliate-links.mjs';
 
-interface Props {
-  offers: readonly z.input<typeof offerSchema>[];
-  productLabel: string;
+type Props = {
   pageSlug: string;
   position: string;
-  productKey?: string;
   limit?: 1 | 2;
   disclosure?: 'local' | 'article';
-}
+} & (
+  { offers: readonly z.input<typeof offerSchema>[]; productLabel: string; productKey?: string }
+  | { productKey: string; offers?: never; productLabel?: never }
+);
 
-const {
-  offers, productLabel, pageSlug, position, productKey, limit = 1, disclosure = 'local',
-} = Astro.props;
-const links = resolveOffers(offers, {
-  pageSlug,
-  position,
-  productKey,
-  productLabel,
-  pagePath: Astro.url.pathname,
-}).slice(0, limit);
+const props = Astro.props;
+const { pageSlug, position, productKey, limit = 1, disclosure = 'local' } = props;
+const context = { pageSlug, position, pagePath: Astro.url.pathname };
+let productLabel: string;
+let eligibleLinks: ReturnType<typeof resolveOffers>;
+
+if (props.offers !== undefined) {
+  productLabel = props.productLabel;
+  eligibleLinks = resolveOffers(props.offers, { ...context, productKey, productLabel });
+} else {
+  const facts = getEditorialLitterBox(props.productKey);
+  if (!facts) throw new Error(`Unknown litter box productKey: ${props.productKey}`);
+  productLabel = litterBoxLabel(facts);
+  eligibleLinks = resolveLitterBoxOffers(facts.slug, context);
+}
+const links = eligibleLinks.slice(0, limit);
 ---
 
 {links.length ? (

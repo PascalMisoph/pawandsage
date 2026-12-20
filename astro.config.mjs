@@ -38,6 +38,14 @@ export default defineConfig({
     inlineStylesheets: 'always',
   },
   integrations: [
+    {
+      name: 'product-catalog',
+      hooks: {
+        'astro:build:start': async () => {
+          await import('./src/data/products/index.mjs');
+        },
+      },
+    },
     mdx(),
     sitemap({
       filter: (page) => !page.includes('/draft/') && !page.includes('/catplay'),
