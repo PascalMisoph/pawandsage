@@ -1,0 +1,465 @@
+---
+import { getCollection } from 'astro:content';
+import { listEditorialLitterBoxes, litterBoxLabel } from '../data/products/index.mjs';
+import {
+  DESIGN_LABELS, FINDER_SORT_LABELS, LITTER_LABELS, documentedOdorSupplies, formatUsd,
+  matchLitterBoxes, minimumAgeLabel,
+} from '../lib/litter-box-finder.mjs';
+import OfferButtons from './OfferButtons.astro';
+
+interface Props {
+  pageSlug: string;
+}
+
+const { pageSlug } = Astro.props;
+const products = listEditorialLitterBoxes();
+const catalog = matchLitterBoxes(products, {});
+
+const comparisons: Record<string, string> = {
+  'catlink-scooper-open-x': 'litter-robot-alternatives',
+  'litter-robot-4': 'litter-robot-4-review',
+  'litter-robot-5': 'litter-robot-4-vs-5-vs-evo',
+  'litter-robot-evo': 'litter-robot-4-vs-5-vs-evo',
+  'neakasa-m1-plus': 'litter-robot-vs-neakasa-m1',
+  'petkit-puramax-2': 'petkit-pura-max-2-vs-litter-robot-4',
+  'petlibro-luma': 'litter-robot-4-vs-petlibro-luma',
+  'petsafe-scoopfree-crystal-classic': 'litter-robot-alternatives',
+};
+const articleIds = new Set(Object.values(comparisons));
+const articles = new Set((await getCollection('blog', post => articleIds.has(post.id) && !post.data.draft))
+  .map(post => post.id));
+
+const presets = [
+  { field: 'cats', value: '3', label: 'Multi-cat (3+)' },
+  { field: 'heaviest', value: '15', label: 'Large cats (15+ lb)' },
+  { field: 'entry', value: 'open-top', label: 'Open-top' },
+  { field: 'budget', value: '200', label: 'Under $200' },
+  { field: 'age', value: '5', label: 'Kittens (<6 mo)' },
+];
+
+const dates = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const displayDate = (date: string) => dates.format(new Date(date));
+const inPounds = (weight: number | null | undefined) => weight == null ? 'Unverified' : `${weight} lb`;
+---
+
+<div data-litter-box-finder>
+  <form class="finder-filters" aria-label="Litter box filters" hidden>
+    <div class="quick-filters" role="group" aria-label="Quick filters">
+      {presets.map(({ field, value, label }) => (
+        <button type="button" class="btn btn-outline" data-preset={field} value={value}>{label}</button>
+      ))}
+    </div>
+
+    <fieldset aria-describedby="finder-cats-help">
+      <legend>Your cats</legend>
+      <p class="field-help" id="finder-cats-help">Use your cats’ actual weights and ages to check automatic cycling limits.</p>
+      <div class="finder-fields">
+        <label>Cats sharing one box
+          <input type="number" name="cats" min="1" step="1" inputmode="numeric" placeholder="Any" />
+        </label>
+        <label>Lightest cat (lb)
+          <input type="number" name="lightest" min="0.01" step="any" inputmode="decimal" placeholder="Any" />
+        </label>
+        <label>Heaviest cat (lb)
+          <input type="number" name="heaviest" min="0.01" step="any" inputmode="decimal" placeholder="Any" />
+        </label>
+        <label>Youngest cat (months)
+          <input type="number" name="age" min="0" step="any" inputmode="decimal" placeholder="Any" />
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Your space and budget</legend>
+      <p class="field-help" id="finder-space-help">For width and depth, leave room for any step and the clearance in the maker’s setup instructions.</p>
+      <div class="finder-fields">
+        <label>Box design
+          <select name="entry">
+            <option value="">Any design</option>
+            <option value="open-top">Open-top</option>
+            <option value="enclosed">Enclosed</option>
+          </select>
+        </label>
+        <label>Litter type
+          <select name="litter">
+            <option value="">Any litter</option>
+            {Object.entries(LITTER_LABELS).map(([key, label]) => <option value={key}>{label}</option>)}
+          </select>
+        </label>
+        <label>Floor type
+          <select name="floor">
+            <option value="">Any floor</option>
+            <option value="hard-floor">Hard floor</option>
+            <option value="carpet">Carpet or rug</option>
+          </select>
+        </label>
+        <label>Base price budget (USD)
+          <select name="budget">
+            <option value="">Any budget</option>
+            {[200, 400, 600, 800].map(amount => <option value={amount}>Under {formatUsd(amount)}</option>)}
+            <option value="custom">Custom maximum</option>
+          </select>
+        </label>
+        <label data-custom-budget hidden>Custom maximum (USD)
+          <input type="number" name="maxBudget" min="0" step="0.01" inputmode="decimal" />
+        </label>
+        <label>Max body width (in)
+          <input type="number" name="width" min="0.01" step="any" inputmode="decimal" placeholder="Any" aria-describedby="finder-space-help" />
+        </label>
+        <label>Max body depth (in)
+          <input type="number" name="depth" min="0.01" step="any" inputmode="decimal" placeholder="Any" aria-describedby="finder-space-help" />
+        </label>
+        <label>Sort by
+          <select name="sort">
+            <option value="">{FINDER_SORT_LABELS.fit}</option>
+            {Object.entries(FINDER_SORT_LABELS).filter(([key]) => key !== 'fit').map(([key, label]) => (
+              <option value={key}>{label}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="filter-footer">
+      <p data-finder-error role="alert" hidden></p>
+      <button type="reset" class="btn btn-outline">Reset filters</button>
+    </div>
+  </form>
+
+  <p data-finder-fallback>Interactive filters require JavaScript. You can compare every model below.</p>
+
+  <section class="finder-results" aria-labelledby="finder-results-title">
+    <div class="results-heading">
+      <h2 id="finder-results-title">Compare models</h2>
+      <p data-finder-summary aria-live="polite" aria-atomic="true">{catalog.length} models in the catalog.</p>
+    </div>
+    <div class="tldr" data-no-matches hidden>
+      <p><strong>No confirmed matches.</strong> Check any models under Needs verification, try a different design or budget, or reset filters. Keep your cats’ actual weights and ages for the automatic cycling check.</p>
+    </div>
+
+    <div data-result-group="confirmed">
+      <h3 data-confirmed-heading hidden>Confirmed matches</h3>
+      <div class="finder-grid" data-card-grid>
+        {catalog.map(({ product }) => {
+          const { slug, specs, costs, sources, lastVerified, status } = product;
+          const article = comparisons[slug];
+          const weight = specs.catWeight?.value;
+          const suitability = specs.suitability?.value;
+          const dimensions = specs.dimensions?.value;
+          const entry = specs.entry?.value;
+          const price = costs.msrp;
+          const specSource = sources.find(source => source.key === (specs.catWeight ?? specs.design)?.sourceKeys[0]);
+          const priceSource = sources.find(source => source.key === price?.sourceKey);
+          const floorSource = sources.find(source => source.key === specs.floor?.sourceKeys.at(-1));
+          const odorSupplies = documentedOdorSupplies(product);
+          const measurements = [
+            entry?.widthIn != null ? `${entry.widthIn} in wide` : null,
+            entry?.heightIn != null ? `${entry.heightIn} in high` : null,
+            entry?.stepIn != null ? `${entry.stepIn} in step` : null,
+            entry?.innerGlobeHeightIn != null ? `${entry.innerGlobeHeightIn} in interior globe height` : null,
+          ].filter(Boolean);
+
+          return (
+            <article class="product-card finder-card" data-product-slug={slug} aria-labelledby={`finder-${slug}`}>
+              <header>
+                <div class="card-labels">
+                  <span class="product-card-label">{specs.design ? DESIGN_LABELS[specs.design.value] : 'Design unverified'}</span>
+                  <span class="match-badge" data-match-badge hidden></span>
+                </div>
+                <h3 class="product-card-name" id={`finder-${slug}`}>{litterBoxLabel(product)}</h3>
+              </header>
+
+              <p class="base-price"><strong>{price ? formatUsd(price.cents / 100) : 'Unverified'}</strong> US base price</p>
+              {status === 'unconfirmed' && <p class="product-card-note">US availability unconfirmed in the catalog.</p>}
+
+              <dl class="finder-specs">
+                <div><dt>Recommended cats</dt><dd>{suitability?.maxRecommendedCats == null ? 'Unverified' : `Up to ${suitability.maxRecommendedCats}`}</dd></div>
+                <div><dt>Max recommended weight</dt><dd>{inPounds(weight?.maxRecommendedLb)}</dd></div>
+                <div><dt>Min. cycling weight</dt><dd>{inPounds(weight?.minAutoCycleLb)}</dd></div>
+                <div><dt>Min. cycling age</dt><dd>{minimumAgeLabel(weight) ?? 'Unverified'}</dd></div>
+                <div><dt>Body (W × D × H)</dt><dd>{dimensions ? `${dimensions.widthIn} × ${dimensions.depthIn} × ${dimensions.heightIn} in` : 'Unverified'}</dd></div>
+                <div><dt>Waste drawer</dt><dd>{specs.wasteDrawer?.value.liters == null ? 'Unverified' : `${specs.wasteDrawer.value.liters} L`}</dd></div>
+              </dl>
+
+              <div class="match-details" data-match-details hidden>
+                <ul data-match-reasons hidden></ul>
+                <p class="missing-specs" data-match-missing hidden></p>
+                <ul data-match-warnings hidden></ul>
+              </div>
+
+              <details class="maker-details">
+                <summary>Maker specs and sources</summary>
+                <dl>
+                  <div><dt>Entry measurements</dt><dd>{measurements.length ? measurements.join(' · ') : 'Unverified'}</dd></div>
+                  <div><dt>Household use</dt><dd>{suitability?.notes ?? 'Unverified'}</dd></div>
+                  <div><dt>Automatic mode</dt><dd>{weight?.restrictions ?? 'Unverified'}</dd></div>
+                  <div><dt>Floor and clearance</dt><dd>{specs.floor?.value.notes ?? 'Unverified'}</dd></div>
+                  <div><dt>Compatible litter</dt><dd>{specs.compatibleLitter?.value.join(' · ') ?? 'Unverified'}</dd></div>
+                  <div><dt>Safety sensors</dt><dd>{specs.safetySensors?.value.join(' · ') ?? 'Unverified'}</dd></div>
+                  <div><dt>Documented odor supplies</dt><dd>{odorSupplies.length ? odorSupplies.map(item => item.basis).join(' ') : 'Unverified'}</dd></div>
+                </dl>
+                <div class="source-links">
+                  {specSource && <a href={specSource.url}>Maker specifications</a>}
+                  {floorSource && floorSource.url !== specSource?.url && <a href={floorSource.url}>Setup instructions</a>}
+                  {price && priceSource && (
+                    <a href={priceSource.url}>Price source (<time datetime={price.priceVerifiedOn}>{displayDate(price.priceVerifiedOn)}</time>)</a>
+                  )}
+                </div>
+              </details>
+
+              <p class="product-card-note">Specs verified <time datetime={lastVerified}>{displayDate(lastVerified)}</time></p>
+              <div class="card-actions">
+                {articles.has(article) && (
+                  <a href={`/blog/${article}`}>{article === 'litter-robot-4-review' ? 'Read our review' : 'Read our comparison'}</a>
+                )}
+                <OfferButtons productKey={slug} pageSlug={pageSlug} position={`finder-${slug}`} limit={2} disclosure="article" />
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+
+    <section data-result-group="uncertain" aria-labelledby="finder-uncertain-heading" hidden>
+      <h3 id="finder-uncertain-heading">Needs verification</h3>
+      <p class="field-help">Check the missing maker specs for these models before buying.</p>
+      <div class="finder-grid" data-card-grid></div>
+    </section>
+
+    <details class="excluded-group" data-result-group="excluded" hidden>
+      <summary>Excluded models (<span data-excluded-count>0</span>)</summary>
+      <div class="finder-grid" data-card-grid></div>
+    </details>
+  </section>
+
+  <script is:inline type="application/json" data-finder-facts set:html={JSON.stringify(products).replace(/</g, '\\u003c')} />
+</div>
+
+<script>
+  import { MISSING_FIELD_LABELS, matchLitterBoxes, type FinderCriteria } from '../lib/litter-box-finder.mjs';
+  import type { EditorialLitterBox } from '../data/products/index.mjs';
+
+  const finder = document.querySelector('[data-litter-box-finder]');
+  if (finder) {
+    const form = finder.querySelector('form')!;
+    const facts: readonly EditorialLitterBox[] = JSON.parse(finder.querySelector('[data-finder-facts]')!.textContent!);
+    const cards = new Map(Array.from(finder.querySelectorAll<HTMLElement>('[data-product-slug]'))
+      .map(card => [card.dataset.productSlug, card]));
+    const groups = {
+      confirmed: finder.querySelector<HTMLElement>('[data-result-group="confirmed"]')!,
+      uncertain: finder.querySelector<HTMLElement>('[data-result-group="uncertain"]')!,
+      excluded: finder.querySelector<HTMLDetailsElement>('[data-result-group="excluded"]')!,
+    };
+    const summary = finder.querySelector('[data-finder-summary]')!;
+    const noMatches = finder.querySelector<HTMLElement>('[data-no-matches]')!;
+    const confirmedHeading = finder.querySelector<HTMLElement>('[data-confirmed-heading]')!;
+    const error = form.querySelector<HTMLElement>('[data-finder-error]')!;
+    const customBudget = form.querySelector<HTMLElement>('[data-custom-budget]')!;
+    const budget = form.querySelector<HTMLSelectElement>('[name="budget"]')!;
+    const maxBudget = form.querySelector<HTMLInputElement>('[name="maxBudget"]')!;
+    const fields = new Map(Array.from(form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select'))
+      .map(field => [field.name, field]));
+    const fieldValue = (name: string) => fields.get(name)?.value || undefined;
+    const fieldNumber = (name: string) => {
+      const value = fieldValue(name);
+      return value === undefined ? undefined : Number(value);
+    };
+    const fieldList = new Intl.ListFormat('en-US', { type: 'conjunction' });
+    const statusLabels = { confirmed: 'Confirmed', uncertain: 'Needs verification', excluded: 'Excluded' };
+
+    function populateList(list: HTMLElement, items: string[]) {
+      list.replaceChildren(...items.map(item => {
+        const line = document.createElement('li');
+        line.textContent = item;
+        return line;
+      }));
+      list.hidden = items.length === 0;
+    }
+
+    function updateResults(updateUrl = true) {
+      const custom = budget.value === 'custom';
+      customBudget.hidden = maxBudget.disabled = !custom;
+      const lightestCatLb = fieldNumber('lightest');
+      const heaviestCatLb = fieldNumber('heaviest');
+      const invalid = Array.from(fields.values()).find(field => !field.validity.valid);
+      const invertedWeights = lightestCatLb !== undefined && heaviestCatLb !== undefined && lightestCatLb > heaviestCatLb;
+      const heaviest = fields.get('heaviest')!;
+      if (invertedWeights) heaviest.setAttribute('aria-invalid', 'true');
+      else heaviest.removeAttribute('aria-invalid');
+      const message = invalid?.validationMessage
+        || (invertedWeights ? 'The heaviest cat must weigh at least as much as the lightest cat.' : '');
+      error.hidden = !message;
+      error.textContent = message;
+      if (message) return;
+
+      const criteria: FinderCriteria = {
+        cats: fieldNumber('cats'), lightestCatLb, heaviestCatLb, youngestCatMonths: fieldNumber('age'),
+        entry: fieldValue('entry') as FinderCriteria['entry'],
+        litter: fieldValue('litter') as FinderCriteria['litter'],
+        floor: fieldValue('floor') as FinderCriteria['floor'],
+        maxBudgetUsd: fieldNumber(custom ? 'maxBudget' : 'budget'),
+        maxWidthIn: fieldNumber('width'), maxDepthIn: fieldNumber('depth'),
+        sort: fieldValue('sort') as FinderCriteria['sort'],
+      };
+      if (!custom && criteria.maxBudgetUsd !== undefined) criteria.budgetMode = 'under';
+
+      const filtering = Object.entries(criteria).some(([key, value]) => key !== 'sort' && value !== undefined);
+      const counts = { confirmed: 0, uncertain: 0, excluded: 0 };
+      for (const { product, status, reasons, warnings, missingFields } of matchLitterBoxes(facts, criteria)) {
+        counts[status] += 1;
+        const card = cards.get(product.slug)!;
+        const badge = card.querySelector<HTMLElement>('[data-match-badge]')!;
+        const missing = card.querySelector<HTMLElement>('[data-match-missing]')!;
+        card.dataset.matchStatus = status;
+        badge.textContent = statusLabels[status];
+        badge.hidden = card.querySelector<HTMLElement>('[data-match-details]')!.hidden = !filtering;
+        populateList(card.querySelector<HTMLElement>('[data-match-reasons]')!, reasons);
+        populateList(card.querySelector<HTMLElement>('[data-match-warnings]')!, warnings);
+        missing.textContent = missingFields.length
+          ? `Ask the maker about ${fieldList.format(missingFields.map(field => MISSING_FIELD_LABELS[field]))}.`
+          : '';
+        missing.hidden = !missing.textContent;
+        groups[status].querySelector('[data-card-grid]')!.append(card);
+      }
+
+      confirmedHeading.hidden = !filtering;
+      for (const status of Object.keys(groups) as (keyof typeof groups)[]) groups[status].hidden = counts[status] === 0;
+      if (!counts.excluded) groups.excluded.open = false;
+      noMatches.hidden = !filtering || counts.confirmed > 0;
+      groups.excluded.querySelector('[data-excluded-count]')!.textContent = String(counts.excluded);
+      const announcement = filtering
+        ? `${counts.confirmed} confirmed · ${counts.uncertain} need verification · ${counts.excluded} excluded.`
+        : `${facts.length} models in the catalog.`;
+      if (summary.textContent !== announcement) summary.textContent = announcement;
+
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        for (const [name, field] of fields) {
+          if (field.value && !field.disabled && field.value !== 'custom') url.searchParams.set(name, field.value);
+          else url.searchParams.delete(name);
+        }
+        if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
+      }
+    }
+
+    const query = new URLSearchParams(window.location.search);
+    for (const [name, field] of fields) {
+      field.value = query.get(name) ?? '';
+      if (!field.validity.valid || (field instanceof HTMLSelectElement && field.selectedIndex < 0)) field.value = '';
+    }
+    const budgetParam = query.get('budget');
+    if (budgetParam && !budget.value && !maxBudget.value) {
+      maxBudget.value = budgetParam;
+      if (!maxBudget.validity.valid) maxBudget.value = '';
+    }
+    if (maxBudget.value) budget.value = 'custom';
+
+    form.addEventListener('input', () => updateResults());
+    form.addEventListener('submit', event => { event.preventDefault(); updateResults(); });
+    form.addEventListener('reset', event => {
+      event.preventDefault();
+      for (const field of fields.values()) field.value = '';
+      updateResults();
+    });
+    for (const button of form.querySelectorAll<HTMLButtonElement>('[data-preset]')) {
+      button.addEventListener('click', () => {
+        const field = fields.get(button.dataset.preset!)!;
+        if (field.name === 'heaviest') {
+          field.value = String(Math.max(Number(button.value), fieldNumber('lightest') ?? 0, fieldNumber('heaviest') ?? 0));
+        } else {
+          field.value = button.value;
+        }
+        updateResults();
+      });
+    }
+    updateResults(false);
+    finder.querySelector<HTMLElement>('[data-finder-fallback]')!.hidden = true;
+    form.hidden = false;
+  }
+</script>
+
+<style>
+  [hidden] { display: none; }
+  .finder-filters {
+    padding: clamp(1rem, 3vw, 1.75rem);
+    border: 1px solid var(--sage-300);
+    border-radius: 12px;
+    background: var(--sage-50);
+  }
+  .quick-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+  .quick-filters .btn, .filter-footer .btn { padding: .5rem .85rem; min-height: 2.75rem; }
+  fieldset { border: 0; min-width: 0; }
+  fieldset + fieldset { margin-top: 1.25rem; }
+  legend { color: var(--sage-900); font-weight: 600; }
+  .field-help { margin: .25rem 0 .75rem; color: var(--ink-soft); font-size: .9rem; }
+  .finder-fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+  label { display: grid; align-content: end; gap: .25rem; font-size: .88rem; font-weight: 500; }
+  input, select {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: .45rem .6rem;
+    border: 1px solid var(--sage-700);
+    border-radius: 8px;
+    font: inherit;
+    color: var(--ink);
+    background: var(--cream-100);
+  }
+  input::placeholder { color: var(--ink-soft); }
+  input:invalid, input[aria-invalid='true'] { border-color: var(--terra-700); }
+  .filter-footer { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+  .filter-footer p { margin: 0; color: var(--terra-700); font-size: .9rem; }
+  .results-heading { margin-top: 2rem; }
+  .results-heading h2 { margin: 0 0 .35rem; }
+  .results-heading p { color: var(--ink-soft); font-size: .95rem; }
+  .finder-results [data-result-group] > h3 { margin: 1.5rem 0 .75rem; }
+  .finder-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .finder-card { margin: 0; align-content: start; gap: .75rem; }
+  .finder-card h3 { margin: .25rem 0 0; }
+  .card-labels { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
+  .match-badge {
+    padding: .2rem .55rem;
+    border-radius: 100px;
+    background: var(--sage-100);
+    color: var(--sage-900);
+    font-size: .75rem;
+    font-weight: 600;
+  }
+  [data-match-status='uncertain'] .match-badge { background: var(--terra-100); color: var(--terra-700); }
+  [data-match-status='excluded'] .match-badge { background: var(--cream-300); color: var(--ink); }
+  .base-price { color: var(--ink-soft); font-size: .8rem; }
+  .base-price strong { color: var(--sage-900); font-size: 1.05rem; }
+  .finder-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem 1rem; }
+  dt { color: var(--ink-soft); font-size: .77rem; }
+  dd { font-size: .9rem; }
+  .match-details {
+    display: grid;
+    gap: .5rem;
+    padding: .65rem .85rem;
+    border-radius: 8px;
+    background: var(--cream-100);
+    font-size: .88rem;
+  }
+  .match-details[hidden] { display: none; }
+  .match-details ul { padding-left: 1rem; }
+  .match-details li + li { margin-top: .25rem; }
+  .missing-specs { color: var(--terra-700); font-weight: 600; }
+  [data-match-warnings] { color: var(--ink-soft); }
+  summary { cursor: pointer; color: var(--sage-900); font-weight: 600; }
+  .maker-details { padding-top: .6rem; border-top: 1px solid var(--line); font-size: .88rem; }
+  .maker-details dl { display: grid; gap: .55rem; margin: .65rem 0; }
+  .source-links { display: flex; flex-wrap: wrap; gap: .4rem .8rem; font-size: .82rem; }
+  .card-actions { display: grid; gap: .35rem; justify-items: start; font-size: .9rem; }
+  .card-actions :global([data-affiliate-gap]) { display: none; }
+  .excluded-group { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+  .excluded-group .finder-grid { margin-top: .75rem; }
+  @media (max-width: 800px) {
+    .finder-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .finder-grid { grid-template-columns: minmax(0, 1fr); }
+    input, select { font-size: 1rem; }
+  }
+  @media (max-width: 360px) {
+    .finder-fields { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

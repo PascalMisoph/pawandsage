@@ -1,0 +1,78 @@
+---
+import AutomaticLitterBoxFinder from '../../components/AutomaticLitterBoxFinder.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATE_DISCLOSURE } from '../../lib/affiliate-disclosure.mjs';
+import { SITE_LANGUAGE, SITE_URL } from '../../lib/site';
+
+const title = 'Automatic Litter Box Finder';
+const description = 'Find a self-cleaning litter box that fits your cats, floor, and budget. Compare verified weight and age limits, open-top designs, and safety sensors.';
+const pageSlug = 'tools/automatic-litter-box-finder';
+const path = `/${pageSlug}`;
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Compare', path: '/compare' },
+  { name: title, path },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  description,
+  url: new URL(path, SITE_URL).href,
+  inLanguage: SITE_LANGUAGE,
+  applicationCategory: 'UtilitiesApplication',
+};
+---
+
+<BaseLayout {title} {description} {breadcrumbs} {schema}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs.map(({ name, path }) => ({ name, href: path }))} />
+    <header class="finder-intro">
+      <h1>{title}</h1>
+      <p>Compare self-cleaning litter boxes by your cats’ size and age, how many share a box, and the space and budget you have.</p>
+    </header>
+
+    <p class="disclosure">{AFFILIATE_DISCLOSURE}</p>
+    <AutomaticLitterBoxFinder {pageSlug} />
+
+    <div class="finder-guide prose">
+      <section aria-labelledby="how-we-match">
+        <h2 id="how-we-match">How we verify the specs</h2>
+        <p><strong>Spec-verified research.</strong> We checked specs and US base prices against official manufacturer pages and manuals, with no hands-on testing. Each card shows the date we last verified the model and the separate price check date when available.</p>
+        <p>A confirmed match meets each filter you set using documented maker specs. When a maker’s limit or price is unknown, the card lists what to verify. Best household fit puts confirmed matches first and favors fewer missing specs within each group. Price, capacity, and drawer sorts put known values first within each group. Models with equal results sort alphabetically by catalog slug.</p>
+      </section>
+
+      <section aria-labelledby="buying-questions">
+        <h2 id="buying-questions">What to check before you buy</h2>
+
+        <h3>Multi-cat homes and large cats</h3>
+        <p>Enter how many cats will share one box. Look for a maker’s recommended household capacity alongside any separate camera or app recognition limit. For a large cat, compare the entry and interior space as well as the maximum recommended weight.</p>
+
+        <h3>Open-top vs. enclosed</h3>
+        <p>Start with the design your cat is comfortable entering. Then check body dimensions, any step or required clearance, and whether the maker allows carpet or rugs. Check the litter instructions for the right sifter, grain size, or crystal tray.</p>
+
+        <h3>Budgets under $200</h3>
+        <p>The under-$200 preset uses documented US base list prices. Check the current seller price and factor in recurring costs such as litter, waste liners, or replacement crystal trays. See our <a href="/blog/best-automatic-litter-box-under-200">guide to self-cleaning litter boxes under $200</a>.</p>
+
+        <h3>Odor control and safety sensors</h3>
+        <p>To compare options for a low-odor setup, check the documented odor supplies and waste drawer specs. The odor and sensor sort puts models with both documented odor supplies and listed sensors first. For automatic cycling, follow the maker’s guidance on the youngest and lightest cats in the household and review any additional restrictions in the manual.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .finder-intro { margin: 0 auto; padding: 2rem 0 .25rem; text-align: center; }
+  .finder-intro p {
+    max-width: 40rem;
+    margin: 1rem auto 0;
+    font-family: 'Fraunces Variable', 'Fraunces', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .finder-guide { max-width: var(--container-narrow); margin: 3rem auto; padding-top: .5rem; border-top: 1px solid var(--line); }
+</style>
