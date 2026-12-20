@@ -1,4 +1,13 @@
 /** @typedef {import('../data/products/index.mjs').EditorialLitterBox} EditorialLitterBox */
+/**
+ * @typedef {'design' | 'suitability' | 'catWeight' | 'floor' | 'dimensions' | 'compatibleLitter' | 'safetySensors' | 'wasteDrawer'} MatchSpec
+ * @typedef {Pick<EditorialLitterBox['costs']['monthlyItems'][number], 'kind'>} SupplyKind
+ * @typedef {{
+ *   slug: string,
+ *   specs: { [Key in MatchSpec]: Pick<NonNullable<EditorialLitterBox['specs'][Key]>, 'value'> | null },
+ *   costs: { msrp: { cents: number } | null, monthlyItems: readonly SupplyKind[] }
+ * }} FinderProduct
+ */
 
 export const DESIGN_LABELS = Object.freeze({
   'open-top': 'Open-top',
@@ -34,6 +43,19 @@ export const MISSING_FIELD_LABELS = Object.freeze({
   'specs.dimensions.value.depthIn': 'body depth',
 });
 
+const SHORT_MISSING_NOTES = Object.freeze({
+  'specs.suitability.value.maxRecommendedCats': 'Cat limit not listed by brand',
+  'specs.catWeight.value.minAutoCycleLb': 'Weight limit not listed by brand',
+  'specs.catWeight.value.maxRecommendedLb': 'Weight limit not listed by brand',
+  'specs.catWeight.value.minAutoCycleAgeMonths': 'Cycling age not listed by brand',
+  'specs.design': 'Box style not listed by brand',
+  'specs.compatibleLitter': 'Litter type not listed by brand',
+  'specs.floor': 'Floor requirements not listed by brand',
+  'costs.msrp': 'Price not listed by brand',
+  'specs.dimensions.value.widthIn': 'Width not listed by brand',
+  'specs.dimensions.value.depthIn': 'Depth not listed by brand',
+});
+
 /**
  * @typedef {object} FinderCriteria
  * @property {number} [cats] Number of cats sharing one box
@@ -52,8 +74,9 @@ export const MISSING_FIELD_LABELS = Object.freeze({
 
 /** @typedef {keyof typeof MISSING_FIELD_LABELS} MissingField */
 /**
+ * @template {FinderProduct} [Product=FinderProduct]
  * @typedef {object} FinderResult
- * @property {EditorialLitterBox} product
+ * @property {Product} product
  * @property {'confirmed' | 'uncertain' | 'excluded'} status
  * @property {string[]} reasons Verified passes, or all verified failures for an excluded model
  * @property {string[]} warnings Maker instructions or qualifications
@@ -96,12 +119,12 @@ export function minimumAgeLabel(weight) {
   return requiresOverSixMonths(weight) ? `Over ${months} mo` : `${months} mo or older`;
 }
 
-/** @param {EditorialLitterBox} product */
+/** @template {SupplyKind} Item @param {{ costs: { monthlyItems: readonly Item[] } }} product */
 export function documentedOdorSupplies(product) {
   return product.costs.monthlyItems.filter(item => item.kind === 'carbon-filter' || item.kind === 'odor-supply');
 }
 
-/** @param {EditorialLitterBox} product @param {FinderCriteria} criteria @returns {FinderResult} */
+/** @template {FinderProduct} Product @param {Product} product @param {FinderCriteria} criteria @returns {FinderResult<Product>} */
 function checkLitterBox(product, criteria) {
   const { specs, costs } = product;
   const suitability = specs.suitability?.value;
@@ -236,7 +259,7 @@ function sortValue({ product, missingFields }, sort) {
   }
 }
 
-/** @param {readonly EditorialLitterBox[]} products @param {FinderCriteria} criteria @returns {FinderResult[]} */
+/** @template {FinderProduct} Product @param {readonly Product[]} products @param {FinderCriteria} criteria @returns {FinderResult<Product>[]} */
 export function matchLitterBoxes(products, criteria) {
   return products.map(product => checkLitterBox(product, criteria)).sort((a, b) => {
     const status = statusOrder[a.status] - statusOrder[b.status];
@@ -245,4 +268,122 @@ export function matchLitterBoxes(products, criteria) {
     if (preference) return preference;
     return a.product.slug < b.product.slug ? -1 : Number(a.product.slug > b.product.slug);
   });
+}
+
+/** @param {FinderProduct} product */
+export function factHighlights({ specs }) {
+  const cats = specs.suitability?.value.maxRecommendedCats;
+  const weight = specs.catWeight?.value;
+  const min = weight?.minAutoCycleLb;
+  const max = weight?.maxRecommendedLb;
+  const age = weight?.minAutoCycleAgeMonths;
+  const highlights = [];
+
+  if (cats != null) highlights.push(`Up to ${catCount(cats)}`);
+  if (min != null && max != null && min !== max) {
+    highlights.push(`Cats ${min}–${max} lb`);
+  } else if (min != null && min === max) {
+    highlights.push(`Cats at ${min} lb`);
+  } else if (max != null) {
+    highlights.push(`Max cat weight ${max} lb`);
+  } else if (min != null) {
+    highlights.push(`Min. cycling weight ${min} lb`);
+  }
+  if (weight && age != null) {
+    highlights.push(requiresOverSixMonths(weight) ? `Kittens over ${age} mo` : `Kittens ${age} mo+`);
+  }
+  return highlights;
+}
+
+/** @param {number} cats */
+function catCount(cats) {
+  return `${cats} ${cats === 1 ? 'cat' : 'cats'}`;
+}
+
+/** @param {FinderProduct} product @param {FinderCriteria} criteria */
+function firstMissReason(product, criteria) {
+  const { specs, costs } = product;
+  const { cats, maxBudgetUsd, budgetMode, entry, youngestCatMonths, lightestCatLb, heaviestCatLb, litter, floor,
+    maxWidthIn, maxDepthIn } = criteria;
+  /** @param {FinderCriteria} pick */
+  const misses = pick => checkLitterBox(product, pick).status === 'excluded';
+
+  const catLimit = specs.suitability?.value.maxRecommendedCats;
+  if (catLimit != null && misses({ cats })) return `Recommended for up to ${catCount(catLimit)}`;
+
+  if (maxBudgetUsd !== undefined && costs.msrp && misses({ maxBudgetUsd, budgetMode })) {
+    const budget = formatUsd(maxBudgetUsd);
+    return costs.msrp.cents / 100 === maxBudgetUsd ? `At ${budget} budget limit` : `Over ${budget} budget`;
+  }
+
+  const design = specs.design?.value;
+  if (design && misses({ entry })) {
+    if (design === 'rake') return 'Rake-style tray';
+    return design === 'open-top' ? 'Open-top design' : 'Enclosed design';
+  }
+
+  const weight = specs.catWeight?.value;
+  if (weight && weight.minAutoCycleAgeMonths != null && misses({ youngestCatMonths })) {
+    const age = weight.minAutoCycleAgeMonths;
+    return youngestCatMonths === age ? `Automatic cycling after ${age} mo` : `Not for kittens under ${age} mo`;
+  }
+  const lightest = lightestCatLb ?? heaviestCatLb;
+  const heaviest = heaviestCatLb ?? lightestCatLb;
+  if (weight?.minAutoCycleLb != null && lightest !== undefined && lightest < weight.minAutoCycleLb) {
+    return `Min. cycling weight ${weight.minAutoCycleLb} lb`;
+  }
+  if (weight?.maxRecommendedLb != null && heaviest !== undefined && heaviest > weight.maxRecommendedLb) {
+    return `Max cat weight ${weight.maxRecommendedLb} lb`;
+  }
+
+  if (misses({ litter })) return "Doesn't list your litter type";
+  if (misses({ floor })) return 'Needs a hard floor';
+  if (misses({ maxWidthIn })) return `${specs.dimensions?.value.widthIn} in wide`;
+  if (misses({ maxDepthIn })) return `${specs.dimensions?.value.depthIn} in deep`;
+  return "Doesn't match your picks";
+}
+
+const LITTER_HIGHLIGHTS = Object.freeze({
+  'clumping-clay': 'Takes clumping clay',
+  'silica-crystal': 'Uses crystal trays',
+  'plant-tofu': 'Takes tofu or mixed litter',
+});
+
+/**
+ * @param {FinderResult} result
+ * @param {FinderCriteria} criteria
+ * @returns {{ highlights: string[], note: string | null, missReason: string | null }}
+ */
+export function summarizeFit(result, criteria) {
+  const { product, status, missingFields, reasons } = result;
+  if (status === 'excluded') {
+    return { highlights: [], note: null, missReason: firstMissReason(product, criteria) };
+  }
+  if (!reasons.length && !missingFields.length) {
+    return { highlights: factHighlights(product), note: null, missReason: null };
+  }
+
+  const { cats, maxBudgetUsd, budgetMode, entry, youngestCatMonths, lightestCatLb, heaviestCatLb, litter, floor,
+    maxWidthIn, maxDepthIn } = criteria;
+  /** @param {MissingField} field */
+  const hasSpec = field => !missingFields.includes(field);
+  const lightest = lightestCatLb ?? heaviestCatLb;
+  const heaviest = heaviestCatLb ?? lightestCatLb;
+  const weightRange = lightest === heaviest ? lightest : `${lightest}–${heaviest}`;
+  const highlights = [
+    cats !== undefined && hasSpec('specs.suitability.value.maxRecommendedCats') ? `Fits ${catCount(cats)}` : null,
+    maxBudgetUsd !== undefined && hasSpec('costs.msrp')
+      ? `${budgetMode === 'under' ? 'Under' : 'At most'} ${formatUsd(maxBudgetUsd)}` : null,
+    youngestCatMonths !== undefined && hasSpec('specs.catWeight.value.minAutoCycleAgeMonths')
+      ? `Automatic cycling at ${youngestCatMonths} mo` : null,
+    lightest !== undefined && hasSpec('specs.catWeight.value.minAutoCycleLb') && hasSpec('specs.catWeight.value.maxRecommendedLb')
+      ? `Fits ${weightRange} lb cats` : null,
+    entry && entry !== 'any' && hasSpec('specs.design') ? (entry === 'enclosed' ? 'Enclosed design' : 'Open-top design') : null,
+    litter && litter !== 'any' && hasSpec('specs.compatibleLitter') ? LITTER_HIGHLIGHTS[litter] : null,
+    floor && floor !== 'any' && hasSpec('specs.floor') ? (floor === 'carpet' ? 'Works on carpet' : 'Works on a hard floor') : null,
+    maxWidthIn !== undefined && hasSpec('specs.dimensions.value.widthIn') ? `Fits within ${maxWidthIn} in width` : null,
+    maxDepthIn !== undefined && hasSpec('specs.dimensions.value.depthIn') ? `Fits within ${maxDepthIn} in depth` : null,
+  ].filter(highlight => highlight !== null).slice(0, 3);
+
+  return { highlights, note: SHORT_MISSING_NOTES[missingFields[0]] ?? null, missReason: null };
 }

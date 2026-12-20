@@ -4,7 +4,7 @@ import test from 'node:test';
 import litterBoxData from '../src/data/products/automatic-litter-boxes.json' with { type: 'json' };
 import { createLitterBoxCatalog, getEditorialLitterBox, listEditorialLitterBoxes } from '../src/data/products/index.mjs';
 import { affiliateAnchorProps, SUB_ID_PATTERN } from '../src/lib/affiliate-links.mjs';
-import { FINDER_SORT_LABELS, matchLitterBoxes } from '../src/lib/litter-box-finder.mjs';
+import { factHighlights, FINDER_SORT_LABELS, matchLitterBoxes, summarizeFit } from '../src/lib/litter-box-finder.mjs';
 import { merchants, validateRegistry } from '../src/lib/merchants.mjs';
 
 const products = listEditorialLitterBoxes();
@@ -162,6 +162,125 @@ test('returns explanations for every model when there are zero confirmed matches
   assert.deepEqual(matchLitterBoxes([], {}), []);
 });
 
+test('builds fact highlights from published limits and keeps age boundaries distinct', () => {
+  const highlightsFor = slug => factHighlights(getEditorialLitterBox(slug));
+  assert.deepEqual(highlightsFor('litter-robot-4'), ['Up to 4 cats', 'Cats 3–25 lb']);
+  assert.deepEqual(highlightsFor('petlibro-luma'), ['Cats 2.2–22 lb', 'Kittens 6 mo+']);
+  assert.deepEqual(highlightsFor('catlink-scooper-open-x'), ['Cats 3.3–22 lb', 'Kittens over 6 mo']);
+  assert.deepEqual(highlightsFor('petsafe-scoopfree-crystal-classic'), ['Max cat weight 15 lb', 'Kittens 6 mo+']);
+
+  const fixture = structuredClone(getEditorialLitterBox('litter-robot-4'));
+  fixture.specs.suitability.value.maxRecommendedCats = 1;
+  fixture.specs.catWeight.value.maxRecommendedLb = null;
+  fixture.specs.catWeight.value.minAutoCycleAgeMonths = 4;
+  assert.deepEqual(factHighlights(fixture), ['Up to 1 cat', 'Min. cycling weight 3 lb', 'Kittens 4 mo+']);
+  fixture.specs.suitability = fixture.specs.catWeight = null;
+  assert.deepEqual(factHighlights(fixture), []);
+});
+
+test('uses facts with no active filters and shows at most three short fit highlights', () => {
+  const slug = 'litter-robot-4';
+  const noFilters = { floor: 'any', sort: 'price' };
+  assert.deepEqual(summarizeFit(resultFor(slug, noFilters), noFilters), {
+    highlights: ['Up to 4 cats', 'Cats 3–25 lb'], note: null, missReason: null,
+  });
+  const criteria = { cats: 2, maxBudgetUsd: 800, budgetMode: 'under', heaviestCatLb: 15, entry: 'enclosed', floor: 'carpet' };
+  assert.deepEqual(summarizeFit(resultFor(slug, criteria), criteria), {
+    highlights: ['Fits 2 cats', 'Under $800', 'Fits 15 lb cats'], note: null, missReason: null,
+  });
+
+  const kitten = { youngestCatMonths: 6, litter: 'silica-crystal' };
+  assert.deepEqual(summarizeFit(resultFor('petsafe-scoopfree-crystal-classic', kitten), kitten), {
+    highlights: ['Automatic cycling at 6 mo', 'Uses crystal trays'], note: null, missReason: null,
+  });
+});
+
+const missExamples = [
+  ['over budget', 'litter-robot-4', { maxBudgetUsd: 400, budgetMode: 'under' }, 'Over $400 budget'],
+  ['at a strict budget limit', 'catlink-scooper-open-x', { maxBudgetUsd: 199, budgetMode: 'under' }, 'At $199 budget limit'],
+  ['enclosed design', 'litter-robot-4', { entry: 'open-top' }, 'Enclosed design'],
+  ['open-top design', 'catlink-scooper-open-x', { entry: 'enclosed' }, 'Open-top design'],
+  ['rake design', 'petsafe-scoopfree-crystal-classic', { entry: 'open-top' }, 'Rake-style tray'],
+  ['household limit', 'litter-robot-evo', { cats: 3 }, 'Recommended for up to 2 cats'],
+  ['kitten age', 'petlibro-luma', { youngestCatMonths: 5 }, 'Not for kittens under 6 mo'],
+  ['exclusive age minimum', 'petkit-puramax-2', { youngestCatMonths: 6 }, 'Automatic cycling after 6 mo'],
+  ['maximum cat weight', 'petsafe-scoopfree-crystal-classic', { heaviestCatLb: 16 }, 'Max cat weight 15 lb'],
+  ['minimum cycling weight', 'litter-robot-4', { lightestCatLb: 2 }, 'Min. cycling weight 3 lb'],
+  ['floor requirement', 'petlibro-luma', { floor: 'carpet' }, 'Needs a hard floor'],
+  ['litter type', 'litter-robot-4', { litter: 'silica-crystal' }, "Doesn't list your litter type"],
+  ['width limit', 'petlibro-luma', { maxWidthIn: 23 }, '23.3 in wide'],
+  ['depth limit', 'petlibro-luma', { maxDepthIn: 22 }, '22.5 in deep'],
+];
+for (const [label, slug, criteria, missReason] of missExamples) {
+  test(`explains a non-match in plain language for ${label}`, () => {
+    assert.deepEqual(summarizeFit(resultFor(slug, criteria), criteria), {
+      highlights: [], note: null, missReason,
+    });
+  });
+}
+
+test('shows only one clear failure when several picks miss and another spec is missing', () => {
+  const criteria = { cats: 3, maxBudgetUsd: 200, entry: 'open-top', youngestCatMonths: 5 };
+  assert.deepEqual(summarizeFit(resultFor('litter-robot-evo', criteria), criteria), {
+    highlights: [], note: null, missReason: 'Recommended for up to 2 cats',
+  });
+});
+
+test('limits missing-spec copy to one quiet note tied to an active pick', () => {
+  const slug = 'petsafe-scoopfree-crystal-classic';
+  const picks = { cats: 2, heaviestCatLb: 15, maxBudgetUsd: 200, litter: 'silica-crystal' };
+  assert.deepEqual(summarizeFit(resultFor(slug, picks), picks), {
+    highlights: ['Uses crystal trays'], note: 'Cat limit not listed by brand', missReason: null,
+  });
+
+  const notes = [
+    [slug, { heaviestCatLb: 15 }, 'Weight limit not listed by brand'],
+    [slug, { maxBudgetUsd: 200 }, 'Price not listed by brand'],
+    [slug, { floor: 'hard-floor' }, 'Floor requirements not listed by brand'],
+    [slug, { maxWidthIn: 30 }, 'Width not listed by brand'],
+    [slug, { maxDepthIn: 30 }, 'Depth not listed by brand'],
+    ['litter-robot-4', { youngestCatMonths: 5 }, 'Cycling age not listed by brand'],
+    ['neakasa-m1-plus', { litter: 'clumping-clay' }, 'Litter type not listed by brand'],
+  ];
+  for (const [model, criteria, note] of notes) {
+    assert.deepEqual(summarizeFit(resultFor(model, criteria), criteria), { highlights: [], note, missReason: null });
+  }
+
+  const fixture = structuredClone(getEditorialLitterBox('litter-robot-4'));
+  fixture.specs.design = null;
+  fixture.specs.catWeight.value.maxRecommendedLb = null;
+  for (const [criteria, note] of [
+    [{ entry: 'enclosed' }, 'Box style not listed by brand'],
+    [{ heaviestCatLb: 15 }, 'Weight limit not listed by brand'],
+  ]) {
+    const [result] = matchLitterBoxes([fixture], criteria);
+    assert.deepEqual(summarizeFit(result, criteria), { highlights: [], note, missReason: null });
+  }
+});
+
+test('keeps internal audit terms out of finder templates and generated reader copy', () => {
+  const auditTerms = /not verified|needs verification|unverified|confirmed|excluded|ask the maker|spec-verified|catalog snapshot/i;
+  for (const path of ['pages/tools/automatic-litter-box-finder.astro', 'components/AutomaticLitterBoxFinder.astro']) {
+    const source = readFileSync(new URL(`../src/${path}`, import.meta.url), 'utf8');
+    const templateAndScript = source
+      .replace(/^const missingSupplyDetails = .+$/m, '')
+      .replace(/\b(?:result\.)?status === '(?:unconfirmed|confirmed|excluded)'/g, '');
+    assert.doesNotMatch(templateAndScript, auditTerms, path);
+  }
+
+  const picks = [
+    {}, { cats: 2 }, { cats: 3, maxBudgetUsd: 200, budgetMode: 'under' },
+    { entry: 'open-top', heaviestCatLb: 15 }, { entry: 'enclosed', youngestCatMonths: 5 },
+    { litter: 'clumping-clay', floor: 'carpet' }, ...missExamples.map(([, , criteria]) => criteria),
+  ];
+  for (const criteria of picks) {
+    for (const result of matchLitterBoxes(products, criteria)) {
+      const { highlights, note, missReason } = summarizeFit(result, criteria);
+      assert.doesNotMatch([...highlights, note, missReason].filter(Boolean).join(' '), auditTerms);
+    }
+  }
+});
+
 const neakasa = 'neakasa-m1-plus';
 const finderContext = {
   pageSlug: 'tools/automatic-litter-box-finder',
@@ -177,7 +296,11 @@ test('has no runtime imports and returns byte-identical results across changes t
   const asBytes = catalog => JSON.stringify([
     {}, { cats: 3, sort: 'capacity' }, { maxBudgetUsd: 200, budgetMode: 'under', sort: 'price' },
     { entry: 'open-top', heaviestCatLb: 15, sort: 'features' }, { youngestCatMonths: 5, sort: 'drawer' },
-  ].map(criteria => matchLitterBoxes(catalog.listEditorialLitterBoxes(), criteria)));
+  ].map(criteria => matchLitterBoxes(catalog.listEditorialLitterBoxes(), criteria).map(result => ({
+    result,
+    summary: summarizeFit(result, criteria),
+    highlights: factHighlights(result.product),
+  }))));
   const enabledCatalog = createLitterBoxCatalog(litterBoxData, enabled);
   const reversedOffers = litterBoxData.map(product => ({ ...product, offers: [...product.offers].reverse() }));
   const removedOffers = litterBoxData.map(product => ({ ...product, offers: [] }));
