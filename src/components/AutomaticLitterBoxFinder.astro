@@ -1,0 +1,459 @@
+---
+import { getCollection } from 'astro:content';
+import { listEditorialLitterBoxes, litterBoxLabel } from '../data/products/index.mjs';
+import {
+  DESIGN_LABELS, FINDER_SORT_LABELS, LITTER_LABELS, documentedOdorSupplies, factHighlights,
+  formatUsd, matchLitterBoxes, minimumAgeLabel, type FinderProduct,
+} from '../lib/litter-box-finder.mjs';
+import OfferButtons from './OfferButtons.astro';
+
+interface Props {
+  pageSlug: string;
+}
+
+const { pageSlug } = Astro.props;
+const products = listEditorialLitterBoxes();
+const sortedProducts = matchLitterBoxes(products, {});
+const valueOnly = <T,>(fact: { value: T } | null) => fact && { value: fact.value };
+const finderFacts: FinderProduct[] = products.map(({ slug, specs, costs }) => ({
+  slug,
+  specs: {
+    design: valueOnly(specs.design),
+    suitability: valueOnly(specs.suitability),
+    catWeight: valueOnly(specs.catWeight),
+    dimensions: valueOnly(specs.dimensions),
+    floor: valueOnly(specs.floor),
+    compatibleLitter: valueOnly(specs.compatibleLitter),
+    safetySensors: valueOnly(specs.safetySensors),
+    wasteDrawer: valueOnly(specs.wasteDrawer),
+  },
+  costs: {
+    msrp: costs.msrp && { cents: costs.msrp.cents },
+    monthlyItems: costs.monthlyItems.map(({ kind }) => ({ kind })),
+  },
+}));
+
+const comparisons: Record<string, string> = {
+  'catlink-scooper-open-x': 'litter-robot-alternatives',
+  'litter-robot-4': 'litter-robot-4-review',
+  'litter-robot-5': 'litter-robot-4-vs-5-vs-evo',
+  'litter-robot-evo': 'litter-robot-4-vs-5-vs-evo',
+  'neakasa-m1-plus': 'litter-robot-vs-neakasa-m1',
+  'petkit-puramax-2': 'petkit-pura-max-2-vs-litter-robot-4',
+  'petlibro-luma': 'litter-robot-4-vs-petlibro-luma',
+  'petsafe-scoopfree-crystal-classic': 'litter-robot-alternatives',
+};
+const articleIds = new Set(Object.values(comparisons));
+const articles = new Set((await getCollection('blog', post => articleIds.has(post.id) && !post.data.draft))
+  .map(post => post.id));
+
+const pillRows = [
+  { name: 'cats', title: 'How many cats?', options: [['1', '1'], ['2', '2'], ['3', '3+']] },
+  { name: 'budget', title: 'Budget', options: [200, 400, 600].map(amount => [String(amount), `Under ${formatUsd(amount)}`]) },
+  { name: 'entry', title: 'Box style', options: [['open-top', 'Open-top'], ['enclosed', 'Enclosed']] },
+  { name: 'profile', title: 'Your cats', options: [['kitten', 'Kitten (under 6 mo)'], ['large', 'Large (15 lb+)']] },
+];
+
+const dates = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const displayDate = (date: string) => dates.format(new Date(date));
+const inPounds = (weight: number | null | undefined) => weight == null ? null : `${weight} lb`;
+const missingSupplyDetails = / (?:Standalone refill price is|Replacement price and cadence are) unverified\.$/;
+---
+
+<div data-litter-box-finder>
+  <form class="finder-filters" aria-label="Litter box filters" hidden>
+    {pillRows.map(({ name, title, options }) => (
+      <div class="filter-row" role="radiogroup" aria-labelledby={`finder-filter-${name}`}>
+        <p id={`finder-filter-${name}`} class="filter-label">{title}</p>
+        <div class="filter-pills">
+          {[['', 'Any'], ...options].map(([value, label]) => (
+            <label class="filter-pill">
+              <input type="radio" name={name} value={value} checked={value === ''} />
+              <span>{label}</span>
+            </label>
+          ))}
+          {name === 'budget' && (
+            <label class="filter-pill" data-legacy-budget hidden>
+              <input type="radio" name="budget" disabled />
+              <span></span>
+            </label>
+          )}
+        </div>
+      </div>
+    ))}
+
+    <details class="more-filters">
+      <summary>More filters</summary>
+      <div class="finder-fields">
+        <label>Litter type
+          <select name="litter">
+            <option value="">Any litter</option>
+            {Object.entries(LITTER_LABELS).map(([key, label]) => <option value={key}>{label}</option>)}
+          </select>
+        </label>
+        <label>Floor
+          <select name="floor">
+            <option value="">Any floor</option>
+            <option value="hard-floor">Hard floor</option>
+            <option value="carpet">Carpet or rug</option>
+          </select>
+        </label>
+        <label>Sort
+          <select name="sort">
+            <option value="">{FINDER_SORT_LABELS.fit}</option>
+            {Object.entries(FINDER_SORT_LABELS).filter(([key]) => key !== 'fit').map(([key, label]) => (
+              <option value={key}>{label}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+    </details>
+  </form>
+
+  <noscript><p class="finder-fallback">Turn on JavaScript to filter. All models are listed below.</p></noscript>
+
+  <section class="finder-results" aria-labelledby="finder-results-title">
+    <h2 id="finder-results-title">Your matches</h2>
+    <div class="results-bar">
+      <p data-finder-summary aria-live="polite" aria-atomic="true">Showing all {products.length} automatic litter boxes</p>
+      <button type="button" class="finder-reset" data-finder-reset hidden>Reset</button>
+    </div>
+
+    <div class="empty-state" data-empty-state hidden>
+      <p>No boxes match all your picks.</p>
+      <button type="button" class="btn btn-outline" data-finder-reset>Reset filters</button>
+    </div>
+
+    <div class="finder-grid" data-primary-grid>
+      {sortedProducts.map(({ product }) => {
+        const { slug, specs, costs, sources, lastVerified, status } = product;
+        const article = comparisons[slug];
+        const weight = specs.catWeight?.value;
+        const suitability = specs.suitability?.value;
+        const dimensions = specs.dimensions?.value;
+        const entry = specs.entry?.value;
+        const price = costs.msrp;
+        const specSource = sources.find(source => source.key === (specs.catWeight ?? specs.design)?.sourceKeys[0]);
+        const priceSource = sources.find(source => source.key === price?.sourceKey);
+        const floorSource = sources.find(source => source.key === specs.floor?.sourceKeys.at(-1));
+        const odorSupplies = documentedOdorSupplies(product).map(item => item.basis.replace(missingSupplyDetails, ''));
+        const measurements = [
+          entry?.widthIn != null ? `${entry.widthIn} in wide` : null,
+          entry?.heightIn != null ? `${entry.heightIn} in high` : null,
+          entry?.stepIn != null ? `${entry.stepIn} in step` : null,
+          entry?.innerGlobeHeightIn != null ? `${entry.innerGlobeHeightIn} in interior globe height` : null,
+        ].filter(Boolean);
+        const details = [
+          ['Recommended cats', suitability?.maxRecommendedCats == null ? null : `Up to ${suitability.maxRecommendedCats}`],
+          ['Max recommended weight', inPounds(weight?.maxRecommendedLb)],
+          ['Min. cycling weight', inPounds(weight?.minAutoCycleLb)],
+          ['Min. cycling age', minimumAgeLabel(weight)],
+          ['Body (W × D × H)', dimensions && `${dimensions.widthIn} × ${dimensions.depthIn} × ${dimensions.heightIn} in`],
+          ['Waste drawer', specs.wasteDrawer?.value.liters == null ? null : `${specs.wasteDrawer.value.liters} L`],
+          ['Entry measurements', measurements.join(' · ')],
+          ['Household use', suitability?.notes],
+          ['Automatic mode', weight?.restrictions],
+          ['Floor and clearance', specs.floor?.value.notes],
+          ['Compatible litter', specs.compatibleLitter?.value.join(' · ')],
+          ['Safety sensors', specs.safetySensors?.value.join(' · ')],
+          ['Documented odor supplies', odorSupplies.join(' ')],
+        ];
+        const highlights = factHighlights(product);
+
+        return (
+          <article class="product-card finder-card" data-product-slug={slug} aria-labelledby={`finder-${slug}`}>
+            <header>
+              {specs.design && <span class="product-card-label">{DESIGN_LABELS[specs.design.value]}</span>}
+              <h3 class="product-card-name" id={`finder-${slug}`}>{litterBoxLabel(product)}</h3>
+            </header>
+
+            <p class="base-price">
+              {price ? <><strong>{formatUsd(price.cents / 100)}</strong> <span>US list price</span></> : <strong>Price not listed</strong>}
+              {status === 'unconfirmed' && <span>US availability may vary.</span>}
+            </p>
+
+            <ul class="card-highlights" data-card-highlights hidden={!highlights.length}>
+              {highlights.map(highlight => <li>{highlight}</li>)}
+            </ul>
+            <p class="product-card-note" data-card-note hidden></p>
+            <p class="card-miss-reason" data-card-reason hidden></p>
+
+            <OfferButtons productKey={slug} pageSlug={pageSlug} position={`finder-${slug}`} limit={2} disclosure="article" />
+            {articles.has(article) && (
+              <a class="card-article" href={`/blog/${article}`}>{article === 'litter-robot-4-review' ? 'Read our review' : 'Read our comparison'}</a>
+            )}
+
+            <details class="maker-details">
+              <summary>Full specs &amp; sources</summary>
+              <dl>
+                {details.map(([label, value]) => value && <div><dt>{label}</dt><dd>{value}</dd></div>)}
+              </dl>
+              <p class="product-card-note">Specs checked <time datetime={lastVerified}>{displayDate(lastVerified)}</time></p>
+              <div class="source-links">
+                {specSource && <a href={specSource.url}>Maker specifications</a>}
+                {floorSource && floorSource.url !== specSource?.url && <a href={floorSource.url}>Setup instructions</a>}
+                {price && priceSource && (
+                  <a href={priceSource.url}>Price source (<time datetime={price.priceVerifiedOn}>{displayDate(price.priceVerifiedOn)}</time>)</a>
+                )}
+              </div>
+            </details>
+          </article>
+        );
+      })}
+    </div>
+
+    <details class="other-models" data-other-models hidden>
+      <summary>Show other models</summary>
+      <div class="finder-grid" data-other-grid></div>
+    </details>
+  </section>
+
+  <script is:inline type="application/json" data-finder-facts set:html={JSON.stringify(finderFacts).replace(/</g, '\\u003c')} />
+</div>
+
+<script>
+  import { formatUsd, matchLitterBoxes, summarizeFit, type FinderCriteria, type FinderProduct } from '../lib/litter-box-finder.mjs';
+
+  const finder = document.querySelector('[data-litter-box-finder]');
+  if (finder) {
+    const form = finder.querySelector('form')!;
+    const facts: readonly FinderProduct[] = JSON.parse(finder.querySelector('[data-finder-facts]')!.textContent!);
+    const cards = new Map(Array.from(finder.querySelectorAll<HTMLElement>('[data-product-slug]'))
+      .map(card => [card.dataset.productSlug, card]));
+    const moreFilters = form.querySelector('details')!;
+    const legacyBudget = form.querySelector<HTMLElement>('[data-legacy-budget]')!;
+    const legacyBudgetInput = legacyBudget.querySelector('input')!;
+    const primaryGrid = finder.querySelector<HTMLElement>('[data-primary-grid]')!;
+    const otherModels = finder.querySelector<HTMLDetailsElement>('[data-other-models]')!;
+    const otherGrid = otherModels.querySelector('[data-other-grid]')!;
+    const otherSummary = otherModels.querySelector('summary')!;
+    const summary = finder.querySelector('[data-finder-summary]')!;
+    const emptyState = finder.querySelector<HTMLElement>('[data-empty-state]')!;
+    const reset = finder.querySelector<HTMLButtonElement>('.finder-reset')!;
+
+    function updateResults(updateUrl = true) {
+      const values = new FormData(form);
+      const pick = (name: string) => values.get(name)?.toString() || undefined;
+      const cats = pick('cats');
+      const budget = pick('budget');
+      const profile = pick('profile');
+      const entry = pick('entry') as FinderCriteria['entry'];
+      const litter = pick('litter') as FinderCriteria['litter'];
+      const floor = pick('floor') as FinderCriteria['floor'];
+      const sort = pick('sort') as FinderCriteria['sort'];
+      const criteria: FinderCriteria = {
+        cats: cats && cats !== '1' ? Number(cats) : undefined,
+        maxBudgetUsd: budget ? Number(budget) : undefined,
+        budgetMode: 'under',
+        entry, litter, floor, sort,
+        youngestCatMonths: profile === 'kitten' ? 5 : undefined,
+        heaviestCatLb: profile === 'large' ? 15 : undefined,
+      };
+      const filtering = Boolean(criteria.cats || budget || entry || litter || floor || profile);
+
+      let matchCount = 0;
+      const primaryCards: HTMLElement[] = [];
+      const otherCards: HTMLElement[] = [];
+      for (const result of matchLitterBoxes(facts, criteria)) {
+        const card = cards.get(result.product.slug)!;
+        const { highlights, note, missReason } = summarizeFit(result, criteria);
+        const list = card.querySelector<HTMLUListElement>('[data-card-highlights]')!;
+        list.replaceChildren(...highlights.map(highlight => {
+          const line = document.createElement('li');
+          line.textContent = highlight;
+          return line;
+        }));
+        list.hidden = highlights.length === 0;
+
+        const noteElement = card.querySelector<HTMLElement>('[data-card-note]')!;
+        noteElement.textContent = note;
+        noteElement.hidden = !note;
+        const reasonElement = card.querySelector<HTMLElement>('[data-card-reason]')!;
+        reasonElement.textContent = missReason;
+        reasonElement.hidden = !missReason;
+
+        if (result.status === 'confirmed') matchCount += 1;
+        if (result.status === 'excluded') otherCards.push(card);
+        else primaryCards.push(card);
+      }
+
+      primaryGrid.replaceChildren(...primaryCards);
+      primaryGrid.hidden = primaryCards.length === 0;
+      otherGrid.replaceChildren(...otherCards);
+      otherModels.hidden = otherCards.length === 0;
+      if (otherModels.hidden) otherModels.open = false;
+      otherSummary.textContent = `Show ${otherCards.length} other ${otherCards.length === 1 ? 'model' : 'models'}`;
+      emptyState.hidden = !filtering || matchCount > 0;
+      const announcement = filtering
+        ? `${matchCount} ${matchCount === 1 ? 'box matches' : 'boxes match'} your setup`
+        : `Showing all ${facts.length} automatic litter boxes`;
+      if (summary.textContent !== announcement) summary.textContent = announcement;
+      reset.hidden = !filtering;
+
+      legacyBudget.hidden = legacyBudgetInput.disabled = !legacyBudgetInput.checked;
+
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        const params = {
+          cats, budget, entry, litter, floor, sort,
+          age: criteria.youngestCatMonths, heaviest: criteria.heaviestCatLb,
+          lightest: undefined, width: undefined, depth: undefined, maxBudget: undefined,
+        };
+        for (const [name, value] of Object.entries(params)) {
+          if (value !== undefined) url.searchParams.set(name, String(value));
+          else url.searchParams.delete(name);
+        }
+        if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
+      }
+    }
+
+    const query = new URLSearchParams(window.location.search);
+    const catParam = Number(query.get('cats'));
+    const budgetParam = Number(query.get('budget')?.trim() || NaN);
+    const budgetValue = Number.isFinite(budgetParam) && budgetParam >= 0 && budgetParam === Number(budgetParam.toFixed(2))
+      ? String(budgetParam) : '';
+    const radios = Array.from(form.querySelectorAll('input'));
+    if (budgetValue && !radios.some(radio => radio.name === 'budget' && radio.value === budgetValue)) {
+      legacyBudgetInput.value = budgetValue;
+      legacyBudgetInput.disabled = false;
+      legacyBudget.querySelector('span')!.textContent = `Under ${formatUsd(budgetParam)}`;
+    }
+    const radioValues: Record<string, string | null> = {
+      cats: Number.isInteger(catParam) && catParam > 0 ? String(Math.min(catParam, 3)) : '',
+      budget: budgetValue,
+      entry: query.get('entry'),
+      profile: query.get('age') === '5' ? 'kitten' : query.get('heaviest') === '15' ? 'large' : '',
+    };
+    for (const radio of radios) {
+      if (!radio.disabled && radio.value === radioValues[radio.name]) radio.checked = true;
+    }
+    for (const select of form.querySelectorAll('select')) {
+      select.value = query.get(select.name) ?? '';
+      if (select.selectedIndex < 0) select.value = '';
+    }
+    moreFilters.open = ['litter', 'floor', 'sort'].some(name => query.has(name));
+
+    form.addEventListener('change', () => updateResults());
+    form.addEventListener('submit', event => event.preventDefault());
+    for (const button of finder.querySelectorAll('[data-finder-reset]')) {
+      button.addEventListener('click', () => {
+        form.reset();
+        moreFilters.open = false;
+        updateResults();
+        form.querySelector<HTMLInputElement>('[name="cats"]:checked')?.focus();
+      });
+    }
+    updateResults(false);
+    form.hidden = false;
+  }
+</script>
+
+<style>
+  [hidden] { display: none; }
+  .finder-filters { border-bottom: 1px solid var(--line); }
+  .filter-row { padding: .65rem 0; }
+  .filter-label { margin: 0 0 .4rem; color: var(--sage-900); font-weight: 600; }
+  .filter-pills { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .filter-pill { position: relative; max-width: 100%; font-size: 1rem; font-weight: 500; }
+  .filter-pill input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    font: inherit;
+    cursor: pointer;
+  }
+  .filter-pill span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: .4rem .8rem;
+    border: 1px solid var(--sage-300);
+    border-radius: 999px;
+    color: var(--sage-900);
+    overflow-wrap: anywhere;
+  }
+  .filter-pill input:checked + span {
+    border-color: var(--sage-900);
+    background: var(--sage-900);
+    color: var(--cream-100);
+  }
+  .filter-pill input:focus-visible + span {
+    outline: 3px solid var(--terra-700);
+    outline-offset: 3px;
+  }
+  summary { cursor: pointer; color: var(--sage-900); font-weight: 600; }
+  .more-filters { padding: .5rem 0 .75rem; }
+  .more-filters > summary, .other-models > summary {
+    min-height: 44px;
+    padding-block: .6rem;
+  }
+  .finder-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: .75rem;
+    padding: .25rem 0 .5rem;
+  }
+  .finder-fields label { display: grid; align-content: end; gap: .25rem; font-weight: 500; }
+  select {
+    width: 100%;
+    min-height: 44px;
+    padding: .45rem .6rem;
+    border: 1px solid var(--sage-700);
+    border-radius: 8px;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--ink);
+    background: var(--cream-100);
+  }
+  .finder-fallback { color: var(--ink-soft); }
+  .finder-results { margin-top: 1.5rem; }
+  .finder-results h2 { margin: 0; }
+  .results-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .75rem; }
+  .results-bar p { margin: .45rem 0; color: var(--ink-soft); }
+  .finder-reset {
+    min-height: 44px;
+    min-width: 44px;
+    padding: .25rem 0 .25rem .25rem;
+    border: 0;
+    background: transparent;
+    color: var(--sage-900);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  .empty-state { margin: .75rem 0 1.5rem; }
+  .empty-state p { margin-bottom: .5rem; }
+  .empty-state button { min-height: 44px; }
+  .finder-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  .finder-card { margin: 0; align-content: start; gap: .6rem; }
+  .finder-card h3 { margin: 0; }
+  .base-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .15rem .4rem;
+    color: var(--ink-soft);
+    font-size: .875rem;
+  }
+  .base-price strong { color: var(--sage-900); font-size: 1.15rem; }
+  .card-highlights { padding-left: 1.2rem; }
+  .finder-card .product-card-note, .card-miss-reason { color: var(--ink-soft); font-size: .875rem; }
+  .finder-card :global([data-affiliate-gap]) { display: none; }
+  .card-article { justify-self: start; }
+  .maker-details dl { display: grid; gap: .55rem; margin: .65rem 0; }
+  .maker-details dt { color: var(--ink-soft); font-size: .875rem; }
+  .source-links { display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin-top: .35rem; font-size: .875rem; }
+  .other-models { margin-top: 1.5rem; }
+  .other-models .finder-grid { margin-top: .5rem; }
+  .other-models .finder-card { padding: .9rem 1.15rem; gap: .4rem; }
+
+  @media (width < 640px) {
+    .finder-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

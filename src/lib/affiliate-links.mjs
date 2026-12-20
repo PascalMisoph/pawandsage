@@ -15,7 +15,7 @@ export const offerSchema = z.strictObject({
   promoKey: Key.optional(),
 });
 const Tracking = z.strictObject({
-  pageSlug: Key,
+  pageSlug: z.string().regex(/^[a-z0-9]+(?:[-/][a-z0-9]+)*$/),
   position: Key,
   productKey: Key.optional(),
   offerKey: Key.optional(),

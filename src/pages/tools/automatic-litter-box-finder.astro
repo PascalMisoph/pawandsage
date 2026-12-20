@@ -1,0 +1,70 @@
+---
+import AutomaticLitterBoxFinder from '../../components/AutomaticLitterBoxFinder.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATE_DISCLOSURE } from '../../lib/affiliate-disclosure.mjs';
+import { SITE_LANGUAGE, SITE_URL } from '../../lib/site';
+
+const title = 'Automatic Litter Box Finder';
+const description = 'Find a self-cleaning litter box that fits your cats, floor, and budget. Compare box styles, weight and age limits, and US list prices.';
+const pageSlug = 'tools/automatic-litter-box-finder';
+const path = `/${pageSlug}`;
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Compare', path: '/compare' },
+  { name: title, path },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  description,
+  url: new URL(path, SITE_URL).href,
+  inLanguage: SITE_LANGUAGE,
+  applicationCategory: 'UtilitiesApplication',
+};
+---
+
+<BaseLayout {title} {description} {breadcrumbs} {schema}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs.map(({ name, path }) => ({ name, href: path }))} />
+    <header class="finder-intro">
+      <h1>Find your automatic litter box</h1>
+      <p>Pick what matters. Matching boxes update instantly.</p>
+    </header>
+
+    <p class="disclosure finder-disclosure">{AFFILIATE_DISCLOSURE}</p>
+    <AutomaticLitterBoxFinder {pageSlug} />
+
+    <div class="finder-guide prose">
+      <section aria-labelledby="how-we-match">
+        <h2 id="how-we-match">How this finder works</h2>
+        <p>Matches use only specs and US list prices published by each brand. Prices, commissions and retailers never affect results. We haven't tested these models hands-on yet; specs come from manufacturer pages and manuals.</p>
+      </section>
+
+      <section aria-labelledby="buying-questions">
+        <h2 id="buying-questions">What to check before you buy</h2>
+
+        <h3>Multi-cat homes and large cats</h3>
+        <p>For more than three cats, check the brand’s household limit in Full specs &amp; sources. For a large cat, check the weight limit, entry size, and room inside.</p>
+
+        <h3>Open-top vs. enclosed</h3>
+        <p>Choose a design your cat is comfortable entering. Check the space needed for a step or clearance, which floors work, and what litter or tray the box takes.</p>
+
+        <h3>Budgets under $200</h3>
+        <p>Check the seller’s current price and budget for supplies like litter, liners, or crystal trays. See our <a href="/blog/best-automatic-litter-box-under-200">guide to self-cleaning litter boxes under $200</a>.</p>
+
+        <h3>Odor control and safety sensors</h3>
+        <p>Check which odor supplies the box uses and how much the waste drawer holds. The age and weight filters check automatic cycling limits. Follow the manual’s instructions for your youngest and lightest cats before turning on automatic cleaning.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .finder-intro { margin: 0 auto; padding: clamp(1.25rem, 3vw, 2rem) 0 .25rem; text-align: center; }
+  .finder-intro h1 { font-size: clamp(2rem, 8vw, 3.75rem); text-wrap: balance; }
+  .finder-intro p { margin: .6rem 0 0; color: var(--ink-soft); }
+  .finder-disclosure { margin: 1rem 0; padding: .45rem .75rem; font-style: normal; }
+  .finder-guide { max-width: var(--container-narrow); margin: 3rem auto; padding-top: .5rem; border-top: 1px solid var(--line); }
+</style>
