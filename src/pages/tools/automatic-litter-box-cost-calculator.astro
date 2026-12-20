@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AutomaticLitterBoxTcoCalculator from '../../components/AutomaticLitterBoxTcoCalculator.astro';
+import { listEditorialLitterBoxes } from '../../data/products/index.mjs';
+import { AFFILIATE_DISCLOSURE } from '../../lib/affiliate-disclosure.mjs';
+import { TESTING_DISCLOSURE } from '../../lib/market-report.mjs';
+import '../../styles/automatic-litter-box.css';
+
+const pageSlug = 'automatic-litter-box-cost-calculator';
+const title = 'Automatic Litter Box Cost Calculator';
+const products = listEditorialLitterBoxes();
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Compare', path: '/compare' },
+  { name: title, path: `/tools/${pageSlug}` },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={`Estimate one, three, or five years of automatic litter box ownership. Compare ${products.length} models with a manual box using your own litter and liner budget.`}
+  breadcrumbs={breadcrumbs}
+>
+  <div class="container litter-box-page">
+    <header class="litter-box-header">
+      <Breadcrumbs items={breadcrumbs.map(({ name, path }) => ({ name, href: path }))} />
+      <h1>{title}</h1>
+      <p class="litter-box-lede">Compare what {products.length} automatic litter boxes could cost to buy and run over one, three, or five years, alongside a regular manual box.</p>
+      <p class="litter-box-note">{TESTING_DISCLOSURE}</p>
+      <p class="disclosure"><strong>Affiliate disclosure.</strong> {AFFILIATE_DISCLOSURE}</p>
+    </header>
+
+    <AutomaticLitterBoxTcoCalculator products={products} pageSlug={pageSlug} />
+
+    <section class="litter-box-section" aria-labelledby="calculator-method">
+      <h2 id="calculator-method">How the calculator works</h2>
+      <ul class="prose tco-method">
+        <li><strong>Verified hardware MSRP.</strong> The calculator uses the catalog’s USD list price and links to the price source. Models without a verified MSRP show supply estimates only.</li>
+        <li><strong>Editable consumable estimates.</strong> Monthly costs use documented pack prices and replacement rates where both are available. The tool uses a loose litter budget where catalog rates are missing and omits other supplies with missing prices or replacement rates until you enter a budget that covers them.</li>
+        <li><strong>One box per setup.</strong> Buying one box costs the same at each cat count. Projected use of litter, liners, filters, and trays scales linearly with cat count. The <a href="/reports/automatic-litter-box-market-report-2027#safety-and-fit">report’s cat-fit section</a> lists weight and household limits from the catalog.</li>
+        <li><strong>Total cost of ownership.</strong> The model adds the box price, separately priced upfront supplies, and any selected extended warranty to 12 months of supplies for each year. It excludes taxes, shipping, electricity, optional subscriptions and supplies, replacement hardware, and inflation.</li>
+      </ul>
+      <p><a href="/reports/automatic-litter-box-market-report-2027">Read the 2027 market report</a> or explore more <a href="/compare">Paw &amp; Sage comparisons</a>.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .tco-method { margin: 0 0 1.25rem 1.2rem; max-width: 78ch; }
+</style>

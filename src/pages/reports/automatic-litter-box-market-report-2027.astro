@@ -1,0 +1,460 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import OfferButtons from '../../components/OfferButtons.astro';
+import { litterBoxLabel, listEditorialLitterBoxes } from '../../data/products/index.mjs';
+import { AFFILIATE_DISCLOSURE } from '../../lib/affiliate-disclosure.mjs';
+import { formatTcoAmount as money, usd } from '../../lib/litter-box-cost';
+import { buildMarketReport } from '../../lib/market-report.mjs';
+import { ORGANIZATION_REFERENCE, SITE_URL } from '../../lib/site';
+import '../../styles/automatic-litter-box.css';
+
+const pageSlug = 'automatic-litter-box-market-report-2027';
+const title = '2027 Automatic Litter Box Market Report';
+const path = `/reports/${pageSlug}`;
+const endpoint = `/data/${pageSlug}.json`;
+const calculator = '/tools/automatic-litter-box-cost-calculator';
+const description = 'A sourced comparison of eight U.S. automatic litter boxes, with MSRP, safety specs, supply compatibility, warranty and trial terms, and ownership costs.';
+const products = listEditorialLitterBoxes();
+const report = buildMarketReport(products);
+const { models, sampleSize, msrpUsd, formFactors, safety, consumables, policies, totalCost, tcoAssumptions } = report;
+const baseline = tcoAssumptions.manualBaseline;
+const labels = new Map([...products.map(product => [product.slug, litterBoxLabel(product)] as const), [baseline.slug, baseline.label]]);
+const modelNames = (slugs: readonly string[]) => slugs.map(slug => labels.get(slug)).join(', ');
+const sourceId = (slug: string, key: string) => `source-${slug}-${key}`;
+const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const date = (value: string) => dateFormat.format(new Date(value));
+const rangeDate = (min: string, max: string) => dateFormat.formatRange(new Date(min), new Date(max));
+const percentFormat = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
+const percent = (value: number | null) => value === null ? 'Unavailable' : `${percentFormat.format(value)}%`;
+const range = (min: number | null, max: number | null, format: (value: number) => string = String, separator = '–') => {
+  if (min === null || max === null) return 'Unavailable';
+  return min === max ? format(min) : `${format(min)}${separator}${format(max)}`;
+};
+const measure = (value: number | null | undefined, unit: string) => value == null ? 'Unverified' : `${value} ${unit}`;
+const designLabels = { 'enclosed-globe': 'Enclosed globe', 'enclosed-drum': 'Enclosed drum', 'open-top': 'Open-top', rake: 'Rake' };
+const tcoChart = report.chartSeries.cumulativeTco.find(series => series.catCount === 1)?.series ?? [];
+const maxTco = Math.max(1, ...tcoChart.flatMap(row => row.points.map(point => point.totalUsd ?? 0)));
+const [oneCatTco] = totalCost;
+const threeYear = oneCatTco.horizons.find(row => row.years === 3)!;
+const threeYearAutomatic = threeYear.automaticUsd;
+const hasLowerBounds = totalCost.some(({ horizons }) => horizons.some(({ automaticUsd }) => automaticUsd.lowerBoundCount > 0));
+const supplyCoverage = ({ knownCount, completeCount, lowerBoundCount }: typeof threeYearAutomatic) =>
+  `${completeCount} of ${knownCount} with complete supply pricing · ${lowerBoundCount} lower ${lowerBoundCount === 1 ? 'bound' : 'bounds'}`;
+const standardClumping = consumables.litterCompatibility.groups.find(group => group.key === 'standard-clumping');
+const returnMetrics = [
+  { ...policies.warrantyMonths, label: 'Standard warranty', unit: 'months' },
+  { ...policies.trialDays, label: 'In-home trial', unit: 'days' },
+  { ...policies.returnDays, label: 'Return window', unit: 'days' },
+];
+const fitMetrics = [
+  { ...safety.minAutoCycleLb, label: 'Minimum weight for automatic cycling', unit: 'lb' },
+  { ...safety.minAutoCycleAgeMonths, label: 'Minimum age for automatic cycling', unit: 'months' },
+  { ...safety.maxRecommendedLb, label: 'Maximum recommended weight', unit: 'lb' },
+  { ...safety.maxRecommendedCats, label: 'Maximum recommended household size', unit: 'cats' },
+  { ...safety.maxRecognizedCats, label: 'Maximum recognized profiles', unit: 'cats' },
+];
+const sections = [
+  ['prices', 'Prices'], ['form-factors', 'Designs'], ['safety-and-fit', 'Safety and fit'],
+  ['consumables', 'Consumables'], ['warranty-and-returns', 'Warranty and returns'],
+  ['ownership-costs', 'Ownership costs'], ['verified-models', 'All models'], ['sources', 'Sources'],
+];
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Compare', path: '/compare' },
+  { name: title, path },
+];
+const reportUrl = `${SITE_URL}${path}`;
+const datasetId = `${reportUrl}#dataset`;
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${reportUrl}#article`,
+    headline: title,
+    description,
+    mainEntityOfPage: reportUrl,
+    datePublished: report.asOf,
+    inLanguage: 'en-US',
+    author: ORGANIZATION_REFERENCE,
+    publisher: ORGANIZATION_REFERENCE,
+    mainEntity: { '@id': datasetId },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': datasetId,
+    name: `${title} dataset`,
+    description: 'U.S. catalog specifications, source citations, policy benchmarks and ownership cost scenarios for automatic litter boxes.',
+    url: reportUrl,
+    datePublished: report.asOf,
+    creator: ORGANIZATION_REFERENCE,
+    spatialCoverage: 'United States',
+    variableMeasured: ['MSRP in USD', 'Design', 'Safety sensors', 'Cat-fit limits', 'Supply compatibility', 'Warranty months', 'Trial and return days', 'Ownership cost in USD'],
+    distribution: { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE_URL}${endpoint}` },
+  },
+];
+---
+
+<BaseLayout title={title} description={description} type="article" publishedTime={report.asOf} breadcrumbs={breadcrumbs} schema={schema}>
+  <article class="container litter-box-page">
+    <header class="litter-box-header">
+      <Breadcrumbs items={breadcrumbs.map(({ name, path }) => ({ name, href: path }))} />
+      <h1>{title}</h1>
+      <p class="litter-box-lede">A U.S. catalog snapshot of {sampleSize} self-cleaning litter boxes, covering list prices, cat fit, supplies, policies, and costs over one, three, and five years.</p>
+      <p class="report-links"><span>Snapshot dated <time datetime={report.asOf}>{date(report.asOf)}</time></span> <a href={endpoint}>Download dataset (JSON)</a></p>
+      <p class="litter-box-note">{report.testingDisclosure}</p>
+      <p class="disclosure"><strong>Affiliate disclosure.</strong> {AFFILIATE_DISCLOSURE}</p>
+    </header>
+
+    <section class="litter-box-section" aria-labelledby="executive-summary">
+      <h2 id="executive-summary">Executive summary</h2>
+      <p>Verified list prices span {range(msrpUsd.min, msrpUsd.max, usd.format)} across {msrpUsd.knownCount} of {sampleSize} models. The manual box benchmark is <strong>{money(threeYear.baselineUsd)}</strong> over three years for one cat.</p>
+      <dl class="report-kpis">
+        <div class="litter-box-card"><dt>Median MSRP</dt><dd><strong>{money(msrpUsd.median)}</strong><small>{msrpUsd.knownCount} of {sampleSize} prices verified</small></dd></div>
+        <div class="litter-box-card">
+          <dt>Three-year automatic median for one cat</dt>
+          <dd>
+            <strong>{money(threeYearAutomatic.median, threeYearAutomatic.lowerBoundCount > 0)}</strong>
+            <small>
+              {threeYearAutomatic.lowerBoundCount > 0 && 'Lower-bound estimate with missing supply costs. '}
+              {threeYearAutomatic.knownCount} of {sampleSize} models with verified MSRP. {supplyCoverage(threeYearAutomatic)}.
+            </small>
+          </dd>
+        </div>
+        {standardClumping && (
+          <div class="litter-box-card"><dt>Standard clumping litter</dt><dd><strong>{standardClumping.count} of {consumables.litterCompatibility.knownCount}</strong><small>Compatibility known for {consumables.litterCompatibility.knownCount} of {sampleSize}</small></dd></div>
+        )}
+        <div class="litter-box-card"><dt>Median standard warranty</dt><dd><strong>{measure(policies.warrantyMonths.median, 'months')}</strong><small>{policies.warrantyMonths.knownCount} of {sampleSize} policies verified</small></dd></div>
+      </dl>
+    </section>
+
+    <nav class="report-nav" aria-label="In this report">
+      {sections.map(([key, label]) => <a href={`#${key}`}>{label}</a>)}
+    </nav>
+
+    <section id="prices" class="litter-box-section" aria-labelledby="price-heading">
+      <h2 id="price-heading">List prices and price tiers</h2>
+      <p>The mean listed MSRP is {money(msrpUsd.mean)} and the median is {money(msrpUsd.median)}. Both use the {msrpUsd.knownCount} of {sampleSize} models with verified MSRP in USD.</p>
+      <figure class="litter-box-card report-chart">
+        <figcaption>Verified MSRP by model</figcaption>
+        <ul class="report-chart-list">
+          {report.chartSeries.msrp.map(({ slug, msrpUsd: price }) => (
+            <li>
+              <span>{labels.get(slug)}</span>
+              {price !== null && <span class="litter-box-track" aria-hidden="true"><span style={`--bar-width: ${100 * price / (msrpUsd.max || 1)}%`}></span></span>}
+              <strong class="litter-box-money">{money(price)}</strong>
+            </li>
+          ))}
+        </ul>
+      </figure>
+      <div class="report-card-grid">
+        {msrpUsd.tiers.groups.map(tier => (
+          <div class="litter-box-card">
+            <h3>{tier.label}</h3>
+            <p><strong>{tier.count} of {msrpUsd.tiers.knownCount}</strong> · {percent(tier.percentOfKnown)} of known prices</p>
+            {tier.count > 0 && <p class="litter-box-note">{modelNames(tier.modelSlugs)}</p>}
+          </div>
+        ))}
+      </div>
+      {msrpUsd.tiers.unknownModelSlugs.length > 0 && <p class="litter-box-note">MSRP unavailable for {modelNames(msrpUsd.tiers.unknownModelSlugs)}.</p>}
+    </section>
+
+    <section id="form-factors" class="litter-box-section" aria-labelledby="design-heading">
+      <h2 id="design-heading">Open-top, enclosed, and rake designs</h2>
+      <p>Design is documented for {formFactors.knownCount} of {sampleSize} models. Enclosed models include globe and drum designs. The rake design is counted separately.</p>
+      <div class="report-card-grid">
+        {formFactors.groups.map(group => (
+          <div class="litter-box-card">
+            <h3>{group.label}</h3>
+            <p><strong>{group.count} of {formFactors.knownCount}</strong> · {percent(group.percentOfKnown)} of known designs</p>
+            {group.count > 0 && <p class="litter-box-note">{modelNames(group.modelSlugs)}</p>}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section id="safety-and-fit" class="litter-box-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading">Safety sensors and cat-fit coverage</h2>
+      <p>Sensor descriptions are available for {safety.sensors.knownCount} of {sampleSize} models. Counts group variations of the same sensor label. A model can appear under several types.</p>
+      <div class="report-two-columns">
+        <div class="litter-box-card">
+          <h3>Documented sensor types</h3>
+          <dl class="report-metrics">
+            {safety.sensors.types.map(type => <div><dt>{type.label}</dt><dd>{type.count} of {safety.sensors.knownCount}</dd></div>)}
+          </dl>
+        </div>
+        <div class="litter-box-card">
+          <h3>Documented fit limits</h3>
+          <dl class="report-metrics">
+            {fitMetrics.map(metric => (
+              <div><dt>{metric.label}</dt><dd>{range(metric.min, metric.max)} {metric.unit}<small>{metric.knownCount} of {sampleSize} verified</small></dd></div>
+            ))}
+          </dl>
+        </div>
+      </div>
+      <p class="litter-box-note">Recognition profiles count cats the app or camera can identify. Use each model’s restrictions and recommended household size when checking fit.</p>
+      <details class="report-details">
+        <summary>Weight, age, and multi-cat notes by model</summary>
+        <dl class="report-model-notes">
+          {models.map(({ slug, specs }) => (
+            <div>
+              <dt>{labels.get(slug)}</dt>
+              <dd>{specs.catWeight?.value.restrictions ?? 'Weight and age restrictions unavailable.'} {specs.suitability?.value.notes ?? 'Multi-cat guidance unavailable.'}</dd>
+            </div>
+          ))}
+        </dl>
+      </details>
+    </section>
+
+    <section id="consumables" class="litter-box-section" aria-labelledby="consumables-heading">
+      <h2 id="consumables-heading">Litter, liners, and refill requirements</h2>
+      <div class="report-two-columns">
+        <div class="litter-box-card">
+          <h3>Litter compatibility</h3>
+          <p>Known for {consumables.litterCompatibility.knownCount} of {sampleSize} models.</p>
+          <ul class="report-findings">
+            {consumables.litterCompatibility.groups.map(group => (
+              <li><strong>{group.count} of {consumables.litterCompatibility.knownCount}</strong> · {group.label}<small>{modelNames(group.modelSlugs)}</small></li>
+            ))}
+          </ul>
+        </div>
+        <div class="litter-box-card">
+          <h3>Waste bags and trays</h3>
+          <p>Generic bag support or model-specific tray use is documented for {consumables.wasteCompatibility.knownCount} of {sampleSize} models.</p>
+          <ul class="report-findings">
+            {consumables.wasteCompatibility.groups.map(group => (
+              <li><strong>{group.count} of {consumables.wasteCompatibility.knownCount}</strong> · {group.label}<small>{modelNames(group.modelSlugs)}</small></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <h3>Refills listed in the catalog</h3>
+      <p>A branded liner or filter listing documents a named refill. The compatibility counts below require a documented generic alternative or a documented tray system.</p>
+      <ul class="report-findings report-supplies">
+        {consumables.supplyTypes.map(supply => (
+          <li>
+            <strong>{supply.label}</strong> · listed for {supply.knownCount} of {supply.sampleSize} models
+            {supply.knownCount > 0 && <small>{modelNames(supply.modelSlugs)}. Compatibility documented for {supply.compatibilityKnownCount} of {supply.knownCount} with a listed refill.</small>}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="warranty-and-returns" class="litter-box-section" aria-labelledby="policy-heading">
+      <h2 id="policy-heading">Warranty, trial, and return benchmarks</h2>
+      <p>Each metric uses only models with a documented window. Terms can vary by seller, including return shipping, original packaging, and cleaning fees.</p>
+      <div class="litter-box-table" role="region" aria-labelledby="policy-heading" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Policy</th><th scope="col">Minimum</th><th scope="col">Median</th><th scope="col">Maximum</th><th scope="col">Verified</th></tr></thead>
+          <tbody>
+            {returnMetrics.map(metric => (
+              <tr>
+                <th scope="row">{metric.label}</th>
+                <td>{measure(metric.min, metric.unit)}</td><td>{measure(metric.median, metric.unit)}</td><td>{measure(metric.max, metric.unit)}</td>
+                <td>{metric.knownCount} of {sampleSize}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <details class="report-details">
+        <summary>Policy terms by model</summary>
+        <dl class="report-model-notes">
+          {models.map(row => (
+            <div>
+              <dt>{labels.get(row.slug)}</dt>
+              <dd>
+                {[
+                  { label: 'Warranty', fact: row.policies.warranty },
+                  { label: 'Trial', fact: row.policies.trial },
+                  { label: 'Returns', fact: row.policies.returns },
+                ].map(({ label, fact }) => fact && (
+                  <p><a href={`#${sourceId(row.slug, fact.sourceKeys[0])}`}>{label}</a> ({fact.value.scope}). {fact.value.terms}</p>
+                ))}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </details>
+    </section>
+
+    <section id="ownership-costs" class="litter-box-section" aria-labelledby="ownership-heading">
+      <h2 id="ownership-heading">One-, three-, and five-year ownership costs</h2>
+      <p>The projection adds one box’s MSRP, any priced upfront supplies, and monthly supplies over the chosen period. Loose litter uses catalog rates or a {money(baseline.monthlyLitterPerCatUsd)} per-cat monthly budget. Supplies with no price or replacement rate are omitted. Optional expenses and taxes, shipping, electricity, replacement hardware, and inflation are excluded.</p>
+      <p>The editable manual benchmark assumes a {money(baseline.hardwareUsd)} box, {money(baseline.monthlyLitterPerCatUsd)} in monthly litter per cat, and {money(baseline.monthlyLinersPerCatUsd)} for bags or liners. Two-cat estimates double supply use and keep the hardware price fixed.</p>
+      <figure class="litter-box-card report-chart">
+        <figcaption>Cumulative ownership cost for one cat</figcaption>
+        <ul class="chart-legend" aria-hidden="true"><li>1-year total</li><li>Added by year 3</li><li>Added by year 5</li></ul>
+        <ul class="report-chart-list">
+          {tcoChart.map(({ slug, points }) => {
+            const lastPoint = points.at(-1);
+            return (
+              <li class:list={{ 'manual-chart-row': slug === baseline.slug }}>
+                <span>{labels.get(slug)}</span>
+                {points[0]?.totalUsd != null && (
+                  <span class="litter-box-track" aria-hidden="true">
+                    {points.map(({ totalUsd }, index) => <span style={`--bar-width: ${100 * ((totalUsd ?? 0) - (points[index - 1]?.totalUsd ?? 0)) / maxTco}%`}></span>)}
+                  </span>
+                )}
+                <strong class="litter-box-money">{money(lastPoint?.totalUsd ?? null, lastPoint?.isLowerBound)}</strong>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="litter-box-note">Bar lengths share the same scale. Labels show five-year totals. {hasLowerBounds && '≥ marks lower bounds.'}</p>
+      </figure>
+      <div class="litter-box-table" role="region" aria-labelledby="ownership-heading" tabindex="0">
+        <table class="report-totals">
+          {hasLowerBounds && <caption>≥ marks lower-bound estimates that omit supplies with missing prices or replacement rates. Each marked range endpoint is a lower bound.</caption>}
+          <thead><tr><th scope="col">Household</th><th scope="col">Years</th><th scope="col">Manual box</th><th scope="col">Automatic range</th><th scope="col">Automatic median</th><th scope="col">Median extra vs. manual</th><th scope="col">Cost data coverage</th></tr></thead>
+          <tbody>
+            {totalCost.flatMap(({ catCount, horizons }) => horizons.map(({ years, baselineUsd, automaticUsd, deltaVsBaselineUsd }) => {
+              const isLowerBound = automaticUsd.lowerBoundCount > 0;
+              return (
+                <tr>
+                  <th scope="row">{catCount} {catCount === 1 ? 'cat' : 'cats'}</th><td>{years}</td>
+                  <td class="litter-box-money">{money(baselineUsd)}</td>
+                  <td class="litter-box-money">{range(automaticUsd.min, automaticUsd.max, value => money(value, isLowerBound), ' to ')}</td>
+                  <td class="litter-box-money">{money(automaticUsd.median, isLowerBound)}</td>
+                  <td class="litter-box-money">{money(deltaVsBaselineUsd.median, deltaVsBaselineUsd.lowerBoundCount > 0)}</td>
+                  <td>{automaticUsd.knownCount} of {sampleSize} with verified MSRP<small>{supplyCoverage(automaticUsd)}</small></td>
+                </tr>
+              );
+            }))}
+          </tbody>
+        </table>
+      </div>
+      <p><a class="btn btn-primary" href={calculator}>Calculate your ownership cost</a></p>
+    </section>
+
+    <section id="verified-models" class="litter-box-section" aria-labelledby="model-heading">
+      <h2 id="model-heading">Full verified model comparison</h2>
+      <p class="litter-box-note">Projected totals use one cat. Scroll the table for specs and retail offers.</p>
+      <div class="litter-box-table" role="region" aria-labelledby="model-heading" tabindex="0">
+        <table class="report-model-table">
+          <thead>
+            <tr>
+              <th scope="col" class="sticky-model">Model</th><th scope="col">Verified MSRP</th><th scope="col">Design and dimensions</th>
+              <th scope="col">Cat fit</th><th scope="col">Safety sensors</th><th scope="col">Litter</th><th scope="col">Warranty / trial / return</th>
+              <th scope="col">Projected 1 / 3 / 5 years</th><th scope="col">Coverage and sources</th><th scope="col">Retail offers</th>
+            </tr>
+          </thead>
+          <tbody>
+            {models.map(row => {
+              const { specs, policies } = row;
+              const dimensions = specs.dimensions?.value;
+              const fit = specs.catWeight?.value;
+              const msrp = row.costs.msrp;
+              const totals = row.tco.find(scenario => scenario.catCount === 1)?.horizons ?? [];
+              return (
+                <tr>
+                  <th scope="row" class="sticky-model">{labels.get(row.slug)}</th>
+                  <td class="litter-box-money">{msrp ? <a href={`#${sourceId(row.slug, msrp.sourceKey)}`}>{money(row.msrpUsd)}</a> : 'Unavailable'}</td>
+                  <td>
+                    {specs.design ? designLabels[specs.design.value] : 'Unverified'}
+                    <small>{dimensions ? `${dimensions.widthIn} × ${dimensions.depthIn} × ${dimensions.heightIn} in (W × D × H)` : 'Dimensions unverified'}</small>
+                  </td>
+                  <td><small>Auto-cycle min · {measure(fit?.minAutoCycleLb, 'lb')}</small><small>Min age · {measure(fit?.minAutoCycleAgeMonths, 'months')}</small><small>Recommended max · {measure(fit?.maxRecommendedLb, 'lb')}</small></td>
+                  <td>{specs.safetySensors?.value.join(', ') ?? 'Unverified'}</td>
+                  <td>{specs.compatibleLitter?.value.join('. ') ?? 'Unverified'}</td>
+                  <td><small>Warranty · {measure(policies.warranty?.value.months, 'months')}</small><small>Trial · {measure(policies.trial?.value.days, 'days')}</small><small>Return · {measure(policies.returns?.value.days, 'days')}</small></td>
+                  <td>
+                    {totals.map(({ years, totalUsd, isLowerBound }) => <span class="report-model-total litter-box-money">{years} yr · {money(totalUsd, isLowerBound)}</span>)}
+                    {totals.some(row => row.isLowerBound) && <small>Lower bound (partial supplies)</small>}
+                  </td>
+                  <td>
+                    {row.knownFieldCount} of {report.coverageFields.length} fields
+                    <small>Checked <time datetime={row.lastVerified}>{date(row.lastVerified)}</time></small>
+                    <small><a href={`#sources-${row.slug}`}>Model sources</a></small>
+                  </td>
+                  <td><OfferButtons productKey={row.slug} pageSlug={pageSlug} position={`table-${row.slug}`} disclosure="article" includeClickref unavailableLabel="No retailer offer" /></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="sources" class="litter-box-section" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Data freshness, coverage, and sources</h2>
+      <p>
+        Snapshot dated <time datetime={report.asOf}>{date(report.asOf)}</time>.
+        {report.verifiedDateRange.min && report.verifiedDateRange.max && (
+          <> Product facts were last verified {rangeDate(report.verifiedDateRange.min, report.verifiedDateRange.max)}.</>
+        )}
+        {' '}Each statistic includes its documented sample size. The model table measures coverage across {report.coverageFields.length} fields ({report.coverageFields.join(', ')}).
+      </p>
+      <p>Links below use descriptive catalog identifiers. <a href={endpoint}>Download the JSON dataset</a> for exact values, per-field source keys, and scenario inputs.</p>
+      <div class="report-source-grid">
+        {models.map(row => (
+          <section id={`sources-${row.slug}`} class="litter-box-card">
+            <h3>{labels.get(row.slug)}</h3>
+            <ul>
+              {row.sources.map(source => (
+                <li id={sourceId(row.slug, source.key)}><a href={source.url}>{source.title}</a> <time datetime={source.checkedOn}>{date(source.checkedOn)}</time></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .report-links, .report-nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.15rem; font-size: 0.9rem; }
+  .report-links { font-weight: 600; }
+  .report-nav { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .report-kpis, .report-card-grid, .report-two-columns, .report-source-grid { display: grid; gap: 0.85rem; }
+  .report-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .report-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1rem 0; }
+  .report-two-columns, .report-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .report-kpis dt { font-weight: 600; font-size: 0.86rem; }
+  .report-kpis strong { display: block; color: var(--sage-900); font: 500 clamp(1.7rem, 3.5vw, 2.45rem) / 1.2 'Fraunces Variable', 'Fraunces', serif; margin: 0.3rem 0; }
+  .report-kpis small { color: var(--ink-soft); }
+  .report-chart { margin-bottom: 1rem; }
+  .report-chart figcaption { color: var(--sage-900); font: 500 1.375rem / 1.2 'Fraunces Variable', 'Fraunces', serif; margin-bottom: 0.9rem; }
+  .report-chart-list, .chart-legend { list-style: none; }
+  .report-chart-list li { display: grid; grid-template-columns: minmax(0, 14rem) minmax(4rem, 1fr) max-content; gap: 0.35rem 0.75rem; align-items: center; padding: 0.4rem 0; font-size: 0.88rem; }
+  .report-chart-list .litter-box-track { height: 0.675rem; }
+  .report-chart-list strong { grid-column: 3; min-width: 6rem; text-align: right; }
+  .report-chart-list + p { margin-top: 0.8rem; }
+  .manual-chart-row { color: var(--sage-900); font-weight: 700; }
+  .chart-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; font-size: 0.82rem; margin-bottom: 0.65rem; }
+  .chart-legend li { display: flex; gap: 0.35rem; align-items: center; }
+  .chart-legend li::before { content: ''; width: 0.67rem; height: 0.67rem; border-radius: 2px; background: var(--sage-900); }
+  .chart-legend li:nth-child(2)::before, .chart-legend + ul .litter-box-track span:nth-child(2) { background: var(--sage-500); }
+  .chart-legend li:nth-child(3)::before, .chart-legend + ul .litter-box-track span:nth-child(3) { background: var(--terra-500); }
+  .chart-legend + ul .litter-box-track span:first-child { background: var(--sage-900); }
+  .report-metrics > div { display: flex; gap: 0.85rem; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 0.45rem 0; font-size: 0.9rem; }
+  .report-metrics dd { font-weight: 600; text-align: right; white-space: nowrap; }
+  .report-metrics small, .report-findings small, .report-totals small, .report-model-table small { display: block; color: var(--ink-soft); font-weight: 400; }
+  .report-findings { list-style: none; }
+  .report-findings li + li { margin-top: 0.65rem; }
+  .report-supplies { margin-bottom: 0.5rem; }
+  .report-two-columns + p, .report-details { margin-top: 0.9rem; }
+  .report-details summary { cursor: pointer; color: var(--sage-900); font-weight: 600; }
+  .report-model-notes { margin-top: 0.5rem; font-size: 0.9rem; }
+  .report-model-notes > div { padding: 0.65rem 0; border-bottom: 1px solid var(--line); }
+  .report-model-notes dt { font-weight: 700; }
+  .report-model-notes p { margin: 0 0 0.25rem; }
+  .report-totals { min-width: 47rem; }
+  .report-model-table { min-width: 80rem; }
+  .report-model-table .sticky-model { min-width: 9rem; }
+  .report-model-total { display: block; }
+  .report-model-table td:last-child { min-width: 11rem; }
+  .report-source-grid ul { padding-left: 1.1rem; overflow-wrap: anywhere; font-size: 0.9rem; }
+  .report-source-grid time { color: var(--ink-soft); font-size: 0.8rem; white-space: nowrap; }
+  .report-source-grid :is(section, li) { scroll-margin-top: 5rem; }
+  @media (700px <= width < 900px) {
+    .report-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (width < 700px) {
+    .report-kpis, .report-card-grid, .report-two-columns, .report-source-grid { grid-template-columns: minmax(0, 1fr); }
+    .report-chart-list li { grid-template-columns: minmax(0, 1fr) max-content; border-top: 1px solid var(--line); }
+    .report-chart-list strong { grid-column: 2; grid-row: 1; min-width: 0; }
+    .report-chart-list .litter-box-track { grid-column: 1 / -1; height: 0.5rem; }
+  }
+</style>

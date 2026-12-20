@@ -9,13 +9,15 @@ type Props = {
   position: string;
   limit?: 1 | 2;
   disclosure?: 'local' | 'article';
+  includeClickref?: boolean;
+  unavailableLabel?: string;
 } & (
   { offers: readonly z.input<typeof offerSchema>[]; productLabel: string; productKey?: string }
   | { productKey: string; offers?: never; productLabel?: never }
 );
 
 const props = Astro.props;
-const { pageSlug, position, productKey, limit = 1, disclosure = 'local' } = props;
+const { pageSlug, position, productKey, limit = 1, disclosure = 'local', includeClickref = false, unavailableLabel } = props;
 const context = { pageSlug, position, pagePath: Astro.url.pathname };
 let productLabel: string;
 let eligibleLinks: ReturnType<typeof resolveOffers>;
@@ -29,18 +31,28 @@ if (props.offers !== undefined) {
   productLabel = litterBoxLabel(facts);
   eligibleLinks = resolveLitterBoxOffers(facts.slug, context);
 }
-const links = eligibleLinks.slice(0, limit);
+const links = eligibleLinks.slice(0, limit).map(link => {
+  const attrs = affiliateAnchorProps(link);
+  if (includeClickref && link.network === 'awin') {
+    const url = new URL(attrs.href);
+    if (!url.searchParams.has('clickref')) {
+      url.searchParams.set('clickref', link.subId);
+      attrs.href = url.href;
+    }
+  }
+  return { attrs, label: link.label };
+});
 ---
 
 {links.length ? (
   <div class="offer-buttons" role="group" aria-label={productLabel} data-offer-disclosure={disclosure}>
     {disclosure === 'local' && <p class="disclosure">{AFFILIATE_DISCLOSURE}</p>}
     <div class="offer-buttons-links">
-      {links.map(link => <a class="product-card-cta" {...affiliateAnchorProps(link)}>{link.label}</a>)}
+      {links.map(link => <a class="product-card-cta" {...link.attrs}>{link.label}</a>)}
     </div>
   </div>
 ) : (
-  <span data-affiliate-gap={productKey ?? productLabel}>{productLabel}</span>
+  <span data-affiliate-gap={productKey ?? productLabel}>{unavailableLabel ?? productLabel}</span>
 )}
 
 <style>

@@ -1,0 +1,156 @@
+.litter-box-page {
+  padding-bottom: 5rem;
+}
+
+.litter-box-page [hidden] {
+  display: none !important;
+}
+
+.litter-box-header {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.litter-box-header h1 {
+  max-width: 20ch;
+  margin: clamp(1.75rem, 4vw, 3.5rem) 0 1rem;
+  text-wrap: balance;
+}
+
+.litter-box-lede {
+  max-width: 62ch;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: var(--ink-soft);
+}
+
+.litter-box-header .disclosure {
+  margin: 1.25rem 0 0;
+}
+
+.litter-box-note {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.litter-box-note:last-child {
+  margin-bottom: 0;
+}
+
+.litter-box-card {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--cream-200);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.litter-box-card > :first-child {
+  margin-top: 0;
+}
+
+.litter-box-card > :last-child {
+  margin-bottom: 0;
+}
+
+.litter-box-section {
+  padding: clamp(1.75rem, 4vw, 2.75rem) 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 5rem;
+}
+
+.litter-box-section h2 {
+  margin-top: 0;
+}
+
+.litter-box-section > p {
+  max-width: 78ch;
+}
+
+.litter-box-section > :last-child {
+  margin-bottom: 0;
+}
+
+.litter-box-table {
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 1.25rem 0;
+}
+
+.litter-box-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.litter-box-table caption {
+  padding: 0.75rem 1rem;
+  color: var(--ink-soft);
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.litter-box-table :is(th, td) {
+  border-bottom: 1px solid var(--line);
+  padding: 0.85rem 0.9rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.litter-box-table thead th {
+  background: var(--sage-50);
+  color: var(--sage-900);
+}
+
+.litter-box-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.litter-box-table td .product-card-cta {
+  width: auto;
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.82rem;
+}
+
+.litter-box-table :is(small, time) {
+  color: var(--ink-soft);
+}
+
+.litter-box-money {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.litter-box-track {
+  display: flex;
+  min-width: 4rem;
+  background: var(--cream-300);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.litter-box-track > span {
+  display: block;
+  flex: 0 0 var(--bar-width, 0%);
+  background: var(--sage-700);
+}
+
+@media (width < 700px) {
+  .litter-box-table :is(th, td) {
+    padding: 0.7rem 0.75rem;
+  }
+
+  .litter-box-table .sticky-model {
+    position: sticky;
+    inset-inline-start: 0;
+    background: var(--cream-100);
+    box-shadow: 2px 0 5px -2px var(--line);
+  }
+
+  .litter-box-table thead .sticky-model {
+    background: var(--sage-50);
+  }
+}

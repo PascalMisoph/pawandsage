@@ -1,0 +1,374 @@
+---
+import OfferButtons from './OfferButtons.astro';
+import { litterBoxLabel, type EditorialLitterBox } from '../data/products/index.mjs';
+import { formatTcoAmount as money, tcoCoverageLabel, usd } from '../lib/litter-box-cost';
+import { compareTcoInputs, DEFAULT_MANUAL_BASELINE, DEFAULT_TCO_SCENARIO, getTcoInputs } from '../lib/litter-box-tco.mjs';
+
+interface Props {
+  products: readonly EditorialLitterBox[];
+  pageSlug: string;
+}
+
+const { products, pageSlug } = Astro.props;
+const inputs = products.map(getTcoInputs);
+const baseline = DEFAULT_MANUAL_BASELINE;
+const scenario = DEFAULT_TCO_SCENARIO;
+const defaultRows = compareTcoInputs(inputs, scenario, baseline);
+const defaultModel = products[0]?.slug ?? baseline.slug;
+const models = inputs.map((input, index) => {
+  const product = products[index];
+  const sources = new Map(product.sources.map(source => [source.key, source]));
+  return {
+    ...input,
+    label: litterBoxLabel(product),
+    hardwareSource: input.hardwareSourceKey ? sources.get(input.hardwareSourceKey) : undefined,
+    sources,
+  };
+});
+const bySlug = new Map(models.map(model => [model.slug, model]));
+const projections = new Map(defaultRows.map(row => [row.slug, row]));
+const maxTotal = Math.max(1, ...defaultRows.map(row => row.totalUsd ?? 0));
+const availableCount = defaultRows.filter(row => !row.isBaseline && row.totalUsd !== null).length;
+const status = `${scenario.years} years · ${scenario.catCount} cat · ${availableCount} of ${products.length} automatic models have a total`;
+const lineItems = [
+  { key: 'hardwareUsd', label: 'Hardware', total: false },
+  { key: 'upfrontConsumablesUsd', label: 'Upfront supplies', total: false },
+  { key: 'extendedWarrantyUsd', label: 'Extended warranty', total: false },
+  { key: 'monthlyLitterUsd', label: 'Litter per month', total: false },
+  { key: 'monthlyConsumablesUsd', label: 'Other supplies per month', total: false },
+  { key: 'monthlyTotalUsd', label: 'All supplies per month', total: true },
+  { key: 'recurringTotalUsd', label: 'Supplies over selected period', total: true },
+  { key: 'monthlyEffectiveUsd', label: 'Effective monthly cost with hardware', total: true },
+] as const;
+const modelOptions = [...models, baseline];
+---
+
+<div data-ownership-calculator data-inputs={JSON.stringify(inputs)}>
+  <section class="litter-box-section tco-workspace" aria-labelledby="scenario-heading">
+    <div class="litter-box-card">
+      <h2 id="scenario-heading">Your cost estimate</h2>
+      <p class="litter-box-note">Monthly amounts are in USD per cat. The estimate uses the cost of one box at every cat count.</p>
+      <form class="tco-form" hidden>
+        <div class="tco-control-row">
+          <label>
+            Years of ownership
+            <select name="years">
+              {[1, 3, 5].map(years => <option value={years} selected={scenario.years === years}>{years} {years === 1 ? 'year' : 'years'}</option>)}
+            </select>
+          </label>
+          <label>
+            Number of cats
+            <select name="catCount">
+              {[1, 2, 3, 4].map(count => <option value={count} selected={scenario.catCount === count}>{count} {count === 1 ? 'cat' : 'cats'}</option>)}
+            </select>
+          </label>
+          <label>
+            Loose litter budget
+            <input name="monthlyLitter" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Use default" aria-describedby="loose-litter-note" />
+            <small id="loose-litter-note">Uses catalog rates or {usd.format(baseline.monthlyLitterPerCatUsd)} where missing. Applies to the manual box too.</small>
+          </label>
+          <label>
+            Liners, bags, and filters budget
+            <input name="monthlyLiners" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Use catalog rates" aria-describedby="liner-budget-note" />
+            <small id="liner-budget-note">Replaces catalog rates for automatic boxes. Crystal trays have their own cost.</small>
+          </label>
+        </div>
+        <label class="tco-checkbox">
+          <input type="checkbox" name="extendedWarranty" /> Include priced extended warranties
+        </label>
+        <details>
+          <summary>Manual box assumptions</summary>
+          <div class="tco-control-row tco-manual-controls">
+            <label>
+              Manual box price (USD)
+              <input name="manualHardware" type="number" min="0" step="0.01" inputmode="decimal" value={baseline.hardwareUsd} required />
+            </label>
+            <label>
+              Manual bags or liners budget
+              <input name="manualLiners" type="number" min="0" step="0.01" inputmode="decimal" value={baseline.monthlyLinersPerCatUsd} required />
+            </label>
+          </div>
+        </details>
+        <details>
+          <summary>Choose models to compare</summary>
+          <div class="tco-checklist">
+            {models.map(model => (
+              <label class="tco-checkbox"><input type="checkbox" name="model" value={model.slug} checked /> {model.label}</label>
+            ))}
+          </div>
+        </details>
+        <p data-invalid-budget class="litter-box-note" role="status" hidden>Enter a nonnegative amount in USD with up to two decimal places.</p>
+      </form>
+      <noscript><p class="litter-box-note">This is the default three-year estimate for one cat. JavaScript enables custom budgets and model selection.</p></noscript>
+    </div>
+
+    <div class="litter-box-card tco-breakdown">
+      <h2>Model breakdown</h2>
+      <label data-model-picker hidden>
+        Model
+        <select data-selected-model>
+          {modelOptions.map(model => <option value={model.slug} selected={model.slug === defaultModel}>{model.label}</option>)}
+        </select>
+      </label>
+
+      {modelOptions.map(model => {
+        const row = projections.get(model.slug)!;
+        return (
+          <div data-breakdown={model.slug} hidden={model.slug !== defaultModel}>
+            <h3>{model.label}</h3>
+            <p class="tco-breakdown-total litter-box-money" data-value="totalUsd" data-projected-total>{money(row.totalUsd, row.isLowerBound)}</p>
+            {model.kind === 'manual' ? (
+              <p class="litter-box-note">{baseline.basis} Set <time datetime={baseline.assumptionDate}>{baseline.assumptionDate}</time>.</p>
+            ) : (
+              <p class="litter-box-note">
+                {model.hardwareSource ? <a href={model.hardwareSource.url}>Verified hardware MSRP</a> : 'Verified hardware MSRP unavailable'}.
+                Catalog checked <time datetime={model.lastVerified}>{model.lastVerified}</time>.
+              </p>
+            )}
+            <dl class="tco-line-items">
+              {lineItems.map(({ key, label, total }) => (
+                <div>
+                  <dt>{label}</dt>
+                  <dd class="litter-box-money" data-value={key} data-projected-total={total ? '' : undefined}>{money(row[key], total && row.isLowerBound)}</dd>
+                </div>
+              ))}
+            </dl>
+            {row.assumptions.litterBasis === 'included-in-tray' && <p class="litter-box-note">The crystal tray cost includes litter.</p>}
+            <p class="litter-box-note" data-gap-note hidden={!row.assumptions.missingMonthlyItemKeys.length}>Excludes supplies with missing prices or replacement rates.</p>
+            {model.kind === 'automatic' && model.extendedWarranty && (
+              <p class="litter-box-note">
+                Optional {model.extendedWarranty.months}-month coverage costs <a href={model.sources.get(model.extendedWarranty.sourceKey)?.url}>{usd.format(model.extendedWarranty.usd)}</a>.
+              </p>
+            )}
+            {model.kind === 'automatic' && model.monthlyItems.length > 0 && (
+              <details>
+                <summary>Catalog supply prices and usage</summary>
+                <ul class="tco-supply-list">
+                  {model.monthlyItems.map(item => {
+                    const source = model.sources.get(item.priceSourceKey ?? item.sourceKeys[0]);
+                    return (
+                      <li>
+                        {item.packUsd === null ? 'Pack price unavailable' : <a href={source?.url}>{money(item.packUsd)} per {item.unitsPerPack} {item.unit === 'each' ? 'units' : item.unit}</a>}.
+                        {' '}{item.basis}{item.optional && ' Optional supply, excluded from the projection.'}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </details>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="litter-box-section" aria-labelledby="ownership-heading">
+    <h2 id="ownership-heading">Ownership cost by model</h2>
+    <p class="tco-results-status" data-results-status role="status">{status}</p>
+    <p class="litter-box-note">Complete costs and the manual benchmark appear first, followed by lower bounds, then models without MSRP. Totals go from lowest to highest within each group.</p>
+    <p class="litter-box-note" data-lower-bound-note hidden={!defaultRows.some(row => row.isLowerBound)}>
+      ≥ marks totals that exclude supplies with missing prices or replacement rates.
+      <span data-budget-tip hidden>Enter a monthly liner, bag, and filter budget above to estimate those supplies.</span>
+    </p>
+    <div class="litter-box-table" role="region" aria-labelledby="ownership-heading" tabindex="0">
+      <table class="tco-results">
+        <thead>
+          <tr>
+            <th scope="col" class="sticky-model">Model</th>
+            <th scope="col">Verified hardware MSRP</th>
+            <th scope="col">Monthly supplies</th>
+            <th scope="col">Projected total</th>
+            <th scope="col">Vs. manual box</th>
+            <th scope="col">Retail offers</th>
+          </tr>
+        </thead>
+        <tbody data-model-results>
+          {defaultRows.map(row => {
+            const model = bySlug.get(row.slug);
+            return (
+              <tr data-tco-model={row.slug} data-lower-bound={row.isLowerBound ? '' : undefined} class:list={{ 'tco-baseline': row.isBaseline }}>
+                <th scope="row" class="sticky-model">
+                  {model?.label ?? baseline.label}
+                  <small class="tco-coverage-badge" data-cost-status>{tcoCoverageLabel(row)}</small>
+                </th>
+                <td>
+                  {model?.hardwareSource ? (
+                    <a class="litter-box-money" href={model.hardwareSource.url} data-value="hardwareUsd">{money(row.hardwareUsd)}</a>
+                  ) : <span class="litter-box-money" data-value="hardwareUsd">{money(row.hardwareUsd)}</span>}
+                  {model ? (
+                    <small>Checked <time datetime={model.lastVerified}>{model.lastVerified}</time></small>
+                  ) : <small>Editable estimate</small>}
+                </td>
+                <td>
+                  <span class="litter-box-money" data-value="monthlyTotalUsd" data-projected-total>{money(row.monthlyTotalUsd, row.isLowerBound)}</span>
+                  <small data-gap-note hidden={!row.assumptions.missingMonthlyItemKeys.length}>Partial supply costs</small>
+                </td>
+                <td>
+                  <strong class="litter-box-money" data-value="totalUsd" data-projected-total>{money(row.totalUsd, row.isLowerBound)}</strong>
+                  <div class="litter-box-track tco-scale" aria-hidden="true" hidden={row.totalUsd === null}>
+                    <span data-cost-bar style={`--bar-width: ${(row.totalUsd ?? 0) / maxTotal * 100}%`}></span>
+                  </div>
+                </td>
+                <td class="litter-box-money" data-delta>{row.isBaseline ? 'Benchmark' : money(row.deltaVsBaselineUsd, row.isLowerBound, true)}</td>
+                <td class="tco-offers">
+                  {model ? <OfferButtons productKey={model.slug} pageSlug={pageSlug} position={`table-${model.slug}`} disclosure="article" includeClickref unavailableLabel="No retailer offer" /> : '—'}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+  import { compareTcoInputs, DEFAULT_MANUAL_BASELINE } from '../lib/litter-box-tco.mjs';
+  import { formatTcoAmount as money, tcoCoverageLabel } from '../lib/litter-box-cost';
+
+  const calculator = document.querySelector<HTMLElement>('[data-ownership-calculator]');
+  const form = calculator?.querySelector<HTMLFormElement>('form');
+  const table = calculator?.querySelector<HTMLElement>('[data-model-results]');
+  const picker = calculator?.querySelector<HTMLElement>('[data-model-picker]');
+  const selection = picker?.querySelector<HTMLSelectElement>('select');
+
+  if (calculator && form && table && picker && selection) {
+    const models: Parameters<typeof compareTcoInputs>[0] = JSON.parse(calculator.dataset.inputs ?? '[]');
+    const baseline = DEFAULT_MANUAL_BASELINE;
+    const rowsBySlug = new Map(Array.from(table.querySelectorAll<HTMLElement>('[data-tco-model]'), row => [row.dataset.tcoModel, row]));
+    const breakdowns = new Map(Array.from(calculator.querySelectorAll<HTMLElement>('[data-breakdown]'), panel => [panel.dataset.breakdown, panel]));
+    const status = calculator.querySelector<HTMLElement>('[data-results-status]');
+    const budgetError = form.querySelector<HTMLElement>('[data-invalid-budget]');
+    const lowerBoundNote = calculator.querySelector<HTMLElement>('[data-lower-bound-note]');
+    const budgetTip = lowerBoundNote?.querySelector<HTMLElement>('[data-budget-tip]');
+
+    function updateAmounts(element: HTMLElement, projection: ReturnType<typeof compareTcoInputs>[number]) {
+      for (const cell of element.querySelectorAll<HTMLElement>('[data-value]')) {
+        const key = cell.dataset.value as keyof typeof projection;
+        const value = projection[key];
+        const isLowerBound = projection.isLowerBound && cell.hasAttribute('data-projected-total');
+        cell.textContent = money(typeof value === 'number' ? value : null, isLowerBound);
+      }
+      const gap = element.querySelector<HTMLElement>('[data-gap-note]');
+      if (gap) gap.hidden = !projection.assumptions.missingMonthlyItemKeys.length;
+    }
+
+    const render = () => {
+      const valid = form.checkValidity();
+      if (budgetError) budgetError.hidden = valid;
+      if (!valid) return;
+
+      const data = new FormData(form);
+      const optionalNumber = (name: string) => data.get(name) === '' ? null : Number(data.get(name));
+      const years = Number(data.get('years'));
+      const catCount = Number(data.get('catCount'));
+      const shown = new Set(data.getAll('model'));
+      const shownModels = models.filter(model => shown.has(model.slug));
+      const projections = compareTcoInputs(shownModels, {
+        years, catCount,
+        monthlyLitterPerCatUsd: optionalNumber('monthlyLitter'),
+        monthlyLinersPerCatUsd: optionalNumber('monthlyLiners'),
+        includeExtendedWarranty: data.has('extendedWarranty'),
+      }, {
+        ...baseline,
+        hardwareUsd: Number(data.get('manualHardware')),
+        monthlyLinersPerCatUsd: Number(data.get('manualLiners')),
+      });
+      const maxTotal = Math.max(1, ...projections.map(row => row.totalUsd ?? 0));
+
+      shown.add(baseline.slug);
+      for (const [slug, row] of rowsBySlug) row.hidden = !shown.has(slug ?? '');
+      for (const option of selection.options) option.disabled = !shown.has(option.value);
+      if (!shown.has(selection.value)) selection.value = shownModels[0]?.slug ?? baseline.slug;
+      for (const [slug, panel] of breakdowns) panel.hidden = slug !== selection.value;
+
+      for (const projection of projections) {
+        const row = rowsBySlug.get(projection.slug);
+        const panel = breakdowns.get(projection.slug);
+        if (panel) updateAmounts(panel, projection);
+        if (!row) continue;
+
+        updateAmounts(row, projection);
+        row.toggleAttribute('data-lower-bound', projection.isLowerBound);
+        const coverage = row.querySelector('[data-cost-status]');
+        const bar = row.querySelector<HTMLElement>('[data-cost-bar]');
+        const delta = row.querySelector('[data-delta]');
+        if (coverage) coverage.textContent = tcoCoverageLabel(projection);
+        if (bar) bar.style.setProperty('--bar-width', `${(projection.totalUsd ?? 0) / maxTotal * 100}%`);
+        if (delta && !projection.isBaseline) {
+          delta.textContent = money(projection.deltaVsBaselineUsd, projection.isLowerBound, true);
+        }
+        table.append(row);
+      }
+
+      if (lowerBoundNote) lowerBoundNote.hidden = !projections.some(row => row.isLowerBound);
+      const availableCount = projections.filter(row => !row.isBaseline && row.totalUsd !== null).length;
+      const summary = `${years} ${years === 1 ? 'year' : 'years'} · ${catCount} ${catCount === 1 ? 'cat' : 'cats'} · ${availableCount} of ${shownModels.length} automatic models have a total`;
+      if (status && status.textContent !== summary) status.textContent = summary;
+    };
+
+    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('input', render);
+    selection.addEventListener('change', render);
+    form.hidden = false;
+    picker.hidden = false;
+    if (budgetTip) budgetTip.hidden = false;
+    render();
+  }
+</script>
+
+<style>
+  .tco-workspace {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .tco-workspace h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); }
+  .tco-control-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+  .tco-form, .tco-checklist { display: grid; gap: 0.85rem; }
+  .tco-manual-controls, .tco-checklist { margin-top: 0.85rem; }
+  label { display: grid; align-content: start; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; }
+  label small { color: var(--ink-soft); font-weight: 400; line-height: 1.35; }
+  :is(input[type='number'], select) {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--sage-700);
+    border-radius: 6px;
+    background: var(--cream-100);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 400;
+  }
+  .tco-checkbox { display: flex; align-items: baseline; gap: 0.55rem; font-weight: 500; }
+  .tco-checkbox input { width: 1.05rem; height: 1.05rem; flex: none; accent-color: var(--sage-900); }
+  summary { cursor: pointer; color: var(--sage-900); font-weight: 600; font-size: 0.88rem; }
+  .tco-breakdown h3 { margin: 1.15rem 0 0.35rem; }
+  .tco-breakdown-total { font: 500 clamp(1.6rem, 4vw, 2.5rem) / 1.2 'Fraunces Variable', 'Fraunces', serif; color: var(--sage-900); margin: 0 0 0.5rem; }
+  .tco-breakdown .litter-box-note { margin: 0.75rem 0; }
+  .tco-line-items div { display: flex; justify-content: space-between; gap: 0.75rem; border-bottom: 1px solid var(--line); padding: 0.3rem 0; font-size: 0.85rem; }
+  .tco-line-items dd { font-weight: 600; }
+  .tco-breakdown details { margin-top: 0.9rem; }
+  .tco-supply-list { padding: 0.5rem 0 0 1.1rem; font-size: 0.85rem; }
+  .tco-supply-list li + li { margin-top: 0.5rem; }
+  .tco-results-status { color: var(--sage-900); font-weight: 600; margin-bottom: 0.35rem; }
+  .tco-results { min-width: 49rem; }
+  .tco-results .sticky-model { min-width: 9rem; }
+  .tco-results small { display: block; margin-top: 0.15rem; font-weight: 400; }
+  .tco-results .tco-coverage-badge { width: fit-content; margin-top: 0.3rem; padding: 0.12rem 0.4rem; border-radius: 4px; background: var(--sage-50); color: var(--sage-900); font-weight: 600; }
+  .tco-results [data-lower-bound] .tco-coverage-badge { background: var(--terra-100); color: var(--terra-700); }
+  .tco-baseline > * { background: var(--sage-50); }
+  .tco-results .tco-baseline .sticky-model { background: var(--sage-50); }
+  .tco-scale { margin-top: 0.45rem; height: 0.4rem; }
+  :is(.tco-baseline, [data-lower-bound]) .tco-scale span { background: var(--terra-500); }
+  .tco-offers { min-width: 11rem; }
+  .tco-offers :global([data-affiliate-gap]) { color: var(--ink-soft); font-size: 0.82rem; }
+  @media (width < 760px) {
+    .tco-workspace { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (width < 440px) {
+    .tco-control-row { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
