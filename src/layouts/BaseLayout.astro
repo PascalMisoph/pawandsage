@@ -178,7 +178,12 @@ const siteSchemas = [
     </script>
     <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="8c9f1838-9f01-4fe0-ad14-077443c97ca5" data-domains="www.pawandsage.com"></script>
     <meta name="author" content={PERSON.name} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#3d4a3d" />
     <link rel="canonical" href={canonicalURL} />
     {resourceHints.map((hint) => <link {...hint} />)}
     <meta name="robots" content={robotsContent} />

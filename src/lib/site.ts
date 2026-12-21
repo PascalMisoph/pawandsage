@@ -5,7 +5,7 @@ export const SITE_TAGLINE = SITE_TAGLINE_LINES.join(' ');
 export const SITE_DESCRIPTION =
   'A calm, considered guide to understanding the cat in your home.';
 export const SITE_LANGUAGE = 'en-US';
-export const SITE_LOGO = '/favicon.svg';
+export const SITE_LOGO = '/icon-512.png';
 
 export const ORGANIZATION_ID = `${SITE_URL}#organization`;
 export const WEBSITE_ID = `${SITE_URL}#website`;

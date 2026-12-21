@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" fill="#3d4a3d" rx="20"/>
-  <text x="50" y="68" font-family="Georgia, serif" font-size="56" font-weight="500" fill="#faf6ef" text-anchor="middle" font-style="italic">p</text>
+  <rect width="100" height="100" rx="20" fill="#3d4a3d"/>
+  <g fill="#faf6ef">
+    <ellipse cx="30" cy="46.5" rx="6.1" ry="8.5" transform="rotate(-23 30 46.5)"/>
+    <ellipse cx="42" cy="34.8" rx="6.6" ry="9.6" transform="rotate(-8 42 34.8)"/>
+    <ellipse cx="58" cy="34.8" rx="6.6" ry="9.6" transform="rotate(8 58 34.8)"/>
+    <ellipse cx="70" cy="46.5" rx="6.1" ry="8.5" transform="rotate(23 70 46.5)"/>
+    <path d="M50 46.2 C56 46.2 58.2 50 61.2 53.6 C63.6 56.4 68.7 59 68.7 65.2 C68.7 70.7 65 74.3 59.4 74.3 C56.1 74.3 53.7 73.1 50 73.1 C46.3 73.1 43.9 74.3 40.6 74.3 C35 74.3 31.3 70.7 31.3 65.2 C31.3 59 36.4 56.4 38.8 53.6 C41.8 50 44 46.2 50 46.2 Z"/>
+  </g>
 </svg>
