@@ -13,6 +13,7 @@ export const WEBSITE_ID = `${SITE_URL}#website`;
 export const ORGANIZATION = {
   id: ORGANIZATION_ID,
   name: SITE_NAME,
+  alternateName: ['Paw and Sage', 'pawandsage.com'] as const,
   legalName: 'Paw & Sage',
   url: SITE_URL,
   email: 'hello@pawandsage.com',
