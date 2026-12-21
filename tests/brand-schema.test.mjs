@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { dev } from 'astro';
 
-test('Organization and WebSite JSON-LD contain both brand alternate names', async (t) => {
+test('JSON-LD contains both brand alternate names and the Person LinkedIn profile', async (t) => {
   const server = await dev({
     root: new URL('../', import.meta.url),
     logLevel: 'error',
@@ -23,4 +23,9 @@ test('Organization and WebSite JSON-LD contain both brand alternate names', asyn
     assert.ok(schema, `Missing ${type} JSON-LD`);
     assert.deepEqual(schema.alternateName, ['Paw and Sage', 'pawandsage.com']);
   }
+
+  const person = schemas.find((item) => item['@type'] === 'Person');
+  assert.ok(person, 'Missing Person JSON-LD');
+  assert.ok(Array.isArray(person.sameAs), 'Person sameAs must be an array');
+  assert.ok(person.sameAs.includes('https://www.linkedin.com/in/pascal-misoph'));
 });
