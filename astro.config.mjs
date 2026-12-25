@@ -7,6 +7,7 @@ import { getRegistryDigest } from './src/lib/merchants.mjs';
 import rehypeAffiliateLinks from './src/lib/rehype-affiliate-links.mjs';
 import rehypeFunnelBox from './src/lib/rehype-funnel-box.mjs';
 import rehypeTableScroll from './src/lib/rehype-table-scroll.mjs';
+import amazonTagsIntegration from './src/lib/amazon-tags-integration.mjs';
 
 // lastmod for blog posts in the sitemap: frontmatter `updatedDate ?? pubDate`.
 // Other pages (home, hubs, guides, about...) get no lastmod rather than a fake build time.
@@ -64,6 +65,7 @@ export default defineConfig({
         return item;
       },
     }),
+    amazonTagsIntegration(),
   ],
   markdown: {
     // Bump `version` whenever the plugin changes: it alters the config digest so

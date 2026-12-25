@@ -4,6 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { extname, join } from 'node:path';
 
 const output = 'dist';
+const labPositioning = /\b(?:product[-\s]+testing|test|product)\s+lab\b/i;
 
 test('JSON-LD contains both brand alternate names and the Person LinkedIn profile', async () => {
   async function schemasAt(path) {
@@ -46,6 +47,7 @@ test('author and methodology pages avoid claims of personal ownership or product
   for (const route of ['author/pascal-misoph', 'how-we-pick']) {
     const html = await readFile(join(output, route, 'index.html'), 'utf8');
     assert.doesNotMatch(html, /\b(?:two cats|we tested|in our home|hands-on)\b/i, route);
+    assert.doesNotMatch(html, labPositioning, route);
     t.diagnostic(`/${route}: 0 matches for “two cats” or testing claims`);
   }
 });
@@ -60,11 +62,12 @@ test('website text avoids the disallowed positioning phrase and review ratings s
       const file = join(entry.parentPath, entry.name);
       const content = await readFile(file, 'utf8');
       if (/decision\s+desk/i.test(content)) violations.push(`${file}: banned positioning phrase`);
+      if (root === output && labPositioning.test(content)) violations.push(`${file}: banned lab positioning`);
       if (root === output && /AggregateRating|ratingValue|"@type"\s*:\s*"Review"/.test(content)) {
         violations.push(`${file}: review ratings schema`);
       }
     }
   }
   assert.deepEqual(violations, []);
-  t.diagnostic('0 matches for “decision desk” or review ratings schema');
+  t.diagnostic('0 matches for banned positioning phrases or review ratings schema');
 });
