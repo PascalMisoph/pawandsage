@@ -32,6 +32,7 @@ export const ORGANIZATION_REFERENCE = {
 
 export const PERSON = {
   name: 'Pascal Paternoga',
+  alternateName: 'Pascal Misoph',
   givenName: 'Pascal',
   familyName: 'Paternoga',
   url: `${SITE_URL}/author/pascal-misoph`,

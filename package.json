@@ -31,7 +31,8 @@
     "demo:pinterest:studio": "remotion studio src/remotion/index.tsx",
     "demo:pinterest:render": "remotion render src/remotion/index.tsx PinterestApiUpgradeDemo \"PawAndSage-Vault/03-Pinterest/automation/demo-video/pinterest-api-upgrade-demo.mp4\"",
     "build": "astro build",
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/*.test.mjs && npm run check:updated-dates --",
+    "check:updated-dates": "node scripts/check-updated-dates.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "indexnow": "node scripts/indexnow.mjs"

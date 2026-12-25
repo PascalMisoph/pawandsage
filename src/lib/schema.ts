@@ -58,6 +58,7 @@ export function buildPersonSchema() {
     '@type': 'Person',
     '@id': PERSON.id,
     name: PERSON.name,
+    alternateName: PERSON.alternateName,
     givenName: PERSON.givenName,
     familyName: PERSON.familyName,
     url: PERSON.url,

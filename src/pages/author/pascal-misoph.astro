@@ -5,9 +5,7 @@ import { getBlogPosts } from '../../lib/posts';
 import { buildPersonSchema } from '../../lib/schema';
 import { PERSON, SITE_URL } from '../../lib/site';
 
-// Facts on this page come only from what Paw & Sage already states publicly (About page,
-// editorial policy). No invented credentials, pets or social profiles: `sameAs` stays empty
-// until real profile URLs exist.
+// The author bio draws on the About page, editorial policy, and details Pascal confirmed.
 const posts = (await getBlogPosts(({ data }) => !data.draft)).sort(
   (a, b) => (b.data.updatedDate ?? b.data.pubDate).valueOf() - (a.data.updatedDate ?? a.data.pubDate).valueOf(),
 );
@@ -58,6 +56,10 @@ const topics = [
       </p>
       <p>
         Paw &amp; Sage is written from Germany for cat lovers in the US. That is why product links point to Amazon.com and US retailers and prices are never hardcoded: they change too often to print.
+      </p>
+
+      <p>
+        I live with two cats of my own. Since getting married, I write as Pascal Paternoga, formerly Pascal Misoph.
       </p>
 
       <h2>How I research</h2>

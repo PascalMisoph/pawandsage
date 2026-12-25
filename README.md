@@ -110,6 +110,8 @@ draft: false                    # set true to hide
 ---
 ```
 
+Use `updatedDate` in `YYYY-MM-DD` format for substantive changes to an article. Avoid bulk date bumps. Run `npm run check:updated-dates` before submitting changes.
+
 ### 3. Write Markdown
 
 Standard Markdown works. Headers (`##`, `###`), lists, links, images, blockquotes — all rendered automatically.

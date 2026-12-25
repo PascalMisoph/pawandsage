@@ -33,7 +33,7 @@ if (!timeframe?.trim() || !sources?.length ||
 ---
 <section class="insights">
   <h2>Paw &amp; Sage Owner Insights</h2>
-  <p>We summarized external owner reviews and comments collected {timeframe}. Paw &amp; Sage did no independent hands-on testing. These selected accounts cannot establish how often a problem occurs.</p>
+  <p>We summarized external owner reviews and comments collected {timeframe}. These selected accounts cannot establish how often a problem occurs.</p>
   <ul>
     {sources.map(s => (
       <li>{s.url ? <a href={s.url}>{s.source}</a> : s.source} · {s.model} (n = {s.sampleSize})</li>

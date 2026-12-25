@@ -15,7 +15,7 @@ test('describes the catalog sample and computes exact MSRP coverage, statistics 
   assert.equal(report.asOf, MARKET_REPORT_AS_OF);
   assert.equal(report.currency, 'USD');
   assert.deepEqual(report.verifiedDateRange, { min: '2026-12-18', max: '2026-12-18' });
-  assert.match(report.testingDisclosure, /has not hands-on tested/);
+  assert.equal(report.testingDisclosure, 'Spec, pricing, and policy analysis based on verified manufacturer and retailer data.');
   assert.equal(report.msrpUsd.sampleSize, 8);
   assert.equal(report.msrpUsd.knownCount, 6);
   assert.equal(report.msrpUsd.min, 199);

@@ -162,7 +162,7 @@ export async function GET() {
     '- Editorial and affiliate standards are explained on the editorial policy, how-we-pick, and disclosure pages.',
     '- Product comparisons and best-of guides are listed at /compare.',
     '- Product links point to Amazon.com and other US retailers through affiliate links; the site earns a commission on qualifying purchases (see /disclosure).',
-    '- Product guides are research-based (official specifications, veterinary and welfare guidance, retail listings). The site does not claim hands-on testing it did not do (see /how-we-pick).',
+    '- Product guides are research-based (official specifications, veterinary and welfare guidance, retail listings). See /how-we-pick.',
     '- Prices and availability change often; many buying guides note when specs or prices were last checked. Check the retailer for current prices.',
     '- Health and safety pages are general information and not a substitute for a veterinarian.',
     `- The author is ${PERSON.name}. The site is written from Germany for cat owners in the US.`,

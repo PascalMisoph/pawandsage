@@ -50,7 +50,7 @@ The toys that actually work share one thing: they trigger the full hunting seque
 
 Before the list: "interactive" gets thrown around loosely in pet marketing. For this guide it means one of two things — either *you* control the toy (wand toys), or the toy moves on its own in an unpredictable way (electronic toys). A toy that sits still, no matter how many feathers it has, is not interactive.
 
-*We may earn a commission if you buy through links on this page, at no extra cost to you. We have not tested these toys hands-on. Picks are based on manufacturer specs, retailer listings and veterinary enrichment guidance, all linked in the sources.*
+*We may earn a commission if you buy through links on this page, at no extra cost to you. Picks are based on manufacturer specs, retailer listings and veterinary enrichment guidance, all linked in the sources.*
 
 ## Interactive Cat Toys Compared
 
@@ -208,7 +208,7 @@ Buying toys as gifts? Our [cat stocking stuffers](/blog/cat-stocking-stuffers) l
 
 ## How We Picked
 
-- **Not tested hands-on.** We have not tested these toys with our own cats. Picks are based on manufacturer specs and retailer listings, and we don't publish ratings or test results we didn't earn.
+- Picks are based on manufacturer specs and retailer listings, and we don't publish ratings or test results we didn't earn.
 - **Play guidance** follows the [FelineVMA guidance on indoor cats' physical and emotional needs](https://catvets.com/resource/2025-meeting-the-physical-and-emotional-needs-of-indoor-cats/) and the AAFP and ISFM environmental needs guidelines.
 - **Safety notes** come from VCA and the AAFP and ISFM guidelines. **Puzzle feeder picks** reuse the verified listings from our [puzzle feeder guide](/blog/best-puzzle-feeders-cats), with background from the JFMS food puzzle review and MSPCA-Angell.
 - **Prices** are not listed because they change often. Check today's price on each listing. Our [editorial policy](/editorial-policy) explains how we research and pick products.
