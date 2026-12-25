@@ -1,0 +1,45 @@
+---
+import { formatSafetyDate, safetyEntries, verdictLabels } from '../lib/safety';
+
+const { entry } = Astro.props as { entry: typeof safetyEntries[number] };
+const verdictSymbols = { toxic: '✕', caution: '!', safe: '✓' };
+---
+
+<article id={entry.id} data-safety-entry={entry.verdict} data-search={[entry.subject, ...entry.aliases, entry.scientificName].join(' ')}>
+  <header>
+    <h3>{entry.subject}</h3>
+    <span class:list={['verdict', entry.verdict]}><span aria-hidden="true">{verdictSymbols[entry.verdict]}</span> {verdictLabels[entry.verdict]}</span>
+  </header>
+  {entry.scientificName && <p><em>{entry.scientificName}</em></p>}
+  {entry.aliases.length > 0 && <p>Also called {entry.aliases.join(', ')}</p>}
+  <p>{entry.summary}</p>
+  {entry.symptoms.length > 0 && (
+    <>
+      <p class="list-label">Signs to watch for</p>
+      <ul>{entry.symptoms.map((sign) => <li>{sign}</li>)}</ul>
+    </>
+  )}
+  <p class="list-label">What to do now</p>
+  <ol>{entry.immediateAction.map((action) => <li>{action}</li>)}</ol>
+  <footer>
+    <p>Source: {entry.sources.map((source, index) => (
+      <>{index > 0 && ' · '}<a href={source.url} rel="noopener" target="_blank">{source.name}</a></>
+    ))}</p>
+    <p>Last reviewed <time datetime={entry.checkedOn}>{formatSafetyDate(entry.checkedOn)}</time></p>
+    {entry.article && <p><a href={entry.article}>Read the full guide →</a></p>}
+  </footer>
+</article>
+
+<style>
+  article { background: var(--cream-100); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; margin-block: 0.85rem; scroll-margin-top: 6rem; }
+  article:target { outline: 3px solid var(--terra-700); outline-offset: 2px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.45rem 0.85rem; }
+  header h3 { margin: 0; font-size: 1.35rem; }
+  .verdict { border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.9rem; font-weight: 700; }
+  .toxic { background: var(--terra-100); color: var(--terra-700); }
+  .caution { background: var(--cream-300); color: var(--ink); }
+  .safe { background: var(--sage-100); color: var(--sage-900); }
+  .list-label { margin-bottom: 0; font-weight: 700; }
+  ul, ol { margin-top: 0.25rem; }
+  footer { border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 0.9rem; }
+</style>

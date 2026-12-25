@@ -1,4 +1,5 @@
 ---
+import { safetyById } from '../lib/safety';
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import EmailCapture from '../components/EmailCapture.astro';
@@ -48,26 +49,19 @@ const { frontmatter, relatedPosts = [], itemList = [] } = Astro.props as {
     tags?: string[];
     sources?: { title: string; url: string; publisher?: string }[];
     faq?: { question: string; answer: string }[];
-    safety?: {
-      subject: string;
-      kind: 'plant' | 'food' | 'essential-oil';
-      verdict: 'safe' | 'caution' | 'toxic';
-      summary: string;
-      sourceName: string;
-      sourceUrl: string;
-      scientificName?: string;
-    };
   };
   relatedPosts?: RelatedPost[];
   clusterContext?: ClusterContext;
 };
 
 const { clusterContext } = Astro.props as { clusterContext?: ClusterContext };
-const { title, seoTitle, description, pubDate, updatedDate, category, readTime, heroImage, heroAlt = '', tags = [], sources = [], faq = [], safety } = frontmatter;
+const { title, seoTitle, description, pubDate, updatedDate, category, readTime, heroImage, heroAlt = '', tags = [], sources = [], faq = [] } = frontmatter;
 
 // Affiliate links in the frontmatter Sources list bypass the rehype plugin,
 // so tag them here with the same Umami attributes (position sources-N).
 const articleSlug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
+const scrambledEggs = safetyById.get('scrambled-eggs');
+const safety = scrambledEggs?.article === `/blog/${articleSlug}` ? scrambledEggs : undefined;
 const showHealthSourcingNote = category === 'health-safety' || isUrgentHealthPost(articleSlug);
 let sourceAffiliateCount = 0;
 const sourceLinks = sources.map((source) => {
@@ -224,7 +218,7 @@ const schema = [
           <p class="safety-result"><span class="safety-dot" aria-hidden="true"></span>{safety.subject}: <strong>{verdictText[safety.verdict]}</strong></p>
           {safety.scientificName && <p class="safety-sci"><em>{safety.scientificName}</em></p>}
           <p class="safety-summary">{safety.summary}</p>
-          <p class="safety-source">Source: <a href={safety.sourceUrl} rel="noopener" target="_blank">{safety.sourceName}</a> · <a href="/guides/is-it-safe-for-cats">All plants, foods and oils</a></p>
+          <p class="safety-source">Source: <a href={safety.sources[0].url} rel="noopener" target="_blank">{safety.sources[0].name}</a> · <a href="/guides/is-it-safe-for-cats#foods">All plants, foods and oils</a></p>
           <p class="safety-call">
             Think your cat ate or touched something toxic? Call your veterinarian or the ASPCA Animal Poison Control Center at <a href="tel:+18884264435">(888) 426-4435</a> (consultation fee may apply).
           </p>
@@ -599,15 +593,15 @@ const schema = [
   }
   .safety-verdict { border-radius: 12px; padding: 1.1rem 1.25rem; margin: 0 0 1.75rem; border: 1px solid; }
   .safety-verdict p { margin: 0.25rem 0; }
-  .safety-toxic { background: #fbece8; border-color: #e3b0a5; }
-  .safety-caution { background: #fdf5e2; border-color: #e8cf94; }
-  .safety-safe { background: #edf6ee; border-color: #a9d1ae; }
+  .safety-toxic { background: var(--terra-100); border-color: var(--terra-700); }
+  .safety-caution { background: var(--cream-300); border-color: var(--line); }
+  .safety-safe { background: var(--sage-100); border-color: var(--line); }
   .safety-label { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
   .safety-result { font-size: 1.15rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
   .safety-dot { width: 0.85rem; height: 0.85rem; border-radius: 50%; display: inline-block; flex: none; }
-  .safety-toxic .safety-dot { background: #c0392b; }
-  .safety-caution .safety-dot { background: #d99a00; }
-  .safety-safe .safety-dot { background: #2e8b47; }
+  .safety-toxic .safety-dot { background: var(--terra-700); }
+  .safety-caution .safety-dot { background: var(--ink); }
+  .safety-safe .safety-dot { background: var(--sage-900); }
   .safety-sci { font-size: 0.9rem; color: var(--ink-soft); }
   .safety-summary { font-size: 0.98rem; }
   .safety-source, .safety-call { font-size: 0.85rem; }

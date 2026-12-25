@@ -13,12 +13,21 @@ test('sitemap contains exactly the indexable blog pages after consolidation', (t
   const built = readdirSync('dist/blog', { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => `/blog/${entry.name}`);
+  const noindex = JSON.parse(readFileSync('tests/fixtures/noindex-slugs.json', 'utf8'));
+  const noindexPaths = noindex.map((slug) => `/blog/${slug}`);
+  assert.equal(noindexPaths.length, 13);
+  assert.equal(built.length, 84);
+  assert.ok(sitemap.includes('/guides/is-it-safe-for-cats'));
   const indexable = built.filter((path) => {
     const html = readFileSync(`dist${path}/index.html`, 'utf8');
     return !/<meta name="robots" content="[^"]*\bnoindex\b/i.test(html);
   }).sort();
-  assert.equal(built.length - indexable.length, 0, 'Wave 2 should have no noindex articles');
-  assert.equal(listed.length, 113);
+  assert.deepEqual(built.filter((path) => !indexable.includes(path)).sort(), noindexPaths);
+  for (const path of noindexPaths) {
+    assert.match(readFileSync(`dist${path}/index.html`, 'utf8'), /<meta name="robots" content="noindex, follow">/);
+    assert.ok(!sitemap.includes(path), path);
+  }
+  assert.equal(listed.length, 71);
   assert.deepEqual(listed, indexable);
   t.diagnostic(`${listed.length} blog URLs, ${built.length - indexable.length} noindex articles`);
 });

@@ -27,6 +27,7 @@ faq:
   - question: "My cat stopped headbutting me. Should I worry?"
     answer: "VCA says losing interest could mean your cat isn't feeling well. If there are other behavior changes too, make a vet appointment."
 draft: false
+noindex: true
 ---
 **Quick answer:** Headbutting, also called **bunting**, is scent-sharing. VCA Animal Hospitals explains that cats have **glands on their cheeks, forehead and chin** that contain pheromones; when your cat headbutts you, they rub those pheromones on you and **accept you into their inner circle**. VCA calls it **a sign of trust**.
 

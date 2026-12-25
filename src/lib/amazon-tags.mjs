@@ -29,6 +29,9 @@ const automaticLitterBoxPages = new Set([
   '/tools/automatic-litter-box-finder',
 ]);
 
+// The inventory tracks blog slugs. Standalone guides map to a cluster by path.
+const pageClusters = { '/guides/is-it-safe-for-cats': 'Toxic Plants / Safety' };
+
 export function getAmazonTagForPath(pathname) {
   const path = pathname.replace(/\/$/, '');
   const slug = /^\/blog\/([^/]+)$/.exec(path)?.[1];
@@ -37,6 +40,7 @@ export function getAmazonTagForPath(pathname) {
     if (!cluster) throw new Error(`Missing Amazon topic cluster for ${slug}`);
     return tagByCluster[cluster];
   }
+  if (Object.hasOwn(pageClusters, path)) return tagByCluster[pageClusters[path]];
   return automaticLitterBoxPages.has(path) ? tagByCluster['Litter-Robot / Automatic Litter Boxes'] : AMAZON_TAG;
 }
 

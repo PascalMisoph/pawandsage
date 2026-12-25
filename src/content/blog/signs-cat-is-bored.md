@@ -91,7 +91,7 @@ Food can become the most exciting event of the day. When there is nothing else t
 
 - **Objects swept off surfaces.** Secure repeat targets with removable putty and give the cat an approved place to climb.
 - **Furniture scratched.** Put a high, stable [scratcher](/blog/best-cat-scratchers) at the damaged spot.
-- **Plants chewed.** Offer cat grass and check every plant against the ASPCA list. Keep lilies out of your home. Start with the [plant safety guide](/guides/is-it-safe-for-cats#plant).
+- **Plants chewed.** Offer cat grass and check every plant against the ASPCA list. Keep [true lilies and daylilies](/guides/is-it-safe-for-cats#lilies) out of your home.
 - **Repeat targets.** Keep deterrents away from food, water and resting areas.
 
 Try a 10–15 minute hunt in the morning, a puzzle meal, window time and an evening hunt with a catch and food at the end. Use vertical space in a small home. Punishing a cat after the damage does not teach a replacement behavior.

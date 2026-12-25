@@ -24,6 +24,7 @@ faq:
   - question: "How do I stop my cat kneading with claws?"
     answer: "Keep claws trimmed and give your cat a thick blanket as a designated kneading spot (AAHA). Don't punish; kneading is normal."
 draft: false
+noindex: true
 ---
 **Quick answer:** Kneading ("making biscuits") is **normal**. VCA Animal Hospitals and AAHA explain that **kittens knead their mother while nursing** to stimulate milk flow, and adult cats keep doing it to **recreate that feel-good state**, to **show affection**, and to **scent-mark** with glands in their paws. AAHA says it's a behavior you should let your cat express.
 

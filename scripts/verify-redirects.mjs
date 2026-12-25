@@ -22,14 +22,14 @@ export function containsId(node, id) {
 export function validateLocalRedirects() {
   const { redirects } = json('vercel.json');
   assert.deepEqual(redirects, json('tests/fixtures/approved-redirects.json'));
-  assert.equal(redirects.length, 71, 'Expected 25 Sprint 1, 1 legacy, 45 Wave 2');
+  assert.equal(redirects.length, 100, 'Expected 25 Sprint 1, 1 legacy, 45 Wave 2, 29 Wave 3');
   const sources = new Set(redirects.map(({ source }) => source));
   assert.equal(sources.size, redirects.length, 'Duplicate redirect sources');
 
   for (const { source, destination, permanent } of redirects) {
     assert.equal(permanent, true, source);
     assert.match(source, /^\/blog\/[a-z\d-]+$/);
-    assert.match(destination, /^\/blog\/[a-z\d-]+(?:#[a-z\d-]+)?$/);
+    assert.match(destination, /^\/(?:blog\/[a-z\d-]+|guides\/is-it-safe-for-cats)(?:#[a-z\d-]+)?$/);
     const slug = source.slice('/blog/'.length);
     for (const extension of ['md', 'mdx']) {
       assert.ok(!existsSync(new URL(`src/content/blog/${slug}.${extension}`, root)), `${source} still in content`);

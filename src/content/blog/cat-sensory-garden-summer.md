@@ -54,7 +54,7 @@ This is the half that matters most. Before any plant goes near your cat, check i
 - **Aloe, oleander, sago palm, foxglove, and many bulbs.**
 - **Most "decorative" houseplants** people assume are harmless — pothos, dieffenbachia, and philodendron are all toxic.
 
-For the full rundown of summer plant and garden hazards, see [summer dangers for cats](/blog/summer-dangers-for-cats).
+Before adding to your garden, check the [plant safety guide](/guides/is-it-safe-for-cats#plants).
 
 ## How to Set It Up
 

@@ -42,3 +42,15 @@ for (const [slug, id, required] of [
     if (id === 'tinsel') assert.ok(start < html.indexOf(affiliate));
   });
 }
+
+test('safety guide puts both emergency numbers before the lede and any affiliate content', () => {
+  const html = readFileSync('dist/guides/is-it-safe-for-cats/index.html', 'utf8');
+  const box = /<aside[^>]*role="note"[^>]*aria-labelledby="poison-help"[^>]*>[\s\S]*?<\/aside>/.exec(html);
+  assert.ok(box);
+  assert.match(box[0], /href="tel:\+18884264435"[^>]*>\(888\) 426-4435/);
+  assert.match(box[0], /href="tel:\+18557647661"[^>]*>\(855\) 764-7661/);
+  for (const marker of ['Look up a plant', affiliate, 'class="disclosure"']) {
+    const position = html.indexOf(marker, html.indexOf('<main'));
+    assert.ok(position === -1 || position >= box.index + box[0].length, marker);
+  }
+});

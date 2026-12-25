@@ -57,21 +57,6 @@ const AAHA_PLAY: PillarSource = {
   url: 'https://www.aaha.org/resources/how-often-should-you-play-with-your-cat/',
   publisher: 'American Animal Hospital Association (AAHA)',
 };
-const ASPCA_PLANTS: PillarSource = {
-  title: 'Toxic and Non-Toxic Plant List: Cats',
-  url: 'https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list',
-  publisher: 'ASPCA Animal Poison Control Center',
-};
-const ASPCA_FOODS: PillarSource = {
-  title: 'People Foods to Avoid Feeding Your Pets',
-  url: 'https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets',
-  publisher: 'ASPCA Animal Poison Control Center',
-};
-const MERCK_EO: PillarSource = {
-  title: 'Toxicoses From Essential Oils in Animals',
-  url: 'https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals',
-  publisher: 'Merck Veterinary Manual',
-};
 const VCA_KITTEN_LITTER: PillarSource = {
   title: 'How To Litter Train Your Kitten',
   url: 'https://vcahospitals.com/pediatric/kitten/behavior-training/how-to-litter-train-a-kitten',
@@ -173,7 +158,7 @@ export const pillars: Pillar[] = [
     title: 'Cat Behavior Guide: What Your Cat Is Telling You',
     seoTitle: 'Cat Behavior Guide: Why Cats Do What They Do',
     description:
-      'All Paw & Sage cat behavior guides in one place: staring, kneading, headbutting, night meowing, 3 AM wake-ups, biting, scratching, and when to see a vet.',
+      'Paw & Sage cat behavior guides for night meowing, 3 AM wake-ups, boredom and scratching, with advice on when to see a vet.',
     eyebrow: 'Pillar guide',
     intro: [
       'Most "weird" cat behavior has a sensible reason once you know how cats communicate: scent, routine, hunting instinct and a strong need to feel safe. These guides explain the common ones and the fixes that actually work.',
@@ -181,29 +166,14 @@ export const pillars: Pillar[] = [
     ],
     sections: [
       {
-        heading: 'Communication and affection',
-        blurb: {
-          before: 'Learn ',
-          slug: 'why-does-my-cat-headbutt-me',
-          anchor: 'why cats headbutt you',
-          after: ' and what other ways of saying hello can tell you.',
-        },
-        slugs: ['why-cat-stares-at-me', 'why-does-my-cat-headbutt-me', 'why-does-my-cat-knead', 'why-does-my-cat-stare-at-the-wall'],
-      },
-      {
         heading: 'Night-time behavior',
         blurb: 'Early wake-ups, night meowing and the evening zoomies.',
         slugs: ['why-cat-wakes-you-3am', 'how-to-tire-out-a-cat'],
       },
       {
         heading: 'Problem behavior and how to redirect it',
-        blurb: {
-          before: 'See ',
-          slug: 'why-cat-bites-when-petted',
-          anchor: 'why cats bite during petting',
-          after: ' and find ways to redirect behaviors like scratching furniture and knocking things over.',
-        },
-        slugs: ['why-cat-bites-when-petted', 'best-cat-scratchers'],
+        blurb: 'Find ways to redirect behaviors like scratching furniture and knocking things over.',
+        slugs: ['best-cat-scratchers'],
       },
       {
         heading: 'Mood, boredom and loneliness',
@@ -306,13 +276,8 @@ export const pillars: Pillar[] = [
     sections: [
       {
         heading: '1. Before the cat comes home',
-        blurb: {
-          before: 'Start with the supplies below. If you’re curious about your cat’s ancestry, learn ',
-          slug: 'best-cat-dna-tests',
-          anchor: 'what cat DNA tests can tell you',
-          after: ' before you buy a kit.',
-        },
-        slugs: ['new-kitten-checklist', 'best-gifts-for-cat-lovers', 'best-airline-approved-cat-carriers', 'best-cat-dna-tests'],
+        blurb: 'Start with the supplies below.',
+        slugs: ['new-kitten-checklist', 'best-gifts-for-cat-lovers', 'best-airline-approved-cat-carriers'],
       },
       {
         heading: '2. Litter box basics',
@@ -321,8 +286,8 @@ export const pillars: Pillar[] = [
       },
       {
         heading: '3. Safe home',
-        blurb: 'Plants, foods and household products to check.',
-        slugs: ['are-spider-plants-toxic-to-cats', 'is-pothos-toxic-to-cats', 'can-cats-drink-milk', 'holiday-plants-toxic-to-cats'],
+        blurb: 'Plants, foods and household products to check. Look up anything else in the Is it safe for cats? guide.',
+        slugs: ['best-catio-outdoor-cat-enclosures', 'cat-proof-christmas-tree', 'can-cats-eat-scrambled-eggs'],
       },
       {
         heading: '4. Everyday care',
@@ -349,16 +314,15 @@ export const pillars: Pillar[] = [
     title: 'Is It Safe for Cats? Plants, Foods and Essential Oils',
     seoTitle: 'Is It Safe for Cats? Plants, Foods & Essential Oils',
     description:
-      'Toxic or safe for cats? A traffic-light list of houseplants, people foods and essential oils, with verdicts from the ASPCA Animal Poison Control Center.',
+      'Toxic or safe for cats? 34 plants, foods and essential oils with warning signs, what to do now and sources from the ASPCA, Merck and Pet Poison Helpline.',
     eyebrow: 'Safety hub',
     intro: [
-      'Each entry below links to a short, sourced page: the verdict, what makes it risky, the signs to watch for and what to do. Plant verdicts follow the ASPCA Animal Poison Control Center\'s toxic and non-toxic plant database; foods and essential oils follow ASPCA, Pet Poison Helpline, VCA, Merck Veterinary Manual and Cornell guidance.',
+      "Look up a plant, food or essential oil and see what veterinary poison-control sources say: the verdict, why it matters, the signs to watch for and what to do now. Plant verdicts follow the ASPCA Animal Poison Control Center's plant database. Foods and essential oils follow the ASPCA, Pet Poison Helpline, VCA Animal Hospitals, the Merck Veterinary Manual, Cornell Feline Health Center and the FDA.",
       '"Non-toxic" on the ASPCA list does not mean "a good snack": even the ASPCA entry for the non-toxic money tree lists nausea, vomiting and loose stool as possible signs after a cat chews it.',
     ],
     vetNote: POISON_CONTROL_NOTE,
     sections: [],
-    categories: ['health-safety'],
-    alsoInclude: ['holiday-plants-toxic-to-cats', 'can-cats-eat-turkey-thanksgiving', 'summer-dangers-for-cats'],
+    categories: [],
     faq: [
       {
         question: 'What is the ASPCA poison control number?',
@@ -372,8 +336,16 @@ export const pillars: Pillar[] = [
         question: 'Which common houseplants are non-toxic to cats?',
         answer: 'The ASPCA lists spider plant, money tree (Pachira aquatica), moth orchids (Phalaenopsis), calathea, roses, basil and rosemary as non-toxic to cats. Pothos, snake plant, peace lily, monstera, aloe, jade, tulips and dracaena (including lucky bamboo) are listed as toxic.',
       },
+      {
+        question: 'Are lilies dangerous to cats?',
+        answer: 'Yes. The FDA and ASPCA warn that true lilies and daylilies can cause kidney failure. Call your veterinarian or an emergency clinic immediately after exposure, including contact with pollen or vase water.',
+      },
+      {
+        question: 'Does non-toxic mean my cat can eat it?',
+        answer: 'Even a plant the ASPCA lists as non-toxic can cause digestive upset. Its money tree entry lists nausea, vomiting and loose stool as possible signs.',
+      },
     ],
-    sources: [ASPCA_PLANTS, ASPCA_FOODS, MERCK_EO],
+    sources: [],
     image: '/blog/holiday-plants-toxic-to-cats-hero.png',
   },
 ];

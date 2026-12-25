@@ -34,16 +34,8 @@
     "best-cat-dental-treats",
     "best-senior-cat-food",
     "best-wet-cat-food",
-    "can-cats-drink-milk",
-    "can-cats-eat-cheese",
-    "can-cats-eat-onions-and-garlic",
-    "can-cats-eat-peanut-butter",
     "can-cats-eat-scrambled-eggs",
-    "can-cats-eat-tuna",
-    "can-cats-eat-turkey-thanksgiving",
-    "can-cats-eat-watermelon",
     "churu-vs-delectables",
-    "is-chocolate-toxic-to-cats",
     "kitten-milk-replacement"
   ],
   "Toys / Enrichment": [
@@ -63,28 +55,7 @@
     "tuft-and-paw-review"
   ],
   "Toxic Plants / Safety": [
-    "are-calatheas-toxic-to-cats",
-    "are-orchids-toxic-to-cats",
-    "are-peace-lilies-toxic-to-cats",
-    "are-roses-toxic-to-cats",
-    "are-spider-plants-toxic-to-cats",
-    "are-tulips-toxic-to-cats",
-    "cat-proof-christmas-tree",
-    "holiday-plants-toxic-to-cats",
-    "is-aloe-vera-toxic-to-cats",
-    "is-basil-safe-for-cats",
-    "is-eucalyptus-safe-for-cats",
-    "is-jade-plant-toxic-to-cats",
-    "is-lavender-safe-for-cats",
-    "is-lucky-bamboo-toxic-to-cats",
-    "is-money-tree-toxic-to-cats",
-    "is-monstera-toxic-to-cats",
-    "is-peppermint-oil-safe-for-cats",
-    "is-pothos-toxic-to-cats",
-    "is-rosemary-safe-for-cats",
-    "is-snake-plant-toxic-to-cats",
-    "is-tea-tree-oil-safe-for-cats",
-    "summer-dangers-for-cats"
+    "cat-proof-christmas-tree"
   ],
   "Behavior / Health": [
     "cat-not-covering-poop",

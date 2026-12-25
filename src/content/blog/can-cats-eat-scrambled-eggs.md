@@ -87,7 +87,7 @@ The egg is not the problem; the extras are.
 | Onion, garlic, chives | No | ASPCA: Alliums can damage red blood cells; cats are more susceptible than dogs |
 | Raw or runny egg | No | ASPCA: Salmonella, E. coli, vitamin absorption |
 
-For the onion family, see [can cats eat onions and garlic?](/blog/can-cats-eat-onions-and-garlic). For dairy, see [can cats drink milk?](/blog/can-cats-drink-milk)
+For the onion family, see [can cats eat onions and garlic?](/guides/is-it-safe-for-cats#onions-and-garlic). For dairy, see [can cats drink milk?](/guides/is-it-safe-for-cats#milk)
 
 ### How to make a cat-safe scrambled egg
 
@@ -118,6 +118,6 @@ Call your veterinarian if your cat vomits repeatedly, has diarrhea that does not
 
 ## More cat food safety
 
-Looking for other low-risk treats? Compare [can cats eat tuna?](/blog/can-cats-eat-tuna) and [can cats eat cheese?](/blog/can-cats-eat-cheese), or see the full traffic-light list of foods, plants and essential oils in our [cat safety hub](/guides/is-it-safe-for-cats).
+For other foods, check [can cats eat tuna?](/guides/is-it-safe-for-cats#tuna) and [can cats eat cheese?](/guides/is-it-safe-for-cats#cheese), or see the full traffic-light list of foods, plants and essential oils in our [cat safety hub](/guides/is-it-safe-for-cats).
 
 *Paw & Sage is not a veterinary practice, and this page does not replace advice from your veterinarian or a poison control center. Facts reflect the cited sources as checked in December 2026.*

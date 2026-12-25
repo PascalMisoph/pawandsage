@@ -3,7 +3,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import test from 'node:test';
 import { parse } from 'parse5';
-import { rewriteAmazonTag } from '../src/lib/amazon-tags.mjs';
+import { getAmazonTagForPath, rewriteAmazonTag } from '../src/lib/amazon-tags.mjs';
 
 const fallback = 'pawandsage21-20';
 const autoLitter = 'pawandsage-autolitter-20';
@@ -136,6 +136,7 @@ test('built Amazon URLs are well formed and use the expected page tracking ID', 
     const route = relative('dist', file).split(sep).join('/');
     const slug = /^blog\/([^/]+)\/index\.html$/.exec(route)?.[1];
     let expectedTags = toolPages.has(route) ? [fallback, autoLitter] : [fallback];
+    if (route === 'guides/is-it-safe-for-cats/index.html') expectedTags = [care];
     if (slug) {
       const tag = expected.get(slug);
       assert.ok(tag, `Unmapped blog slug: ${slug}`);
@@ -160,4 +161,8 @@ test('built Amazon URLs are well formed and use the expected page tracking ID', 
   t.diagnostic('Tracking ID | Amazon URLs (HTML links, JSON-LD and llms text) | Blog pages');
   for (const tag of validTags) t.diagnostic(`${tag} | ${links.get(tag)} | ${pages.get(tag)}`);
   t.diagnostic(exceptions.size ? [...exceptions].join('\n') : 'No amzn.to or non-US Amazon links found.');
+});
+
+test('the standalone safety guide maps to the care tag', () => {
+  assert.equal(getAmazonTagForPath('/guides/is-it-safe-for-cats'), care);
 });

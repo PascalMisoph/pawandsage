@@ -1,3 +1,4 @@
+import { safetyByKind, safetyPath, safetySections } from '../lib/safety';
 import { getBlogPosts, type BlogPost } from '../lib/posts';
 import { PERSON, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '../lib/site';
 
@@ -48,11 +49,6 @@ const MONEY_GROUPS: Group[] = [
     description: 'Fountain picks for cats that do not drink enough, plus placement and brand comparisons.',
     slugs: ['best-cat-water-fountains-cats-not-drinking-enough', 'where-to-put-cat-water-fountain'],
   },
-  {
-    heading: 'Deals',
-    description: 'Seasonal deal guides on which cat products are worth buying on sale.',
-    slugs: ['black-friday-cat-deals'],
-  },
 ];
 
 const QUESTION_SLUGS = [
@@ -63,8 +59,6 @@ const QUESTION_SLUGS = [
   'cat-nail-clippers-vs-grinder',
   'cat-wall-shelves-vs-cat-trees',
 ];
-
-const MAX_SAFETY_POSTS = 10;
 
 export async function GET() {
   const posts = (await getBlogPosts(({ data }) => !data.draft && !data.noindex)).sort(
@@ -110,10 +104,6 @@ export async function GET() {
     );
   }
 
-  const safetyPosts = posts
-    .filter((post) => post.data.safety && (post.data.safety.kind === 'plant' || post.data.safety.kind === 'food'))
-    .slice(0, MAX_SAFETY_POSTS);
-
   const body = [
     `# ${SITE_NAME}`,
     '',
@@ -144,8 +134,8 @@ export async function GET() {
     `- Is it safe for cats? Plants, foods and essential oils (hub): ${SITE_URL}/guides/is-it-safe-for-cats`,
     `- Health and safety category: ${SITE_URL}/categories/health-safety`,
     '',
-    'Most recent plant and food safety pages:',
-    ...safetyPosts.map(item),
+    ...safetySections.map(({ id, kind, label }) => `- ${label} (${safetyByKind[kind].length} entries): ${SITE_URL}${safetyPath}#${id}`),
+    `- Can cats eat scrambled eggs?: ${SITE_URL}/blog/can-cats-eat-scrambled-eggs`,
     '',
     `Full list of pages: ${SITE_URL}/sitemap.xml and ${SITE_URL}/blog`,
     '',

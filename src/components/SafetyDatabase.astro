@@ -1,0 +1,110 @@
+---
+import SafetyCard from './SafetyCard.astro';
+import { safetyByKind, safetyEntries, safetySections } from '../lib/safety';
+
+const holidayIds = new Set(['lilies', 'poinsettia', 'holly', 'mistletoe', 'amaryllis']);
+const filters = [['all', 'All'], ['toxic', 'Toxic'], ['caution', 'Use caution'], ['safe', 'Non-toxic']];
+---
+
+<div data-safety-database>
+  <div data-safety-controls hidden>
+    <label for="safety-search">Search plants, foods and oils</label>
+    <input id="safety-search" type="search" placeholder="Try lily, pothos or tea tree" />
+    <div class="filters" role="group" aria-label="Filter by verdict">
+      {filters.map(([value, label]) => <button type="button" data-filter={value} aria-pressed={value === 'all' ? 'true' : 'false'}>{label}</button>)}
+    </div>
+    <p data-count role="status" aria-live="polite">Showing {safetyEntries.length} of {safetyEntries.length}</p>
+  </div>
+
+  <nav class="jumps" aria-label="On this page">
+    {safetySections.map(({ id, label, kind }) => <a href={`#${id}`}>{label} ({safetyByKind[kind].length})</a>)}
+    <a href="#related-guides">Related guides</a>
+    <a href="#faq">FAQ</a>
+    <a href="#sources">Sources</a>
+  </nav>
+
+  <p data-empty hidden>No match. If you're worried about something that isn't listed, call your veterinarian or the ASPCA Animal Poison Control Center.</p>
+
+  {safetySections.map(({ id, kind, label }) => (
+    <section id={id} data-safety-group>
+      <span id={kind}></span>
+      <h2>{label}</h2>
+      {kind === 'essential-oil' && (
+        <p>Merck says cats are deficient in the liver enzyme glucuronyl transferase. Never apply concentrated essential oils to your cat. The ASPCA and Merck advise running a diffuser only briefly in a room your cat cannot enter and ventilating the room afterward.</p>
+      )}
+      {safetyByKind[kind].filter((entry) => !holidayIds.has(entry.id)).map((entry) => <SafetyCard entry={entry} />)}
+      {kind === 'plant' && (
+        <section data-safety-group>
+          <h3 id="holiday-plants">Holiday plants</h3>
+          {safetyByKind.plant.filter((entry) => holidayIds.has(entry.id)).map((entry) => <SafetyCard entry={entry} />)}
+        </section>
+      )}
+    </section>
+  ))}
+</div>
+
+<script>
+  const database = document.querySelector<HTMLElement>('[data-safety-database]')!;
+  const controls = database.querySelector<HTMLElement>('[data-safety-controls]')!;
+  const input = database.querySelector<HTMLInputElement>('input')!;
+  const buttons = [...controls.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const cards = [...database.querySelectorAll<HTMLElement>('[data-safety-entry]')];
+  const groups = [...database.querySelectorAll<HTMLElement>('[data-safety-group]')];
+  const count = controls.querySelector<HTMLElement>('[data-count]')!;
+  const empty = database.querySelector<HTMLElement>('[data-empty]')!;
+  const normalize = (value: string) => value.toLocaleLowerCase('en-US').normalize('NFD').replace(/\p{M}/gu, '');
+  let verdict = 'all';
+
+  function update() {
+    const terms = normalize(input.value).trim().split(/\s+/);
+    let shown = 0;
+    for (const card of cards) {
+      const match = terms.every((term) => normalize(card.dataset.search ?? '').includes(term));
+      card.hidden = !match || (verdict !== 'all' && card.dataset.safetyEntry !== verdict);
+      if (!card.hidden) shown++;
+    }
+    for (const group of groups) group.hidden = !group.querySelector('[data-safety-entry]:not([hidden])');
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === verdict));
+    count.textContent = `Showing ${shown} of ${cards.length}`;
+    empty.hidden = shown !== 0;
+  }
+
+  input.addEventListener('input', update);
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      verdict = button.dataset.filter ?? 'all';
+      update();
+    });
+  }
+
+  function showJumpTarget() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !database.contains(target)) return;
+    const wasHidden = target.closest('[hidden]');
+    if (!wasHidden && !target.matches('[data-safety-entry]')) return;
+    input.value = '';
+    verdict = 'all';
+    update();
+    if (wasHidden) target.scrollIntoView();
+  }
+  window.addEventListener('hashchange', showJumpTarget);
+  window.addEventListener('pageshow', showJumpTarget);
+  database.querySelector('nav')?.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest('a');
+    if (!link || link.hash !== location.hash) return;
+    showJumpTarget();
+  });
+  controls.hidden = false;
+</script>
+
+<style>
+  label { display: block; font-weight: 700; }
+  input { width: 100%; min-height: 44px; margin-block: 0.4rem 0.75rem; border: 1px solid var(--line); border-radius: 8px; padding: 0.55rem 0.75rem; background: var(--cream-100); color: var(--ink); font: inherit; }
+  .filters, .jumps { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  button, .jumps a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 0.75rem; }
+  button { border: 1px solid var(--line); border-radius: 999px; background: var(--cream-100); color: var(--ink); font: inherit; cursor: pointer; }
+  button[aria-pressed='true'] { background: var(--sage-900); color: var(--cream-100); border-color: var(--sage-900); }
+  :is(button, input, a):focus-visible { outline: 3px solid var(--terra-700); outline-offset: 2px; }
+  :is(section, h3, span)[id] { scroll-margin-top: 6rem; }
+  [data-count] { color: var(--ink-soft); }
+</style>

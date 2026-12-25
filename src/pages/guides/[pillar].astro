@@ -7,7 +7,7 @@ import { buildCollectionPageSchema, buildFAQPageSchema } from '../../lib/schema'
 
 export async function getStaticPaths() {
   const posts = await getBlogPosts(({ data }) => !data.draft && !data.noindex);
-  return pillars.map((pillar) => ({ params: { pillar: pillar.slug }, props: { pillar, posts } }));
+  return pillars.filter(({ slug }) => slug !== 'is-it-safe-for-cats').map((pillar) => ({ params: { pillar: pillar.slug }, props: { pillar, posts } }));
 }
 
 const { pillar, posts } = Astro.props as { pillar: Pillar; posts: BlogPost[] };
@@ -35,26 +35,7 @@ const extras = posts
   )
   .sort((a, b) => a.data.title.localeCompare(b.data.title));
 
-// Safety hub: traffic-light table built from each page's `safety` frontmatter.
-const verdictOrder = { toxic: 0, caution: 1, safe: 2 } as const;
-const verdictLabel = { toxic: 'Toxic', caution: 'Caution', safe: 'Non-toxic / safe' } as const;
-const kindLabel = { plant: 'Plants', food: 'Foods and drinks', 'essential-oil': 'Essential oils' } as const;
-const safetyPosts = posts.filter((post) => post.data.safety && pillar.slug === 'is-it-safe-for-cats');
-const safetyGroups = (['plant', 'food', 'essential-oil'] as const)
-  .map((kind) => ({
-    kind,
-    label: kindLabel[kind],
-    rows: safetyPosts
-      .filter((post) => post.data.safety!.kind === kind)
-      .sort(
-        (a, b) =>
-          verdictOrder[a.data.safety!.verdict] - verdictOrder[b.data.safety!.verdict] ||
-          a.data.safety!.subject.localeCompare(b.data.safety!.subject),
-      ),
-  }))
-  .filter((group) => group.rows.length > 0);
-
-const allLinked = [...sections.flatMap((s) => s.posts), ...safetyPosts, ...extras];
+const allLinked = [...sections.flatMap((s) => s.posts), ...extras];
 const path = `/guides/${pillar.slug}`;
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -93,32 +74,6 @@ const schema = [
         </aside>
       )}
 
-      {safetyGroups.length > 0 && (
-        <nav class="toc" aria-label="On this page">
-          {safetyGroups.map((group) => <a href={`#${group.kind}`}>{group.label}</a>)}
-        </nav>
-      )}
-
-      {safetyGroups.map((group) => (
-        <section class="pillar-section">
-          <h2 id={group.kind}>{group.label}</h2>
-          <table class="safety-table">
-            <thead>
-              <tr><th scope="col">Is it safe?</th><th scope="col">Verdict</th><th scope="col">Why</th></tr>
-            </thead>
-            <tbody>
-              {group.rows.map((post) => (
-                <tr>
-                  <th scope="row"><a href={`/blog/${post.id}`}>{post.data.safety!.subject}</a></th>
-                  <td><span class={`verdict verdict-${post.data.safety!.verdict}`}>{verdictLabel[post.data.safety!.verdict]}</span></td>
-                  <td>{post.data.safety!.summary} <span class="src">Source: <a href={post.data.safety!.sourceUrl} rel="noopener" target="_blank">{post.data.safety!.sourceName}</a></span></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </section>
-      ))}
-
       {sections.map((section) => (
         <section class="pillar-section">
           <h2>{section.heading}</h2>
@@ -142,7 +97,7 @@ const schema = [
 
       {extras.length > 0 && (
         <section class="pillar-section">
-          <h2>{sections.length > 0 || safetyGroups.length > 0 ? 'More in this topic' : 'All guides'}</h2>
+          <h2>{sections.length > 0 ? 'More in this topic' : 'All guides'}</h2>
           <ul class="pillar-list">
             {extras.map((post) => (
               <li>
@@ -191,29 +146,15 @@ const schema = [
   .page-header .eyebrow { display: block; margin-bottom: 1rem; }
   .byline { font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.75rem; }
   .content-section { padding: 1rem 0 5rem; }
-  .vet-note { border-left: 4px solid #b5533c; background: #fbf1ec; padding: 1rem 1.2rem; border-radius: 8px; margin: 1.5rem 0; font-size: 0.98rem; }
-  .toc { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 1rem 0; font-size: 0.95rem; }
+  .vet-note { border-left: 4px solid var(--terra-700); background: var(--terra-100); padding: 1rem 1.2rem; border-radius: 8px; margin: 1.5rem 0; font-size: 0.98rem; }
   .pillar-section { margin-top: 2.5rem; }
   .section-blurb { color: var(--ink-soft); margin-top: -0.4rem; }
   .pillar-list { list-style: none; padding: 0; margin: 0; }
   .pillar-list li { padding: 0.7rem 0; border-bottom: 1px solid var(--line, #e7e1d8); }
   .pillar-list li a { font-weight: 600; }
   .pillar-desc { display: block; font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.2rem; line-height: 1.5; }
-  .safety-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
-  .safety-table th, .safety-table td { text-align: left; vertical-align: top; padding: 0.6rem 0.5rem; border-bottom: 1px solid var(--line, #e7e1d8); }
-  .safety-table thead th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
-  .safety-table .src { display: block; font-size: 0.8rem; color: var(--ink-soft); margin-top: 0.2rem; }
-  .verdict { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
-  .verdict-toxic { background: #f6d5cf; color: #8a2414; }
-  .verdict-caution { background: #f8e7c2; color: #7a5200; }
-  .verdict-safe { background: #d8ecd9; color: #1f5a2a; }
   .pillar-faq { border-bottom: 1px solid var(--line, #e7e1d8); padding: 0.6rem 0; }
   .pillar-faq summary { cursor: pointer; font-weight: 600; }
   .sources .small { font-size: 0.85rem; color: var(--ink-soft); }
   .other-guides { margin-top: 2.5rem; font-size: 0.92rem; }
-  @media (max-width: 640px) {
-    .safety-table thead { display: none; }
-    .safety-table tr { display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--line, #e7e1d8); }
-    .safety-table th, .safety-table td { display: block; border: 0; padding: 0.15rem 0; }
-  }
 </style>

@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import SafetyDatabase from '../../components/SafetyDatabase.astro';
+import { pillarBySlug, pillars } from '../../lib/pillars';
+import { buildCollectionPageSchema, buildFAQPageSchema } from '../../lib/schema';
+import { formatSafetyDate, safetyEntries, safetyPath, verdictLabels } from '../../lib/safety';
+
+const pillar = pillarBySlug['is-it-safe-for-cats'];
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Guides', path: '/start-here' },
+  { name: 'Is it safe for cats?', path: safetyPath },
+];
+const lastReviewed = safetyEntries.map(({ checkedOn }) => checkedOn).sort().at(-1)!;
+const related = [
+  ['/blog/can-cats-eat-scrambled-eggs', 'Can cats eat scrambled eggs?'],
+  ['/blog/cat-proof-christmas-tree', 'How to cat-proof a Christmas tree'],
+  ['/blog/cat-proof-christmas-tree#tinsel', 'What to do if your cat ate tinsel'],
+  ['/blog/cat-sensory-garden-summer', 'A cat-safe sensory garden'],
+  ['/blog/keep-cats-cool-without-ac#heatstroke', 'Heatstroke: signs and what to do now'],
+  ['/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety', 'Window and balcony safety'],
+  ['/blog/best-cat-brushes-for-shedding#cat-shampoo', "Flea shampoos and permethrin: what's safe"],
+];
+const sources = new Map<string, Set<string>>();
+for (const entry of safetyEntries) {
+  for (const { name, url } of entry.sources) {
+    if (!sources.has(name)) sources.set(name, new Set());
+    sources.get(name)!.add(url);
+  }
+}
+const schema = [
+  buildCollectionPageSchema({
+    name: pillar.title,
+    description: pillar.description,
+    path: safetyPath,
+    about: 'Cat poison safety: plants, foods and essential oils',
+    hasPart: safetyEntries.map(({ id, subject, verdict }) => ({
+      path: `${safetyPath}#${id}`,
+      name: `${subject}: ${verdictLabels[verdict]}`,
+    })),
+  }),
+  buildFAQPageSchema(pillar.faq),
+];
+---
+
+<BaseLayout title={pillar.seoTitle} description={pillar.description} breadcrumbs={breadcrumbs} schema={schema} image={pillar.image}>
+  <div class="container-narrow prose safety-page">
+    <Breadcrumbs items={breadcrumbs.map(({ name, path }, index) => ({ name, href: index < 2 ? path : undefined }))} />
+    <h1>{pillar.title}</h1>
+    <p class="byline">By <a href="/author/pascal-misoph" rel="author">Pascal Paternoga</a> · {safetyEntries.length} entries · Last reviewed <time datetime={lastReviewed}>{formatSafetyDate(lastReviewed)}</time></p>
+
+    <aside class="emergency" role="note" aria-labelledby="poison-help">
+      <strong id="poison-help">Think your cat ate, licked or touched something toxic?</strong>
+      <ol>
+        <li>Call your veterinarian, an emergency clinic, or the ASPCA Animal Poison Control Center at <a href="tel:+18884264435">(888) 426-4435</a> (a consultation fee may apply). Pet Poison Helpline is another 24/7 line at <a href="tel:+18557647661">(855) 764-7661</a> (an incident fee applies).</li>
+        <li>Do not make your cat vomit or give home remedies unless a veterinarian tells you to.</li>
+        <li>Keep the plant, label or package, and note the time and how much is missing.</li>
+      </ol>
+      <p><strong>Lilies are an emergency.</strong> Any contact with a true lily or daylily, including pollen or vase water, can cause kidney failure (FDA). <a href="#lilies">See lilies</a></p>
+    </aside>
+
+    {pillar.intro.map((paragraph) => <p>{paragraph}</p>)}
+    <SafetyDatabase />
+
+    <section id="related-guides">
+      <h2>Related guides</h2>
+      <ul>{related.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>
+    </section>
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      {pillar.faq.map(({ question, answer }) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+    </section>
+    <section id="sources">
+      <h2>Sources</h2>
+      {[...sources].sort(([a], [b]) => a.localeCompare(b, 'en-US')).map(([name, urls]) => (
+        <>
+          <h3>{name}</h3>
+          <ul>{[...urls].map((url) => {
+            const subjects = safetyEntries.filter((entry) => entry.sources.some((source) => source.url === url)).map(({ subject }) => subject);
+            return <li><a href={url} rel="noopener" target="_blank">{subjects.join(', ')}</a></li>;
+          })}</ul>
+        </>
+      ))}
+    </section>
+    <p>Paw &amp; Sage is not a veterinary practice. This list is general information and does not replace your veterinarian. See our <a href="/disclosure">disclosure</a>.</p>
+    <p>
+      Other guides:
+      {pillars.filter(({ slug }) => slug !== pillar.slug).map(({ slug, title }, index) => (
+        <>{index > 0 && ' · '}<a href={`/guides/${slug}`}>{title.split(':')[0]}</a></>
+      ))}
+    </p>
+  </div>
+</BaseLayout>
+
+<style>
+  .safety-page { padding-block: 0.75rem 4rem; overflow-wrap: anywhere; color: var(--ink); }
+  h1 { margin-block: 1rem 0.5rem; }
+  .byline { color: var(--ink-soft); font-size: 0.9rem; }
+  .emergency { border-left: 4px solid var(--terra-700); background: var(--terra-100); padding: 1rem; border-radius: 8px; }
+  .emergency p:last-child { margin-bottom: 0; }
+  section[id] { scroll-margin-top: 6rem; }
+  summary { display: list-item; min-height: 44px; padding-block: 0.6rem; cursor: pointer; font-weight: 700; }
+  details { border-bottom: 1px solid var(--line); }
+</style>

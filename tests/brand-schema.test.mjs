@@ -71,3 +71,13 @@ test('website text avoids the disallowed positioning phrase and review ratings s
   assert.deepEqual(violations, []);
   t.diagnostic('0 matches for banned positioning phrases or review ratings schema');
 });
+
+test('safety guide schema describes 34 entries without medical or review ratings markup', async () => {
+  const html = await readFile(join(output, 'guides/is-it-safe-for-cats/index.html'), 'utf8');
+  const schemas = Array.from(html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g),
+    ([, json]) => JSON.parse(json));
+  const collection = schemas.find((schema) => schema['@type'] === 'CollectionPage');
+  assert.equal(collection?.mainEntity?.numberOfItems, 34);
+  assert.equal(collection.mainEntity.itemListElement.length, 34);
+  assert.doesNotMatch(JSON.stringify(schemas), /"@type":"(?:Review|AggregateRating|MedicalWebPage)"|"ratingValue"/);
+});

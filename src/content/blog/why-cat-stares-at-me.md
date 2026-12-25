@@ -35,6 +35,7 @@ faq:
   - question: "Why does my kitten stare at me?"
     answer: "Kittens stare because they are learning your routines and everything around them is new. A wide-eyed, wiggling stare is often hunt mode before a pounce, so redirect it into play with a wand toy."
 draft: false
+noindex: true
 ---
 
 You're on the couch, halfway through a show, and you can feel it before you even look up.

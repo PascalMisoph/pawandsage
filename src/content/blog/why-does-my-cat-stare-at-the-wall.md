@@ -27,6 +27,7 @@ faq:
   - question: "What are the signs of dementia in cats?"
     answer: "Cornell lists disorientation, less interest in play, altered sleep, staring blankly at walls, indifference to food and water, litter box lapses and loud night vocalizing."
 draft: false
+noindex: true
 ---
 **Quick answer:** Most of the time it's harmless. VCA Animal Hospitals says cats have heightened senses and may be **seeing, hearing or feeling something you can't**, such as an insect, a sound in the wall, or ultraviolet light. But in cats **10 years or older**, Cornell Feline Health Center lists **long periods of staring blankly into space or at walls** among the signs of **cognitive dysfunction**, so a new habit in an older cat is worth a vet visit.
 

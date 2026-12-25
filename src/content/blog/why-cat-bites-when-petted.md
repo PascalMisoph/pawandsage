@@ -27,6 +27,7 @@ faq:
   - question: "When should I call a vet about petting bites?"
     answer: "Book a vet check if the biting is new, escalating, paired with hiding or appetite changes, or happens when you touch a specific body area. Pain can lower a cat's tolerance for touch."
 draft: false
+noindex: true
 ---
 
 Your cat is purring. You're petting her. Everything is fine.

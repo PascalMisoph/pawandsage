@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "calathea",
+    "subject": "Calathea (prayer plant)",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Calathea spp.",
+    "aliases": [
+      "prayer plant"
+    ],
+    "summary": "ASPCA: non-toxic to cats.",
+    "symptoms": [],
+    "immediateAction": [
+      "Call your veterinarian if vomiting persists or your cat stops eating."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "are-calatheas-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "jade-plant",
+    "subject": "Jade plant",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Crassula argentea",
+    "aliases": [
+      "money plant"
+    ],
+    "summary": "ASPCA: toxic to cats (unknown). Signs: vomiting, depression, incoordination.",
+    "symptoms": [
+      "Vomiting",
+      "Depression",
+      "Incoordination"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-jade-plant-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "lucky-bamboo",
+    "subject": "Lucky bamboo (Dracaena)",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Dracaena spp. (lucky bamboo is a dracaena)",
+    "aliases": [
+      "dracaena"
+    ],
+    "summary": "Lucky bamboo is a dracaena. ASPCA: toxic to cats (saponins). Signs: vomiting, drooling, dilated pupils.",
+    "symptoms": [
+      "Vomiting (occasionally with blood)",
+      "Depression",
+      "Anorexia (not eating)",
+      "Hypersalivation (drooling)",
+      "Dilated pupils"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena"
+      },
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/dracaena/"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-lucky-bamboo-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "money-tree",
+    "subject": "Money tree",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Pachira aquatica",
+    "aliases": [],
+    "summary": "ASPCA: non-toxic to cats. Mild stomach upset possible.",
+    "symptoms": [
+      "Nausea",
+      "Vomiting",
+      "Loose stool"
+    ],
+    "immediateAction": [
+      "Call your veterinarian if your cat keeps vomiting or stops eating."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-money-tree-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "monstera",
+    "subject": "Monstera (Swiss cheese plant)",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Monstera deliciosa",
+    "aliases": [
+      "Swiss cheese plant"
+    ],
+    "summary": "The ASPCA lists this plant as toxic to cats because it contains insoluble calcium oxalates.",
+    "symptoms": [
+      "Oral irritation",
+      "Intense burning and irritation of the mouth, tongue and lips",
+      "Excessive drooling",
+      "Vomiting",
+      "Difficulty swallowing"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "is-monstera-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "moth-orchid",
+    "subject": "Moth orchid (Phalaenopsis)",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Phalaenopsis sp.",
+    "aliases": [
+      "Phalaenopsis orchid"
+    ],
+    "summary": "ASPCA: non-toxic to cats.",
+    "symptoms": [],
+    "immediateAction": [
+      "Call your veterinarian if symptoms persist or you are unsure which plant was eaten."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "are-orchids-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "peace-lily",
+    "subject": "Peace lily",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Spathiphyllum",
+    "aliases": [],
+    "summary": "The ASPCA lists this plant as toxic to cats because it contains insoluble calcium oxalates.",
+    "symptoms": [
+      "Oral irritation",
+      "Intense burning and irritation of the mouth, tongue and lips",
+      "Excessive drooling",
+      "Vomiting",
+      "Difficulty swallowing"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-lily"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "are-peace-lilies-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "pothos",
+    "subject": "Pothos",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Epipremnum aureum",
+    "aliases": [
+      "golden pothos",
+      "devil's ivy",
+      "taro vine",
+      "ivy arum"
+    ],
+    "summary": "The ASPCA lists this plant as toxic to cats because it contains insoluble calcium oxalates.",
+    "symptoms": [
+      "Oral irritation",
+      "Intense burning and irritation of the mouth, tongue and lips",
+      "Excessive drooling",
+      "Vomiting",
+      "Difficulty swallowing"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-pothos-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "roses",
+    "subject": "Roses",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Rosa species",
+    "aliases": [
+      "true roses"
+    ],
+    "summary": "ASPCA: true roses (Rosa species) are non-toxic to cats. Bouquet lilies and look-alike 'roses' are the real risks.",
+    "symptoms": [],
+    "immediateAction": [
+      "Keep vase water and cut-flower food away from your cat."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "are-roses-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "snake-plant",
+    "subject": "Snake plant",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Sansevieria trifasciata",
+    "aliases": [
+      "mother-in-law's tongue",
+      "Dracaena trifasciata"
+    ],
+    "summary": "ASPCA: toxic to cats (saponins). Signs: nausea, vomiting, diarrhea.",
+    "symptoms": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhea"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-snake-plant-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "spider-plant",
+    "subject": "Spider plant",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Chlorophytum comosum",
+    "aliases": [
+      "airplane plant"
+    ],
+    "summary": "ASPCA: non-toxic to cats. Merck: chewing can cause short-lived vomiting, drooling or retching; deaths not reported.",
+    "symptoms": [
+      "Vomiting",
+      "Drooling",
+      "Retching",
+      "Short-term loss of appetite"
+    ],
+    "immediateAction": [
+      "Take the plant away.",
+      "Call your veterinarian if vomiting continues or your cat refuses food."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "are-spider-plants-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "tulips",
+    "subject": "Tulips",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Tulipa spp.",
+    "aliases": [],
+    "summary": "The ASPCA lists tulips as toxic to cats because of tulipalin A and B, most concentrated in the bulb.",
+    "symptoms": [
+      "Vomiting",
+      "Depression",
+      "Diarrhea",
+      "Hypersalivation"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "are-tulips-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "aloe-vera",
+    "subject": "Aloe vera",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Aloe vera",
+    "aliases": [
+      "aloe"
+    ],
+    "summary": "The ASPCA lists aloe as toxic to cats because it contains saponins and anthraquinones. Merck describes the digestive upset as usually mild to moderate.",
+    "symptoms": [
+      "Vomiting",
+      "Diarrhea",
+      "Loss of appetite",
+      "Lethargy"
+    ],
+    "immediateAction": [
+      "Move your cat away and remove any plant pieces you can safely reach.",
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to.",
+      "Bring the plant or a photo to the clinic."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "is-aloe-vera-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "basil",
+    "subject": "Basil",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Ocimum basilicum",
+    "aliases": [
+      "sweet basil",
+      "Thai basil"
+    ],
+    "summary": "ASPCA: the plant (incl. sweet and Thai basil) is non-toxic to cats. Concentrated essential oils are a separate risk (Merck, Pet Poison Helpline).",
+    "symptoms": [],
+    "immediateAction": [
+      "Keep concentrated basil oil and foods containing garlic away from your cat."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "is-basil-safe-for-cats",
+    "article": null
+  },
+  {
+    "id": "rosemary",
+    "subject": "Rosemary",
+    "kind": "plant",
+    "verdict": "safe",
+    "scientificName": "Rosmarinus officinalis",
+    "aliases": [],
+    "summary": "ASPCA: the plant is non-toxic to cats. Concentrated essential oils are a separate risk (Merck, Pet Poison Helpline).",
+    "symptoms": [],
+    "immediateAction": [
+      "Keep concentrated rosemary oil away from your cat."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "is-rosemary-safe-for-cats",
+    "article": null
+  },
+  {
+    "id": "lilies",
+    "subject": "True lilies and daylilies",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": "Lilium and Hemerocallis",
+    "aliases": [
+      "Easter lily",
+      "tiger lily",
+      "Asiatic lily",
+      "stargazer lily",
+      "lily"
+    ],
+    "summary": "The FDA and ASPCA warn that true lilies and daylilies can cause kidney failure in cats. Exposure can include pollen or vase water.",
+    "symptoms": [
+      "Decreased activity level",
+      "Drooling",
+      "Vomiting",
+      "Loss of appetite"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or an emergency clinic immediately.",
+      "Take the plant or a photo with you."
+    ],
+    "sources": [
+      {
+        "name": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/easter-lily"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "are-peace-lilies-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "poinsettia",
+    "subject": "Poinsettia",
+    "kind": "plant",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "The ASPCA holiday guidance describes mouth and stomach irritation. Sap can also irritate skin.",
+    "symptoms": [
+      "Mild to moderate irritation of the mouth and stomach"
+    ],
+    "immediateAction": [
+      "Wipe sap off the fur.",
+      "Call your veterinarian if a lot was eaten or if vomiting starts."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+      }
+    ],
+    "checkedOn": "2026-11-17",
+    "sourceSlug": "holiday-plants-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "holly",
+    "subject": "Holly",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "The ASPCA warns that holly and mistletoe can cause gastrointestinal upset and cardiovascular problems.",
+    "symptoms": [
+      "Gastrointestinal upset",
+      "Cardiovascular problems"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+      }
+    ],
+    "checkedOn": "2026-11-17",
+    "sourceSlug": "holiday-plants-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "mistletoe",
+    "subject": "Mistletoe",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "The ASPCA warns that holly and mistletoe can cause gastrointestinal upset and cardiovascular problems.",
+    "symptoms": [
+      "Gastrointestinal upset",
+      "Cardiovascular problems"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+      }
+    ],
+    "checkedOn": "2026-11-17",
+    "sourceSlug": "holiday-plants-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "amaryllis",
+    "subject": "Amaryllis",
+    "kind": "plant",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "The ASPCA lists amaryllis as toxic to cats. Keep bulbs, leaves and flowers out of reach.",
+    "symptoms": [
+      "Vomiting"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/amaryllis"
+      }
+    ],
+    "checkedOn": "2026-11-17",
+    "sourceSlug": "holiday-plants-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "tuna",
+    "subject": "Tuna",
+    "kind": "food",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "VCA: regular tuna is dangerous (mercury). Merck: large amounts of canned tuna linked to vitamin E deficiency (yellow fat disease). Rare treat only.",
+    "symptoms": [
+      "Wobbliness",
+      "Tremors",
+      "Painful belly"
+    ],
+    "immediateAction": [
+      "Call your veterinarian if your cat vomits repeatedly, stops eating or develops signs after eating a lot of fish."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/pediatric/kitten/health-wellness/human-foods-that-are-bad-for-kittens"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/mercury-poisoning/mercury-poisoning-in-animals"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "can-cats-eat-tuna",
+    "article": null
+  },
+  {
+    "id": "milk",
+    "subject": "Milk",
+    "kind": "food",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "Cornell advises against milk because many cats are lactose intolerant. The ASPCA warns that dairy can cause diarrhea and digestive upset.",
+    "symptoms": [
+      "Diarrhea"
+    ],
+    "immediateAction": [
+      "Offer fresh water instead. Call your veterinarian if diarrhea does not settle or vomiting repeats."
+    ],
+    "sources": [
+      {
+        "name": "Cornell Feline Health Center",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "can-cats-drink-milk",
+    "article": null
+  },
+  {
+    "id": "onions-and-garlic",
+    "subject": "Onions and garlic",
+    "kind": "food",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [
+      "alliums",
+      "chives",
+      "leeks"
+    ],
+    "summary": "PPH, ASPCA & Merck: Alliums (onion, garlic, chives, leeks) damage red blood cells (Heinz body anemia); cats are the most susceptible species.",
+    "symptoms": [
+      "Lethargy",
+      "Poor appetite",
+      "Fast breathing",
+      "Pale or yellow gums",
+      "Dark urine"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note what was eaten, how much and when.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/onion/"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals"
+      },
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "can-cats-eat-onions-and-garlic",
+    "article": null
+  },
+  {
+    "id": "cheese",
+    "subject": "Cheese",
+    "kind": "food",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "VCA: cheese is a treat many cats enjoy. ASPCA: dairy can cause digestive upset. Calorie-dense; tiny amounts only.",
+    "symptoms": [
+      "Diarrhea"
+    ],
+    "immediateAction": [
+      "Call your veterinarian if your cat vomits repeatedly or diarrhea does not settle."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/using-food-and-treats-for-training-cats"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "can-cats-eat-cheese",
+    "article": null
+  },
+  {
+    "id": "peanut-butter",
+    "subject": "Peanut butter",
+    "kind": "food",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "VCA: avoid xylitol foods such as some peanut butters. ASPCA: nuts are fatty (vomiting, diarrhea, pancreatitis). Poor treat choice.",
+    "symptoms": [
+      "Vomiting",
+      "Diarrhea"
+    ],
+    "immediateAction": [
+      "Check the label for xylitol.",
+      "If it contains xylitol, call your veterinarian or a pet poison control center immediately."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/using-food-and-treats-for-training-cats"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      }
+    ],
+    "checkedOn": "2026-12-12",
+    "sourceSlug": "can-cats-eat-peanut-butter",
+    "article": null
+  },
+  {
+    "id": "xylitol",
+    "subject": "Xylitol",
+    "kind": "food",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "The ASPCA and Pet Poison Helpline warn about xylitol poisoning. Dose and timing data come from dogs, and data in cats are limited.",
+    "symptoms": [
+      "Vomiting, lethargy and loss of coordination (reported in dogs)"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the product label so your veterinarian can check the ingredients."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      },
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/xylitol/"
+      }
+    ],
+    "checkedOn": "2026-12-12",
+    "sourceSlug": "can-cats-eat-peanut-butter",
+    "article": null
+  },
+  {
+    "id": "watermelon",
+    "subject": "Watermelon (seedless, no rind)",
+    "kind": "food",
+    "verdict": "safe",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "VCA: seedless watermelon is a safe treat. Plain flesh only, small cubes.",
+    "symptoms": [],
+    "immediateAction": [
+      "Offer only small pieces of plain flesh. Remove the rind and any seeds."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/using-food-and-treats-for-training-cats"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "can-cats-eat-watermelon",
+    "article": null
+  },
+  {
+    "id": "chocolate",
+    "subject": "Chocolate",
+    "kind": "food",
+    "verdict": "toxic",
+    "scientificName": null,
+    "aliases": [
+      "coffee",
+      "caffeine"
+    ],
+    "summary": "The ASPCA and Pet Poison Helpline warn that chocolate contains theobromine and caffeine. Coffee and other caffeine sources are also hazardous.",
+    "symptoms": [
+      "Vomiting",
+      "Diarrhea",
+      "Hyperactivity",
+      "Tremor",
+      "Seizure"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note what was eaten, how much and when.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      },
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/chocolate/"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-chocolate-toxic-to-cats",
+    "article": null
+  },
+  {
+    "id": "turkey",
+    "subject": "Turkey",
+    "kind": "food",
+    "verdict": "caution",
+    "scientificName": null,
+    "aliases": [],
+    "summary": "ASPCA guidance supports a small piece of cooked, unseasoned, boneless turkey. Skip bones, skin, gravy and stuffing.",
+    "symptoms": [
+      "Vomiting",
+      "Unsteady",
+      "Unusually quiet"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or the ASPCA Animal Poison Control Center if your cat ate bones, gravy or stuffing.",
+      "Note what and how much your cat ate. Do not induce vomiting unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+      }
+    ],
+    "checkedOn": "2026-11-17",
+    "sourceSlug": "can-cats-eat-turkey-thanksgiving",
+    "article": null
+  },
+  {
+    "id": "scrambled-eggs",
+    "subject": "Scrambled eggs (plain, cooked)",
+    "kind": "food",
+    "verdict": "safe",
+    "scientificName": null,
+    "aliases": [
+      "cooked eggs"
+    ],
+    "summary": "VCA: cooked eggs are a safe treat when unseasoned. ASPCA: avoid raw eggs (Salmonella, E. coli).",
+    "symptoms": [],
+    "immediateAction": [
+      "Serve only fully cooked, plain egg without seasoning."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/using-food-and-treats-for-training-cats"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      }
+    ],
+    "checkedOn": "2026-12-09",
+    "sourceSlug": "can-cats-eat-scrambled-eggs",
+    "article": "/blog/can-cats-eat-scrambled-eggs"
+  },
+  {
+    "id": "peppermint-oil",
+    "subject": "Peppermint oil and mint",
+    "kind": "essential-oil",
+    "verdict": "toxic",
+    "scientificName": "Mentha species",
+    "aliases": [
+      "mint",
+      "wintergreen",
+      "spearmint"
+    ],
+    "summary": "VCA: peppermint oil is poisonous to cats. ASPCA: mint plants are toxic (vomiting, diarrhea with large amounts).",
+    "symptoms": [
+      "Drooling, pawing at the mouth or face",
+      "Vomiting",
+      "Lethargy or weakness, muscle tremors",
+      "Difficulty breathing",
+      "Redness or burns on the lips, gums, tongue or skin"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note the amount and time of exposure.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/essential-oil-and-liquid-potpourri-poisoning-in-cats"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mint"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals"
+      },
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/news/essentials-essential-oils-around-pets"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-peppermint-oil-safe-for-cats",
+    "article": null
+  },
+  {
+    "id": "eucalyptus",
+    "subject": "Eucalyptus (plant and oil)",
+    "kind": "essential-oil",
+    "verdict": "toxic",
+    "scientificName": "Eucalyptus species",
+    "aliases": [
+      "eucalyptus oil"
+    ],
+    "summary": "ASPCA: toxic to cats (eucalyptol). PPH: concentrated oil can cause severe neurologic signs.",
+    "symptoms": [
+      "Drooling, pawing at the mouth or face",
+      "Vomiting",
+      "Lethargy or weakness, muscle tremors",
+      "Difficulty breathing",
+      "Redness or burns on the lips, gums, tongue or skin"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note the amount and time of exposure.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/eucalyptus"
+      },
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/eucalyptus/"
+      },
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/essential-oil-and-liquid-potpourri-poisoning-in-cats"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-eucalyptus-safe-for-cats",
+    "article": null
+  },
+  {
+    "id": "tea-tree-oil",
+    "subject": "Tea tree oil (melaleuca)",
+    "kind": "essential-oil",
+    "verdict": "toxic",
+    "scientificName": "Melaleuca alternifolia",
+    "aliases": [
+      "melaleuca oil"
+    ],
+    "summary": "PPH: even a few concentrated drops can cause severe poisoning, including liver failure in cats.",
+    "symptoms": [
+      "Drooling",
+      "Stumbling",
+      "Weakness",
+      "Tremor",
+      "Coma"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note the amount and time of exposure.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "Pet Poison Helpline",
+        "url": "https://www.petpoisonhelpline.com/poison/tea-tree-oil/"
+      },
+      {
+        "name": "Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-tea-tree-oil-safe-for-cats",
+    "article": null
+  },
+  {
+    "id": "lavender",
+    "subject": "Lavender (plant and oil)",
+    "kind": "essential-oil",
+    "verdict": "toxic",
+    "scientificName": "Lavandula angustifolia",
+    "aliases": [
+      "lavender oil"
+    ],
+    "summary": "The ASPCA lists lavender as toxic to cats. Avoid diffusing concentrated lavender oil where your cat can go.",
+    "symptoms": [
+      "Drooling, pawing at the mouth or face",
+      "Vomiting",
+      "Lethargy or weakness, muscle tremors",
+      "Difficulty breathing",
+      "Redness or burns on the lips, gums, tongue or skin"
+    ],
+    "immediateAction": [
+      "Call your veterinarian or a pet poison control center right away.",
+      "Keep the packaging and note the amount and time of exposure.",
+      "Do not make your cat vomit unless a veterinarian tells you to."
+    ],
+    "sources": [
+      {
+        "name": "ASPCA Animal Poison Control Center",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+      },
+      {
+        "name": "VCA Animal Hospitals",
+        "url": "https://vcahospitals.com/know-your-pet/essential-oil-and-liquid-potpourri-poisoning-in-cats"
+      }
+    ],
+    "checkedOn": "2026-11-18",
+    "sourceSlug": "is-lavender-safe-for-cats",
+    "article": null
+  }
+]

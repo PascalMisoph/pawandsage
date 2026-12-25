@@ -353,5 +353,150 @@
     "source": "/blog/furbo-vs-petcube",
     "destination": "/blog/best-cat-cameras#furbo-vs-petcube",
     "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-tuna",
+    "destination": "/guides/is-it-safe-for-cats#tuna",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-drink-milk",
+    "destination": "/guides/is-it-safe-for-cats#milk",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-onions-and-garlic",
+    "destination": "/guides/is-it-safe-for-cats#onions-and-garlic",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-cheese",
+    "destination": "/guides/is-it-safe-for-cats#cheese",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-peanut-butter",
+    "destination": "/guides/is-it-safe-for-cats#peanut-butter",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-watermelon",
+    "destination": "/guides/is-it-safe-for-cats#watermelon",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-chocolate-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#chocolate",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-eat-turkey-thanksgiving",
+    "destination": "/guides/is-it-safe-for-cats#turkey",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-peppermint-oil-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#peppermint-oil",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-orchids-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#moth-orchid",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-monstera-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#monstera",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-eucalyptus-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#eucalyptus",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-aloe-vera-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#aloe-vera",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-roses-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#roses",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-tea-tree-oil-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#tea-tree-oil",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-basil-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#basil",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-rosemary-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#rosemary",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-tulips-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#tulips",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-snake-plant-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#snake-plant",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-spider-plants-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#spider-plant",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-jade-plant-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#jade-plant",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-peace-lilies-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#peace-lily",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-money-tree-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#money-tree",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-lucky-bamboo-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#lucky-bamboo",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-pothos-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#pothos",
+    "permanent": true
+  },
+  {
+    "source": "/blog/are-calatheas-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#calathea",
+    "permanent": true
+  },
+  {
+    "source": "/blog/holiday-plants-toxic-to-cats",
+    "destination": "/guides/is-it-safe-for-cats#holiday-plants",
+    "permanent": true
+  },
+  {
+    "source": "/blog/summer-dangers-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#plants",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-lavender-safe-for-cats",
+    "destination": "/guides/is-it-safe-for-cats#lavender",
+    "permanent": true
   }
 ]

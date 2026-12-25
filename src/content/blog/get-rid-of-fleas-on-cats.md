@@ -55,6 +55,7 @@ faq:
   - question: "Can I use a tick product on my cat?"
     answer: "Only one your veterinarian recommends for cats. The CDC warns that cats are extremely sensitive to a variety of chemicals and that you should not apply any tick prevention product to a cat without first asking your veterinarian."
 draft: false
+noindex: true
 ---
 
 **Updated December 2026**

@@ -7,3 +7,5 @@ Run `npm test` to build the current worktree before checking redirects, URLs, li
 After building, run `node scripts/verify-redirects.mjs` to validate the local redirect config and built destinations. Pass a preview URL as the first argument to check live redirect statuses, exact destinations (including fragments), and destination responses.
 
 Wave 2 adds 45 permanent redirects and points the legacy enrichment redirect directly to its surviving section. The 183-article URL baseline stays fixed. The Amazon cluster snapshot covers the 113 surviving articles, and the updated-date allowlist contains the 26 merge targets against `c2b5f55`.
+
+Wave 3 adds 29 permanent redirects to the standalone safety guide. The Amazon cluster snapshot covers all 84 surviving articles. The noindex fixture lists the 13 articles excluded from the sitemap and discovery hubs. The live URL baseline and updated-date allowlist continue to anchor the checks.
