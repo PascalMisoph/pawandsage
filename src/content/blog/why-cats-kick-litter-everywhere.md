@@ -50,6 +50,6 @@ Covers do cut scatter, but Cornell notes that from the cat's point of view **cov
 
 ## Is it the litter?
 
-Many cats dislike dusty or scented litter (AAFP/ISFM-based guide), so a heavier, low-dust, unscented litter is worth trying. If you switch, do it gradually (Cornell); see [how to transition a cat to a new litter](/blog/how-to-transition-cat-to-new-litter).
+Many cats dislike dusty or scented litter (AAFP/ISFM-based guide), so a heavier, low-dust, unscented litter is worth trying. If you switch, do it gradually (Cornell); see [how to transition a cat to a new litter](/blog/best-cat-litter#switching).
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources and does not replace an exam by your veterinarian.*

@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { buildCollectionPageSchema } from '../lib/schema';
 
-const allPosts = (await getBlogPosts(({ data }) => !data.draft));
+const allPosts = (await getBlogPosts(({ data }) => !data.draft && !data.noindex));
 
 const isComparison = (id: string) =>
   /(?:^|-)vs(?:-|$)/.test(id) ||
@@ -23,12 +23,8 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
       'litter-robot-4-vs-5-vs-evo',
       'litter-robot-4-vs-petlibro-luma',
       'litter-robot-vs-neakasa-m1',
-      'petkit-pura-max-2-vs-litter-robot-4',
       'litter-robot-alternatives',
       'best-automatic-litter-box-multiple-cats',
-      'best-automatic-litter-box-under-200',
-      'litter-robot-black-friday-deal',
-      'litter-robot-3-vs-4',
       'how-to-clean-litter-robot-4',
     ],
   },
@@ -38,7 +34,6 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
     slugs: [
       'best-cat-litter',
       'best-litter-for-litter-robot',
-      'tofu-vs-clay-cat-litter',
       'really-great-cat-litter-vs-pidan',
       'pretty-litter-vs-tidy-cats',
       'tuft-and-paw-cove-vs-cubby',
@@ -53,8 +48,6 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
     title: 'Water fountains',
     blurb: 'Bowl versus fountain, brand matchups, and quiet multi-cat picks.',
     slugs: [
-      'catit-vs-petsafe-fountain',
-      'cat-water-bowl-vs-fountain-summer',
       'best-cat-water-fountains-cats-not-drinking-enough',
     ],
   },
@@ -77,10 +70,8 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
       'cat-wall-shelves-vs-cat-trees',
       'best-modern-cat-trees',
       'best-cat-scratchers',
-      'best-cat-wall-ideas-bored-indoor-cats',
       'best-interactive-cat-toys',
       'best-puzzle-feeders-cats',
-      'best-treat-dispenser-toys-indoor-cats',
       'silvervine-vs-catnip',
       'churu-vs-delectables',
       'cat-nail-clippers-vs-grinder',
@@ -92,11 +83,7 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
     blurb: 'Gift guides and an archive of Black Friday shopping advice and offers.',
     slugs: [
       'black-friday-cat-deals',
-      'cat-tree-black-friday-deals',
-      'best-cat-carrier-for-car-travel',
       'best-gifts-for-cat-lovers',
-      'gifts-for-new-cat-owners',
-      'cat-stocking-stuffers',
       'cat-advent-calendar',
     ],
   },
@@ -134,23 +121,15 @@ const bestFor: Record<string, string> = {
   'litter-robot-4-vs-5-vs-evo': 'Choosing among Whisker globe models by cat count, weight and camera features',
   'litter-robot-4-vs-petlibro-luma': 'Enclosed Litter-Robot 4 versus an open-top Petlibro box',
   'litter-robot-vs-neakasa-m1': 'Litter-Robot 4 versus the open-top Neakasa M1 Plus',
-  'petkit-pura-max-2-vs-litter-robot-4': 'Wanting clay or tofu flexibility in a mid-price smart box',
   'litter-robot-alternatives': 'Cheaper, open-top or large-cat self-cleaning options',
   'best-automatic-litter-box-multiple-cats': 'Two or more cats sharing one automatic box',
-  'best-automatic-litter-box-under-200': 'Trying self-cleaning without a $600–$800 outlay',
-  'litter-robot-black-friday-deal': 'Past Litter-Robot offers and how to judge a discount',
   'best-litter-for-litter-robot': 'Litter that Whisker says will sift in a Litter-Robot',
-  'tofu-vs-clay-cat-litter': 'Choosing a litter type for a regular box',
   'pretty-litter-vs-tidy-cats': 'Health-monitoring crystals versus scoopable clumping clay',
   'really-great-cat-litter-vs-pidan': 'Choosing between two tofu litters by bag size, formulas and where to buy',
   'tuft-and-paw-cove-vs-cubby': 'Tuft & Paw high-walled boxes: built-in tools or the simpler, cheaper box',
   'best-litter-box-for-cats-that-pee-high': 'Cats that stand to pee or spray urine over a normal rim',
-  'best-cat-carrier-for-car-travel': 'Seatbelt-ready carriers for holiday road trips',
-  'catit-vs-petsafe-fountain': 'The two classic starter fountains, plus a stainless third option',
-  'cat-water-bowl-vs-fountain-summer': 'Deciding whether a fountain is worth adding at all',
   'best-cat-water-fountains-cats-not-drinking-enough': 'Quiet, easy-clean or high-capacity fountain picks',
   'black-friday-cat-deals': '2026 Black Friday offers and year-round buying advice',
-  'cat-tree-black-friday-deals': 'Checking height, stability and sisal before a tree discount',
   'feliway-vs-comfort-zone': 'Choosing a calming diffuser formula',
   'silvervine-vs-catnip': 'Which plant attractant to try first',
   'churu-vs-delectables': 'Lickable treat tubes, calories and ingredients',

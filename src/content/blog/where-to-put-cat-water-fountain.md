@@ -116,6 +116,6 @@ This takes the guesswork out. Your cat's behavior is the data.
 
 A perfectly placed dirty fountain loses the whole point. Rinse the basin, change filters on schedule, and check the pump or water line regularly. If the fountain is annoying to clean, you will clean it less, and your cat will notice before you do.
 
-If you are still deciding whether a fountain is worth it at all, read [cat water bowl vs fountain](/blog/cat-water-bowl-vs-fountain-summer). For the full hydration plan, see [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+If you are still deciding whether a fountain is worth it at all, read [cat water bowl vs fountain](/blog/best-cat-water-fountains-cats-not-drinking-enough#bowl-vs-fountain). For the full hydration plan, see [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 Placement gets the cat to the water. Maintenance keeps them coming back.

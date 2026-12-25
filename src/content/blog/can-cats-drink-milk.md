@@ -87,7 +87,7 @@ Our [kitten milk replacement guide](/blog/kitten-milk-replacement) explains how 
 
 ## What should cats drink instead?
 
-Fresh, clean water. Cornell says cats should have access to clean, fresh water at all times. If your cat doesn't seem to drink much, our guide on [how to get a cat to drink more water](/blog/get-cat-to-drink-more-water) has ideas, and your veterinarian can check whether intake is normal.
+Fresh, clean water. Cornell says cats should have access to clean, fresh water at all times. If your cat doesn't seem to drink much, our guide on [how to get a cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers) has ideas, and your veterinarian can check whether intake is normal.
 
 ## How much is "a little"?
 

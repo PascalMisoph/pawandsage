@@ -5,11 +5,20 @@ import { getBlogPosts } from '../../lib/posts';
 import { buildPersonSchema } from '../../lib/schema';
 import { PERSON, SITE_URL } from '../../lib/site';
 
-// The author bio draws on the About page, editorial policy, and details Pascal confirmed.
-const posts = (await getBlogPosts(({ data }) => !data.draft)).sort(
-  (a, b) => (b.data.updatedDate ?? b.data.pubDate).valueOf() - (a.data.updatedDate ?? a.data.pubDate).valueOf(),
-);
-const latest = posts.slice(0, 12);
+const guideIds = [
+  'best-automatic-litter-box',
+  'litter-robot-4-vs-5-vs-evo',
+  'litter-robot-alternatives',
+  'best-cat-litter',
+  'best-cat-water-fountains-cats-not-drinking-enough',
+  'new-kitten-checklist',
+];
+const posts = await getBlogPosts(({ data }) => !data.draft && !data.noindex);
+const postsById = new Map(posts.map((post) => [post.id, post]));
+const guides = guideIds.flatMap((id) => {
+  const post = postsById.get(id);
+  return post ? [{ href: `/blog/${id}`, title: post.data.title }] : [];
+});
 const path = '/author/pascal-misoph';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -22,7 +31,6 @@ const schema = {
   name: `${PERSON.name}, founder of Paw & Sage`,
   url: `${SITE_URL}${path}`,
   inLanguage: 'en-US',
-  dateModified: new Date(latest[0]?.data.updatedDate ?? latest[0]?.data.pubDate ?? Date.now()).toISOString(),
   mainEntity: buildPersonSchema(),
 };
 const topics = [
@@ -52,19 +60,28 @@ const topics = [
   <section class="content-section">
     <div class="container-narrow prose">
       <p class="lede">
-        I started Paw &amp; Sage to write the cat guides I wanted to read: clear, calm, useful in the first paragraph, and honest about what is known and what is not.
+        I run Paw &amp; Sage to help you choose cat products that fit your cat, your home and your budget.
       </p>
       <p>
         Paw &amp; Sage is written from Germany for cat lovers in the US. That is why product links point to Amazon.com and US retailers and prices are never hardcoded: they change too often to print.
       </p>
 
       <p>
-        I live with two cats of my own. Since getting married, I write as Pascal Paternoga, formerly Pascal Misoph.
+        Since getting married, I write as Pascal Paternoga, formerly Pascal Misoph.
       </p>
 
-      <h2>How I research</h2>
+      <h2>What I do</h2>
       <p>
-        I write Paw &amp; Sage as an editor. I am not a veterinarian. For health and safety articles, I draw on published veterinary, poison-control and animal-welfare guidance and link the sources I use. These articles have not been reviewed by a licensed veterinarian.
+        I collect manufacturer specifications, manuals, warranty and return terms, and the recurring costs of liners, filters and refills. I check these details against official sources and organize them into comparison guides, finders and cost calculators.
+      </p>
+      <h2>What you can verify</h2>
+      <ul>
+        <li>Catalog specifications link to their sources and show when they were checked.</li>
+        <li>Cost tools show the formula and inputs so you can calculate with your own prices.</li>
+        <li>Summaries of public owner reports give the source, timeframe and sample size. They do not estimate failure rates.</li>
+      </ul>
+      <p>
+        I am not a veterinarian. For health and safety articles, I draw on published veterinary, poison-control and animal-welfare guidance and link the sources I use. These articles have not been reviewed by a licensed veterinarian.
       </p>
       <ul>
         <li><a href="https://www.aspca.org/pet-care/animal-poison-control" rel="noopener" target="_blank">ASPCA Animal Poison Control Center</a> and its toxic and non-toxic plant database</li>
@@ -76,7 +93,7 @@ const topics = [
         If you think your cat ate something toxic, call your veterinarian or the ASPCA Animal Poison Control Center at <a href="tel:+18884264435">(888) 426-4435</a> (a consultation fee may apply).
       </p>
       <p>
-        Product picks follow the process described in <a href="/how-we-pick">how we pick products</a>, and corrections and updates follow the <a href="/editorial-policy">editorial policy</a>. Some links are affiliate links; see the <a href="/disclosure">disclosure</a>.
+        Product picks follow the process described in <a href="/how-we-pick">how we pick products</a>, and corrections and updates follow the <a href="/editorial-policy">editorial policy</a>. Some links are affiliate links. See the <a href="/disclosure">disclosure</a>.
       </p>
 
       <h2>What I write about</h2>
@@ -89,17 +106,17 @@ const topics = [
         Outside the site, I also build <a href="/catplay">CatPlay</a>, a small iOS app for tracking cat behavior.
       </p>
 
-      <h2>Recently published and updated</h2>
+      <h2>Decision guides and datasets</h2>
       <ul class="latest-list">
-        {latest.map((post) => (
-          <li><a href={`/blog/${post.id}`}>{post.data.title}</a></li>
-        ))}
+        {guides.map((guide) => <li><a href={guide.href}>{guide.title}</a></li>)}
+        <li><a href="/tools/automatic-litter-box-finder">Automatic Litter Box Finder</a></li>
+        <li><a href="/tools/automatic-litter-box-cost-calculator">Automatic Litter Box Cost Calculator</a></li>
+        <li><a href="/reports/automatic-litter-box-market-report-2027">Automatic Litter Box Market Report 2027</a></li>
       </ul>
-      <p><a href="/blog">All {posts.length} articles</a></p>
 
-      <h2>Contact</h2>
+      <h2>Corrections</h2>
       <p>
-        Questions, corrections or a source I should read? Use the <a href="/contact">contact page</a>.
+        If a specification, price basis or policy looks wrong, email <a href="mailto:hello@pawandsage.com">hello@pawandsage.com</a>. I check it against the source and record substantive changes when I update the guide.
       </p>
     </div>
   </section>

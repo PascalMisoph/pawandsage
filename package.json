@@ -31,7 +31,7 @@
     "demo:pinterest:studio": "remotion studio src/remotion/index.tsx",
     "demo:pinterest:render": "remotion render src/remotion/index.tsx PinterestApiUpgradeDemo \"PawAndSage-Vault/03-Pinterest/automation/demo-video/pinterest-api-upgrade-demo.mp4\"",
     "build": "astro build",
-    "test": "node --test tests/*.test.mjs && npm run check:updated-dates --",
+    "test": "npm run build && node --test tests/*.test.mjs && npm run check:updated-dates -- --base fix/gsc-recovery-paket-1 --allow-file tests/fixtures/updated-date-allowlist.json && node scripts/verify-redirects.mjs",
     "check:updated-dates": "node scripts/check-updated-dates.mjs",
     "preview": "astro preview",
     "astro": "astro",

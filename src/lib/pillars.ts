@@ -122,20 +122,18 @@ export const pillars: Pillar[] = [
       {
         heading: '2. Set the box up the way cats prefer',
         blurb: 'Number, location, size and training: the setup rules veterinary guidelines agree on.',
-        slugs: ['how-many-litter-boxes-per-cat', 'where-to-put-litter-box', 'how-to-litter-train-a-kitten', 'best-litter-box-furniture', 'tuft-and-paw-cove-vs-cubby'],
+        slugs: ['how-to-clean-a-litter-box', 'new-kitten-checklist', 'best-litter-box-furniture', 'tuft-and-paw-cove-vs-cubby'],
       },
       {
         heading: '3. Keep it clean (and stop the smell)',
         blurb: 'Daily scooping, full litter changes and deep cleaning without chemicals cats hate.',
-        slugs: ['how-often-to-change-cat-litter', 'how-to-clean-a-litter-box', 'how-to-get-rid-of-litter-box-smell', 'how-to-clean-litter-robot-4'],
+        slugs: ['how-to-clean-a-litter-box', 'how-to-clean-litter-robot-4'],
       },
       {
         heading: '4. Choose and switch litter',
         blurb: 'Clay, tofu, corn or crystals, and how to change without a protest.',
         slugs: [
-          'how-to-transition-cat-to-new-litter',
           'best-cat-litter',
-          'tofu-vs-clay-cat-litter',
           'really-great-cat-litter-review',
           'really-great-cat-litter-vs-pidan',
           'worlds-best-cat-litter-review',
@@ -149,13 +147,10 @@ export const pillars: Pillar[] = [
         slugs: [
           'best-automatic-litter-box',
           'best-automatic-litter-box-multiple-cats',
-          'best-automatic-litter-box-under-200',
           'litter-robot-4-vs-5-vs-evo',
-          'litter-robot-3-vs-4',
           'litter-robot-alternatives',
           'litter-robot-vs-neakasa-m1',
           'litter-robot-4-vs-petlibro-luma',
-          'petkit-pura-max-2-vs-litter-robot-4',
         ],
       },
     ],
@@ -264,12 +259,12 @@ export const pillars: Pillar[] = [
       {
         heading: '2. Food as enrichment',
         blurb: 'Make meals a little harder and a lot more interesting.',
-        slugs: ['best-puzzle-feeders-cats', 'cat-puzzle-feeder-wet-food', 'best-treat-dispenser-toys-indoor-cats'],
+        slugs: ['best-puzzle-feeders-cats'],
       },
       {
         heading: '3. Vertical space, views and scratching',
         blurb: 'Climbing, perching and window watching for small and large homes.',
-        slugs: ['best-modern-cat-trees', 'cat-wall-shelves-vs-cat-trees', 'best-cat-wall-ideas-bored-indoor-cats', 'small-apartment-cat-enrichment-vertical-space', 'cat-window-perch', 'best-cat-scratchers'],
+        slugs: ['best-modern-cat-trees', 'cat-wall-shelves-vs-cat-trees', 'cat-window-perch', 'best-cat-scratchers'],
       },
       {
         heading: '4. Busy owners and cats home alone',
@@ -321,12 +316,12 @@ export const pillars: Pillar[] = [
           anchor: 'what cat DNA tests can tell you',
           after: ' before you buy a kit.',
         },
-        slugs: ['new-kitten-checklist', 'gifts-for-new-cat-owners', 'best-cat-carrier-for-car-travel', 'best-cat-dna-tests'],
+        slugs: ['new-kitten-checklist', 'best-gifts-for-cat-lovers', 'best-airline-approved-cat-carriers', 'best-cat-dna-tests'],
       },
       {
         heading: '2. Litter box basics',
         blurb: 'Training, setup and the right litter from day one.',
-        slugs: ['how-to-litter-train-a-kitten', 'how-many-litter-boxes-per-cat', 'where-to-put-litter-box', 'best-cat-litter'],
+        slugs: ['how-to-clean-a-litter-box', 'best-cat-litter'],
       },
       {
         heading: '3. Safe home',
@@ -336,7 +331,7 @@ export const pillars: Pillar[] = [
       {
         heading: '4. Everyday care',
         blurb: 'Nails, scratching, water and time alone.',
-        slugs: ['how-to-trim-cat-nails-at-home', 'how-to-stop-cat-scratching-furniture', 'get-cat-to-drink-more-water', 'can-i-leave-my-cat-alone-for-a-weekend'],
+        slugs: ['how-to-trim-cat-nails-at-home', 'how-to-stop-cat-scratching-furniture', 'best-cat-water-fountains-cats-not-drinking-enough', 'can-i-leave-my-cat-alone-for-a-weekend'],
       },
     ],
     categories: ['new-cat'],

@@ -66,7 +66,7 @@ If your cat pees over the edge while standing, a box with higher sides can help;
 
 ## Step 3: Check location and the other pets
 
-The AAFP/ISFM-based guide says cats prefer quiet, private places, away from busy areas and anywhere they can be cornered. Cornell asks whether another animal ambushes your cat in or near the box. Give the box more than one way out and keep boxes in different locations. The usual rule is **one box per cat, plus one**. More on placement in [where to put a litter box](/blog/where-to-put-litter-box) and [how many litter boxes per cat](/blog/how-many-litter-boxes-per-cat).
+The AAFP/ISFM-based guide says cats prefer quiet, private places, away from busy areas and anywhere they can be cornered. Cornell asks whether another animal ambushes your cat in or near the box. Give the box more than one way out and keep boxes in different locations. The usual rule is **one box per cat, plus one**. More on placement in [where to put a litter box](/blog/how-to-clean-a-litter-box#placement) and [how many litter boxes per cat](/blog/how-to-clean-a-litter-box#how-many).
 
 ## Step 4: Clean the accidents properly
 
@@ -81,7 +81,7 @@ Cornell says cats probably lack the cognitive ability for "revenge" and do not s
 - [How to stop cat spraying and spot urine marking](/blog/how-to-stop-cat-spraying)
 - [Cat pooping outside the litter box](/blog/cat-pooping-outside-litter-box)
 - [Cat peeing on the bed](/blog/cat-peeing-on-bed)
-- [How to transition a cat to a new litter](/blog/how-to-transition-cat-to-new-litter)
+- [How to transition a cat to a new litter](/blog/best-cat-litter#switching)
 - [The complete litter box guide](/guides/litter-box)
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources and does not replace an exam by your veterinarian.*

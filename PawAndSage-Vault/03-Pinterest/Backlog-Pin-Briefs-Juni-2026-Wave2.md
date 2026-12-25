@@ -293,7 +293,7 @@
 ---
 
 # L — Article #42: Puzzle Feeders for Wet vs Dry Food
-**Target URL:** https://www.pawandsage.com/blog/cat-puzzle-feeder-wet-food/
+**Target URL:** https://www.pawandsage.com/blog/best-puzzle-feeders-cats#wet-food
 
 ### L1 — Problem hook · Cat Behavior Explained · Sa 13.06 13:30 · [Full-Bleed]
 **Image prompt:** Create a Pinterest pin, 1000 x 1500 px, Paw & Sage editorial style. Full bleed warm photo: a cat licking wet food from a textured lick mat on a kitchen floor, bright light. Darken the lower third. On it place terracotta #C4725A label "CAT BEHAVIOR", Playfair Display headline cream #FBF8F3 reading "Can You Puzzle Feed Wet Food?", Nunito Sans #EDE6DA reading "Most feeders only work with kibble." Bottom sage bar #4D7C5A, white text "pawandsage.com".

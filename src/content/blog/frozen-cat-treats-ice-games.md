@@ -45,7 +45,7 @@ Spoon your cat's usual wet food into an ice cube tray or silicone mold and freez
 
 ## 2. Broth Ice Cubes
 
-Freeze plain, unsalted, onion- and garlic-free broth into cubes. Drop one in the water bowl to flavor and cool the water — a great trick for reluctant drinkers — or offer one on a plate as a lickable treat. It is hydration and enrichment in one. For more on keeping a cat drinking, see [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+Freeze plain, unsalted, onion- and garlic-free broth into cubes. Drop one in the water bowl to flavor and cool the water — a great trick for reluctant drinkers — or offer one on a plate as a lickable treat. It is hydration and enrichment in one. For more on keeping a cat drinking, see [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 ## 3. The Frozen Lick Mat
 
@@ -63,7 +63,7 @@ Half-fill a wide bowl or shallow tray with water and float a favorite kibble or 
 
 ## 6. Frozen Toy Surprise
 
-Freeze a small cat-safe toy or a few treats inside a cup of water to make an "ice block," then set it in a shallow tray. As it melts, your cat gets a slow-reveal puzzle and a cool surface to bat at. It is mess-contained enrichment that can occupy a curious cat for ages. On cooler days, skip the ice and hide the treats in one of these [treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) instead.
+Freeze a small cat-safe toy or a few treats inside a cup of water to make an "ice block," then set it in a shallow tray. As it melts, your cat gets a slow-reveal puzzle and a cool surface to bat at. It is mess-contained enrichment that can occupy a curious cat for ages. On cooler days, skip the ice and hide the treats in one of these [treat dispenser toys](/blog/best-puzzle-feeders-cats#treat-dispensers) instead.
 
 ## Work These Into the Hot Hours
 

@@ -7,7 +7,8 @@ import { buildAmazonHref, legacyItemListHref } from '../../lib/affiliate-links.m
 
 export async function getStaticPaths() {
   const posts = await getBlogPosts(({ data }) => !data.draft);
-  const postMap = new Map(posts.map((post) => [post.id, post]));
+  const listedPosts = posts.filter(({ data }) => !data.noindex);
+  const postMap = new Map(listedPosts.map((post) => [post.id, post]));
 
   return posts.map((post) => {
     const cluster = clusterConfigBySlug[post.data.category];
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
       title: candidate!.data.title,
       current: candidate!.id === post.id,
     }));
-    const relatedPosts = posts
+    const relatedPosts = listedPosts
       .filter((candidate) => candidate.id !== post.id)
       .map((candidate) => {
         const sameCategoryScore = candidate.data.category === post.data.category ? 3 : 0;
@@ -85,6 +86,11 @@ for (const match of body.matchAll(/<ProductCard\b([\s\S]*?)\/>/g)) {
 }
 for (const match of body.matchAll(/class="product-card-title-link" href="([^"]+)"[^>]*>([^<]+)</g)) {
   addItem(match[2].replace(/&amp;/g, '&'), legacyItemListHref(match[1].replace(/&amp;/g, '&')));
+}
+for (const [, card] of body.matchAll(/<aside class="product-card"[^>]*>([\s\S]*?)<\/aside>/g)) {
+  const name = card.match(/<p class="product-card-name">([^<]+)<\/p>/)?.[1];
+  const href = card.match(/class="product-card-cta" href="([^"]+)"/)?.[1];
+  if (name && href) addItem(name.replace(/&amp;/g, '&'), legacyItemListHref(href.replace(/&amp;/g, '&')));
 }
 const isListPage = /(^best-|-vs-|deal|coupon|gifts|stocking|advent|alternatives|review|window-perch|tree-skirt|products)/.test(post.id);
 const { Content } = await render(post);

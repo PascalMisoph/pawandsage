@@ -3,7 +3,7 @@ title: "New Kitten Checklist {year}: What to Buy and Do Before Day One"
 seoTitle: "New Kitten Checklist {year}: Supplies, First Vet Visit & More"
 description: "A vet-backed new kitten checklist: what to buy, in order, AAHA's litter box rule, the first-week vet visit, and what to do in kitten season."
 pubDate: 2026-04-15
-updatedDate: 2026-12-09
+updatedDate: 2026-12-25
 category: "new-cat"
 tags: ["kitten", "new cat", "checklist", "essentials", "kitten season"]
 readTime: "9 min read"
@@ -44,6 +44,18 @@ sources:
   - title: "2025 Socialization of Feral Kittens"
     url: "https://catvets.com/resource/2025-socialization-of-feral-kittens/"
     publisher: "FelineVMA"
+  - title: "Feline Behavior Problems: House Soiling"
+    url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-behavior-problems-house-soiling"
+    publisher: "Cornell Feline Health Center"
+  - title: "Feline house soiling: a guide for cat owners (based on the AAFP and ISFM guidelines)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11185240/"
+    publisher: "Journal of Feline Medicine and Surgery (via PubMed Central)"
+  - title: "Litter Box Problems"
+    url: "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/litter-box-problems"
+    publisher: "ASPCA"
+  - title: "Feeding Orphaned Kittens"
+    url: "https://vcahospitals.com/know-your-pet/feeding-orphaned-kittens"
+    publisher: "VCA Animal Hospitals"
 faq:
   - question: "What do I need before bringing a new kitten home?"
     answer: "Start with the basics that matter in the first hours: a litter box and litter, the same food the kitten is already eating, separate food and water dishes kept away from the litter box (Cornell), and a quiet starter room. A carrier, a scratching post and one wand toy come next."
@@ -89,7 +101,7 @@ These four things should be set up before your kitten walks through the door. Ev
 
 AAHA's rule is **one litter box per cat, plus one extra**, in separate, easy-to-reach places. Get one larger than you think you need: AAHA says to choose a box at least **one and a half times your cat's body length**, and notes that many standard boxes feel too small. For a young kitten, VCA adds that the sides must be low enough to climb in and out easily. If you want a box that grows with the cat and keeps litter in, the [Tuft & Paw Cubby](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fcubby-litter-box) has an open top with removable 8-inch walls.
 
-For litter, VCA says most cats prefer **clumping-style litter**, and a box should hold at least 3 inches of it. AAHA suggests exposing kittens to different litter types early, which may improve long-term acceptance. [Tofu vs clay cat litter](/blog/tofu-vs-clay-cat-litter) and [PrettyLitter vs Tidy Cats](/blog/pretty-litter-vs-tidy-cats) compare the options. For the step-by-step first week, see [how to litter train a kitten](/blog/how-to-litter-train-a-kitten).
+For litter, VCA says most cats prefer **clumping-style litter**, and a box should hold at least 3 inches of it. AAHA suggests exposing kittens to different litter types early, which may improve long-term acceptance. [Tofu vs clay cat litter](/blog/best-cat-litter#materials) and [PrettyLitter vs Tidy Cats](/blog/pretty-litter-vs-tidy-cats) compare the options. For the step-by-step first week, see [how to litter train a kitten](#litter-training-in-week-one).
 
 ### 2. Food (the same brand the kitten was already eating)
 
@@ -103,7 +115,7 @@ If your kitten has loose stools after the move, check with your vet before addin
 
 ### 3. Water bowl (or a small fountain)
 
-Cornell Feline Health Center says a new cat needs **separate food and water dishes, kept far away from the litter box**, cleaned regularly and with fresh contents. A wide, shallow ceramic or stainless bowl is fine. If your kitten ignores the bowl, the [Catit Flower Fountain](https://www.amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) is a practical starter option that's easy to clean. [Catit vs PetSafe fountain](/blog/catit-vs-petsafe-fountain) compares that classic with PetSafe's Drinkwell if you want a second option.
+Cornell Feline Health Center says a new cat needs **separate food and water dishes, kept far away from the litter box**, cleaned regularly and with fresh contents. A wide, shallow ceramic or stainless bowl is fine. If your kitten ignores the bowl, the [Catit Flower Fountain](https://www.amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) is a practical starter option that's easy to clean. [Catit vs PetSafe fountain](/blog/best-cat-water-fountains-cats-not-drinking-enough#catit-vs-petsafe) compares that classic with PetSafe's Drinkwell if you want a second option.
 
 ### 4. A safe room
 
@@ -121,11 +133,17 @@ The biggest mistake new owners make: buying a small, wobbly decorative post. Cat
 
 ### 6. A carrier (hard-sided, top-loading)
 
-You'll need this within the first week for the first vet visit. AAHA recommends a carrier that **doubles as a bed or has a removable lid** to reduce stress during exams, and suggests letting your kitten explore the carrier, with treats, well before the appointment. The [Petmate Two-Door Top-Load Carrier](https://amazon.com/dp/B0062JFGM0?tag=pawandsage21-20) opens from the top and the front. If you will also travel with your cat, a structured soft carrier with seatbelt straps like the [Tuft & Paw Porto](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fporto-cat-carrier) is the upgrade; see [best cat carrier for car travel](/blog/best-cat-carrier-for-car-travel).
+You'll need this within the first week for the first vet visit. AAHA recommends a carrier that **doubles as a bed or has a removable lid** to reduce stress during exams, and suggests letting your kitten explore the carrier, with treats, well before the appointment. The [Petmate Two-Door Top-Load Carrier](https://amazon.com/dp/B0062JFGM0?tag=pawandsage21-20) opens from the top and the front. If you will also travel with your cat, a structured soft carrier with seatbelt straps like the [Tuft & Paw Porto](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fporto-cat-carrier) is the upgrade; see [best cat carrier for car travel](/blog/best-airline-approved-cat-carriers#car-travel).
 
 ### 7. A simple wand toy
 
 One wand toy with feathers or a small fabric mouse. That's it. You don't need a basket of toys yet; kittens will tell you what they like. [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is still one of the best first toys because the movement is believable enough to trigger real chase behavior. AAHA's rule for play: **never use your hands or feet as toys**, or your kitten learns that biting and scratching people is fine.
+
+## Litter training in week one
+
+[VCA Animal Hospitals](https://vcahospitals.com/pediatric/kitten/behavior-training/how-to-litter-train-a-kitten) recommends starting in one quiet room with a low-sided box your kitten can turn around in. Keep it away from food, water and bedding. Show the kitten the box when they arrive, scoop it daily and wait for consistent use before allowing unsupervised roaming.
+
+Clean accidents with an enzymatic product and never punish a kitten for missing. Try changing the litter, moving the box or removing its cover if the setup is not working. Ask your veterinarian about repeat accidents and check the age and weight limits before introducing an automatic box.
 
 ## Week 1: The first vet visit
 
@@ -150,7 +168,7 @@ Once the basics are working and your kitten is eating, drinking, and using the l
 
 Thinking about a self-cleaning litter box later? Most need each cat to weigh at least 3 lb before automatic mode is safe, so start with a regular box. Our [Litter-Robot 4 vs 5 vs EVO comparison](/blog/litter-robot-4-vs-5-vs-evo) explains the weight limits. Our [Litter-Robot 4 vs Petlibro Luma](/blog/litter-robot-4-vs-petlibro-luma) comparison covers open-top vs globe if you are choosing a brand later.
 
-Shopping for a friend who just adopted? Our [gifts for new cat owners](/blog/gifts-for-new-cat-owners) guide turns this checklist into practical week-one gift ideas.
+Shopping for a friend who just adopted? Our [gifts for new cat owners](/blog/best-gifts-for-cat-lovers#new-cat-owners) guide turns this checklist into practical week-one gift ideas.
 
 [See our full enrichment guide →](/categories/enrichment)
 

@@ -39,6 +39,7 @@ const { frontmatter, relatedPosts = [], itemList = [] } = Astro.props as {
     seoTitle?: string;
     description: string;
     pubDate: Date;
+    noindex: boolean;
     updatedDate?: Date;
     category: 'behavior' | 'enrichment' | 'new-cat' | 'seasonal' | 'health-safety';
     readTime?: string;
@@ -156,6 +157,7 @@ const schema = [
 ---
 
 <BaseLayout
+  noindex={frontmatter.noindex}
   title={seoTitle ?? title}
   description={description}
   type="article"

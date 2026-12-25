@@ -124,7 +124,7 @@ WSAVA's numbers make the point:
 - **Canned tuna in water:** about **36 calories per ounce (28 g)**
 - **Daily treat allowance for a healthy adult cat:** about **18 to 28 calories**, depending on weight (2.5 to 7 kg, about 5.5 to 15 lb)
 
-So a single ounce of tuna is more than a whole day's treats for most cats. Even half an ounce (about 14 g) works out to roughly 18 calories by WSAVA's figure, the full daily allowance for a small cat, which is why a flake or two is the practical portion. Put a few flakes in a [treat-dispensing toy](/blog/best-treat-dispenser-toys-indoor-cats) instead of a bowl, so the treat comes with some activity.
+So a single ounce of tuna is more than a whole day's treats for most cats. Even half an ounce (about 14 g) works out to roughly 18 calories by WSAVA's figure, the full daily allowance for a small cat, which is why a flake or two is the practical portion. Put a few flakes in a [treat-dispensing toy](/blog/best-puzzle-feeders-cats#treat-dispensers) instead of a bowl, so the treat comes with some activity.
 
 ## Cats with health conditions
 

@@ -52,14 +52,14 @@ Work through this list in order. The first items are the most common and the eas
 | Check | What the sources say | Fix |
 |---|---|---|
 | Is the box clean enough? | Cornell: some cats refuse a box containing **any** urine or feces. ASPCA: virtually all cats like clean boxes. | Scoop at least once a day; wash the box and fully replace litter weekly (ASPCA). |
-| Did you change litter? | Cornell: cats may dislike a litter, **especially after a recent, sudden brand switch**. | Go back, then switch gradually. See [how to transition a cat to a new litter](/blog/how-to-transition-cat-to-new-litter). |
+| Did you change litter? | Cornell: cats may dislike a litter, **especially after a recent, sudden brand switch**. | Go back, then switch gradually. See [how to transition a cat to a new litter](/blog/best-cat-litter#switching). |
 | Is it scented? | Most cats prefer **unscented** litter (Cornell, ASPCA). | Try an unscented, clumping, medium-to-fine litter (ASPCA). |
 | Is the depth right? | ASPCA: most cats like **1 to 2 inches**, not 3 to 4. VCA's kitten guide says at least 3 inches of digging material. | Adjust and watch whether your cat digs again. |
 | Is the box big enough? | ASPCA: most cats prefer **large boxes** they can enter easily; a box that's too small causes problems. Cornell: larger cats need bigger boxes. | Upgrade the box. |
 | Hood or liner? | ASPCA: most cats don't like lids or liners. Cornell: covers hold odors in. | Try removing them. |
 | Can your cat leave quickly? | Cornell: if another pet ambushes your cat at the box, use an open box with a 360-degree view and more than one way out. | Move the box out of a corner, add boxes in other locations. |
-| Enough boxes? | Cornell and ASPCA: **one per cat, plus one**. | See [how many litter boxes per cat](/blog/how-many-litter-boxes-per-cat). |
-| Location | ASPCA: quiet but not cornered, away from loud appliances, heavy traffic and food bowls. | See [where to put the litter box](/blog/where-to-put-litter-box). |
+| Enough boxes? | Cornell and ASPCA: **one per cat, plus one**. | See [how many litter boxes per cat](/blog/how-to-clean-a-litter-box#how-many). |
+| Location | ASPCA: quiet but not cornered, away from loud appliances, heavy traffic and food bowls. | See [where to put the litter box](/blog/how-to-clean-a-litter-box#placement). |
 
 A cat that feels rushed or uneasy at the box may skip the covering step. The ASPCA describes cats with a negative box association that **enter and leave very quickly**, sometimes before finishing.
 
@@ -85,7 +85,7 @@ The ASPCA says cats can be stressed by changes owners may not think of as major:
 
 ## Kitten not covering poop
 
-Kittens are still learning box habits. VCA's kitten litter training guide suggests **clumping-style litter**, a box with **sides low enough** to get in and out easily and room to turn around, and a **quiet but accessible** spot away from food, water and beds. If a kitten struggles, VCA suggests trying different litters, removing box covers, moving the box, or setting up a "buffet" of box styles. See [how to litter train a kitten](/blog/how-to-litter-train-a-kitten).
+Kittens are still learning box habits. VCA's kitten litter training guide suggests **clumping-style litter**, a box with **sides low enough** to get in and out easily and room to turn around, and a **quiet but accessible** spot away from food, water and beds. If a kitten struggles, VCA suggests trying different litters, removing box covers, moving the box, or setting up a "buffet" of box styles. See [how to litter train a kitten](/blog/new-kitten-checklist).
 
 ## Should I cover it for them?
 

@@ -58,7 +58,7 @@ You do not need a grooming station or an hour a day. You need the right tool and
 
 A surprising amount of coat quality comes from the inside. A well-hydrated cat has healthier skin and a more resilient coat that sheds in a controlled way rather than coming out in dull clumps. This is doubly true in summer, when cats are prone to running slightly dry.
 
-Keeping water appealing helps — a [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) nudges reluctant drinkers, and leaning on wet food adds moisture. Our guide on [getting your cat to drink more water](/blog/get-cat-to-drink-more-water) covers the rest. A diet with enough quality fat and protein rounds out a coat that holds together better through the shedding season.
+Keeping water appealing helps — a [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) nudges reluctant drinkers, and leaning on wet food adds moisture. Our guide on [getting your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers) covers the rest. A diet with enough quality fat and protein rounds out a coat that holds together better through the shedding season.
 
 ## Build a Small Summer Grooming Station
 

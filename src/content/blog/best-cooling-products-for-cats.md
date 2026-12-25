@@ -101,7 +101,7 @@ Hydration is half of how a cat copes with heat, and a cat that drinks more handl
 
 Many cats prefer moving water and drink more from a fountain than a still bowl, and circulation keeps the water cooler and fresher through a hot afternoon.
 
-**The pick:** The [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) is a long-running favorite that nudges fussy cats to drink. For the full set of hydration tactics, see [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+**The pick:** The [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) is a long-running favorite that nudges fussy cats to drink. For the full set of hydration tactics, see [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 **Who should skip it:** Your cat prefers a still bowl.
 

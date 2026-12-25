@@ -8,7 +8,7 @@ const normalizeText = (value: string) =>
     .replaceAll('â†’', '→');
 
 export async function GET() {
-  const posts = (await getBlogPosts(({ data }) => !data.draft)).sort(
+  const posts = (await getBlogPosts(({ data }) => !data.draft && !data.noindex)).sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
   );
 

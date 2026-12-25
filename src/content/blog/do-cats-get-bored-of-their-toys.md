@@ -89,4 +89,4 @@ In December, a [cat advent calendar](/blog/cat-advent-calendar) is an easy way t
 
 *Curious which toys your cat actually keeps coming back to? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play so you can see which toys earn their place in the rotation and which ones to retire.*
 
-Buying a few new toys for the holidays? Our [cat stocking stuffers](/blog/cat-stocking-stuffers) list has safe, small picks.
+Buying a few new toys for the holidays? Our [cat stocking stuffers](/blog/best-gifts-for-cat-lovers#small-gifts) list has safe, small picks.

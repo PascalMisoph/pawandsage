@@ -45,7 +45,7 @@ A sunny window turns a room into a greenhouse by mid-morning. Close blinds or cu
 
 Cats are famously casual drinkers, and mild dehydration is what tips a warm day into a dangerous one. Put out more water bowls than usual, in more rooms, away from the food. Many cats drink more from a moving source than a still bowl.
 
-**What helps:** A circulating fountain like the [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) keeps water cooler and more interesting than a bowl that has gone flat and lukewarm by noon. If your cat is a reluctant drinker year-round, we go deeper in [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+**What helps:** A circulating fountain like the [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) keeps water cooler and more interesting than a bowl that has gone flat and lukewarm by noon. If your cat is a reluctant drinker year-round, we go deeper in [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 For a heatwave, think in stations rather than one bowl. The best setup is usually one main water source in a cool, quiet room plus at least one backup bowl somewhere else. If your cat is picky about outlets, cords, or noisy fountains, a cordless option can make placement easier.
 

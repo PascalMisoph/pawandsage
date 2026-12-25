@@ -10,24 +10,28 @@ import rehypeTableScroll from './src/lib/rehype-table-scroll.mjs';
 
 // lastmod for blog posts in the sitemap: frontmatter `updatedDate ?? pubDate`.
 // Other pages (home, hubs, guides, about...) get no lastmod rather than a fake build time.
-function readPostLastmods() {
+function readPostMetadata() {
   const dir = path.resolve('./src/content/blog');
   const lastmods = new Map();
+  const noindex = new Set();
   for (const file of fs.readdirSync(dir)) {
     if (!/\.mdx?$/.test(file)) continue;
     const frontmatter = fs.readFileSync(path.join(dir, file), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
     const field = (name) => frontmatter.match(new RegExp(`^${name}:\\s*['"]?([^'"\\r\\n#]+?)['"]?\\s*$`, 'm'))?.[1];
+    const slug = file.replace(/\.mdx?$/, '');
+    if (/^noindex:[ \t]*true[ \t]*(?:#.*)?$/m.test(frontmatter)) noindex.add(slug);
     const value = field('updatedDate') ?? field('pubDate');
     if (!value) continue;
     const date = new Date(value);
     if (Number.isNaN(date.getTime())) continue;
     // Keep date-only values as dates; full timestamps stay full ISO timestamps.
     const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : date.toISOString();
-    lastmods.set(file.replace(/\.mdx?$/, ''), lastmod);
+    lastmods.set(slug, lastmod);
   }
-  return lastmods;
+  return { lastmods, noindex };
 }
-const postLastmods = readPostLastmods();
+const { lastmods: postLastmods, noindex } = readPostMetadata();
+const blogSlug = (page) => new URL(page).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 const registryDigest = getRegistryDigest();
 
 export default defineConfig({
@@ -48,9 +52,9 @@ export default defineConfig({
     },
     mdx(),
     sitemap({
-      filter: (page) => !page.includes('/draft/') && !page.includes('/catplay'),
+      filter: (page) => !page.includes('/draft/') && !page.includes('/catplay') && !noindex.has(blogSlug(page)),
       serialize(item) {
-        const slug = new URL(item.url).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
+        const slug = blogSlug(item.url);
         const lastmod = slug ? postLastmods.get(slug) : undefined;
         if (lastmod) {
           item.lastmod = lastmod;

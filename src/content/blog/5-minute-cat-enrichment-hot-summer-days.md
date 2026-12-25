@@ -56,7 +56,7 @@ Set up a perch or shelf route away from direct sun. Height gives a cat something
 
 Refresh water, add a backup bowl, and move one station to a shaded spot your cat naturally passes. This is enrichment in the practical sense: the environment becomes easier to use.
 
-For hydration-specific tactics, read [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+For hydration-specific tactics, read [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 ## 5. The Box-and-Towel Setup
 

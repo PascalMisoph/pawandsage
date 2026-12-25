@@ -40,6 +40,7 @@ const blog = defineCollection({
       sourceUrl: z.string().url(),
       scientificName: z.string().optional(),
     }).optional(),
+    noindex: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
 });

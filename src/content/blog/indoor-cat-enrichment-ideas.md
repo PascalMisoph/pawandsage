@@ -141,7 +141,7 @@ Cold, dark months shrink an indoor cat's world: fewer daylight hours at the wind
 
 - **Move the window perch to the sunniest window** and add a warm blanket, so "cat TV" stays worth watching.
 - **Shift active play to right after you get home.** When it's dark at 5 PM, that session may be the only real exercise of the day. Our guide to [tiring out a hyper cat](/blog/how-to-tire-out-a-cat) has indoor games for small spaces.
-- **Use food for the long evenings.** Puzzle feeders, scatter-feeding, and [treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) work in any light.
+- **Use food for the long evenings.** Puzzle feeders, scatter-feeding, and [treat dispenser toys](/blog/best-puzzle-feeders-cats#treat-dispensers) work in any light.
 - **Add cardboard.** Holiday delivery boxes are free enrichment. Rotate one new box in every few days and recycle the old one.
 
 ## Cat Enrichment Activities by Goal
@@ -156,8 +156,8 @@ Every idea above has a deeper guide. Pick the one that matches what your cat nee
 **Work the brain**
 - [Mental stimulation for cats: 12 ways](/blog/mental-stimulation-for-cats)
 - [Best puzzle feeders for cats](/blog/best-puzzle-feeders-cats)
-- [Puzzle feeders for wet food](/blog/cat-puzzle-feeder-wet-food)
-- [Best treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats)
+- [Puzzle feeders for wet food](/blog/best-puzzle-feeders-cats#wet-food)
+- [Best treat dispenser toys](/blog/best-puzzle-feeders-cats#treat-dispensers)
 
 **Free and DIY**
 - [DIY cat enrichment from things you already have](/blog/diy-cat-enrichment)
@@ -168,9 +168,9 @@ Every idea above has a deeper guide. Pick the one that matches what your cat nee
 
 **Vertical space and views**
 - [Cat window perches](/blog/cat-window-perch)
-- [Cat wall ideas for bored indoor cats](/blog/best-cat-wall-ideas-bored-indoor-cats)
+- [Cat wall ideas for bored indoor cats](/blog/cat-wall-shelves-vs-cat-trees#wall-setups)
 - [Cat wall shelves vs cat trees](/blog/cat-wall-shelves-vs-cat-trees)
-- [Small apartment enrichment with vertical space](/blog/small-apartment-cat-enrichment-vertical-space)
+- [Small apartment enrichment with vertical space](/blog/cat-wall-shelves-vs-cat-trees#small-apartments)
 
 **When you're busy or away**
 - [How to keep your cat entertained while you're at work](/blog/how-to-keep-cat-busy-while-at-work)

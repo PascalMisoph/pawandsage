@@ -31,26 +31,22 @@ const MONEY_GROUPS: Group[] = [
     slugs: [
       'best-automatic-litter-box',
       'best-automatic-litter-box-multiple-cats',
-      'best-automatic-litter-box-under-200',
       'litter-robot-alternatives',
       'litter-robot-4-vs-petlibro-luma',
       'litter-robot-4-vs-5-vs-evo',
-      'litter-robot-3-vs-4',
       'litter-robot-vs-neakasa-m1',
-      'petkit-pura-max-2-vs-litter-robot-4',
       'best-litter-for-litter-robot',
-      'litter-robot-black-friday-deal',
     ],
   },
   {
     heading: 'Litter',
     description: 'Which litter to buy for odor control, multiple cats and automatic boxes.',
-    slugs: ['tofu-vs-clay-cat-litter', 'best-cat-litter'],
+    slugs: ['best-cat-litter'],
   },
   {
     heading: 'Water fountains',
     description: 'Fountain picks for cats that do not drink enough, plus placement and brand comparisons.',
-    slugs: ['best-cat-water-fountains-cats-not-drinking-enough', 'where-to-put-cat-water-fountain', 'catit-vs-petsafe-fountain'],
+    slugs: ['best-cat-water-fountains-cats-not-drinking-enough', 'where-to-put-cat-water-fountain'],
   },
   {
     heading: 'Deals',
@@ -68,13 +64,12 @@ const QUESTION_SLUGS = [
   'churu-vs-delectables',
   'cat-nail-clippers-vs-grinder',
   'cat-wall-shelves-vs-cat-trees',
-  'how-many-litter-boxes-per-cat',
 ];
 
 const MAX_SAFETY_POSTS = 10;
 
 export async function GET() {
-  const posts = (await getBlogPosts(({ data }) => !data.draft)).sort(
+  const posts = (await getBlogPosts(({ data }) => !data.draft && !data.noindex)).sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
   );
   const bySlug = new Map(posts.map((post) => [post.id, post]));

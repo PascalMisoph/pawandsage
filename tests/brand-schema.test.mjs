@@ -1,21 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { build } from 'astro';
-import { mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';
-import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readFile, readdir } from 'node:fs/promises';
+import { extname, join } from 'node:path';
 
-test('JSON-LD contains both brand alternate names and the Person LinkedIn profile', async (t) => {
-  const root = new URL('../', import.meta.url);
-  await mkdir(new URL('.astro/', root), { recursive: true });
-  const output = await mkdtemp(fileURLToPath(new URL('.astro/schema-test-', root)));
-  t.after(() => rm(output, { recursive: true, force: true }));
-  await build({
-    root,
-    outDir: output,
-    logLevel: 'error',
-  });
+const output = 'dist';
 
+test('JSON-LD contains both brand alternate names and the Person LinkedIn profile', async () => {
   async function schemasAt(path) {
     const html = await readFile(join(output, path, 'index.html'), 'utf8');
     return Array.from(
@@ -50,4 +40,31 @@ test('JSON-LD contains both brand alternate names and the Person LinkedIn profil
   const disclosure = report.indexOf('We may earn a commission if you buy through links on this page, at no extra cost to you.');
   const firstAffiliate = report.indexOf('data-umami-event="affiliate-click"');
   assert.ok(disclosure >= 0 && firstAffiliate > disclosure, 'Commission disclosure must precede affiliate links');
+});
+
+test('author and methodology pages avoid claims of personal ownership or product testing', async (t) => {
+  for (const route of ['author/pascal-misoph', 'how-we-pick']) {
+    const html = await readFile(join(output, route, 'index.html'), 'utf8');
+    assert.doesNotMatch(html, /\b(?:two cats|we tested|in our home|hands-on)\b/i, route);
+    t.diagnostic(`/${route}: 0 matches for “two cats” or testing claims`);
+  }
+});
+
+test('website text avoids the disallowed positioning phrase and review ratings schema', async (t) => {
+  const violations = [];
+  const binary = new Set(['.avif', '.gif', '.ico', '.jpg', '.jpeg', '.pdf', '.png', '.webp', '.woff', '.woff2']);
+  for (const root of [output, 'src', 'public']) {
+    const entries = await readdir(root, { recursive: true, withFileTypes: true });
+    for (const entry of entries) {
+      if (!entry.isFile() || binary.has(extname(entry.name).toLowerCase())) continue;
+      const file = join(entry.parentPath, entry.name);
+      const content = await readFile(file, 'utf8');
+      if (/decision\s+desk/i.test(content)) violations.push(`${file}: banned positioning phrase`);
+      if (root === output && /AggregateRating|ratingValue|"@type"\s*:\s*"Review"/.test(content)) {
+        violations.push(`${file}: review ratings schema`);
+      }
+    }
+  }
+  assert.deepEqual(violations, []);
+  t.diagnostic('0 matches for “decision desk” or review ratings schema');
 });

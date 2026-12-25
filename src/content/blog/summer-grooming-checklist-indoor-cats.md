@@ -64,7 +64,7 @@ If a bath is ever needed, our [cat shampoo guide](/blog/best-cat-shampoo) covers
 
 ## 5. Support the Coat From the Inside
 
-Hydration and diet matter. Wet food, clean water stations, and a cooler room all support normal summer comfort. If your cat is a reluctant drinker, start with [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+Hydration and diet matter. Wet food, clean water stations, and a cooler room all support normal summer comfort. If your cat is a reluctant drinker, start with [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 ## The 10-Minute Weekly Checklist
 

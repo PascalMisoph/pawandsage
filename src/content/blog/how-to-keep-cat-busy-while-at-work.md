@@ -115,7 +115,7 @@ You do not need every item above. Here is the minimum effective routine:
 
 None of this requires being home. It requires a little setup the night before and a few minutes in the morning, and it replaces the empty stretch that used to end with a knocked-over plant.
 
-For another solo foraging option, choose [cat treat dispenser toys](/blog/best-treat-dispenser-toys-indoor-cats) your cat can use safely once you've watched them try.
+For another solo foraging option, choose [cat treat dispenser toys](/blog/best-puzzle-feeders-cats#treat-dispensers) your cat can use safely once you've watched them try.
 
 ## How to Keep a Kitten Entertained While You're at Work
 

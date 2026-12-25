@@ -39,12 +39,12 @@ const comparisons: Record<string, string> = {
   'litter-robot-5': 'litter-robot-4-vs-5-vs-evo',
   'litter-robot-evo': 'litter-robot-4-vs-5-vs-evo',
   'neakasa-m1-plus': 'litter-robot-vs-neakasa-m1',
-  'petkit-puramax-2': 'petkit-pura-max-2-vs-litter-robot-4',
+  'petkit-puramax-2': 'litter-robot-alternatives',
   'petlibro-luma': 'litter-robot-4-vs-petlibro-luma',
   'petsafe-scoopfree-crystal-classic': 'litter-robot-alternatives',
 };
 const articleIds = new Set(Object.values(comparisons));
-const articles = new Set((await getCollection('blog', post => articleIds.has(post.id) && !post.data.draft))
+const articles = new Set((await getCollection('blog', post => articleIds.has(post.id) && !post.data.draft && !post.data.noindex))
   .map(post => post.id));
 
 const pillRows = [
@@ -180,7 +180,7 @@ const missingSupplyDetails = / (?:Standalone refill price is|Replacement price a
 
             <OfferButtons productKey={slug} pageSlug={pageSlug} position={`finder-${slug}`} limit={2} disclosure="article" />
             {articles.has(article) && (
-              <a class="card-article" href={`/blog/${article}`}>{article === 'litter-robot-4-review' ? 'Read our review' : 'Read our comparison'}</a>
+              <a class="card-article" href={`/blog/${article}${slug === 'petkit-puramax-2' ? '#petkit-puramax-2' : ''}`}>{article === 'litter-robot-4-review' ? 'Read our review' : 'Read our comparison'}</a>
             )}
 
             <details class="maker-details">

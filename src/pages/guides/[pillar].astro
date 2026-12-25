@@ -6,7 +6,7 @@ import { pillars, type Pillar } from '../../lib/pillars';
 import { buildCollectionPageSchema, buildFAQPageSchema } from '../../lib/schema';
 
 export async function getStaticPaths() {
-  const posts = await getBlogPosts(({ data }) => !data.draft);
+  const posts = await getBlogPosts(({ data }) => !data.draft && !data.noindex);
   return pillars.map((pillar) => ({ params: { pillar: pillar.slug }, props: { pillar, posts } }));
 }
 
@@ -125,7 +125,9 @@ const schema = [
           <p class="section-blurb">
             {typeof section.blurb === 'string'
               ? section.blurb
-              : <>{section.blurb.before}<a href={`/blog/${section.blurb.slug}`}>{section.blurb.anchor}</a>{section.blurb.after}</>}
+              : <>{section.blurb.before}{bySlug.has(section.blurb.slug)
+                ? <a href={`/blog/${section.blurb.slug}`}>{section.blurb.anchor}</a>
+                : section.blurb.anchor}{section.blurb.after}</>}
           </p>
           <ul class="pillar-list">
             {section.posts.map((post) => (

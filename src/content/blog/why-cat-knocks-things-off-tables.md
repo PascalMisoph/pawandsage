@@ -102,7 +102,7 @@ The pattern to watch for: if the knocking happens mostly when you are in the roo
 
 1. **Play before the knocking hour.** Most cats have a predictable time of day for table-clearing, often early morning or evening. Schedule 10 to 15 minutes of hunt-style play just before it.
 2. **Make meals take work.** Feeding part of the daily food in a puzzle feeder gives your cat something to bat and push that pays off. Our guide to the [best puzzle feeders](/blog/best-puzzle-feeders-cats) compares options.
-3. **Give them a better high spot.** A cat tree or a few wall shelves near a window give your cat elevation without your mugs in the way. See [cat wall ideas for bored indoor cats](/blog/best-cat-wall-ideas-bored-indoor-cats).
+3. **Give them a better high spot.** A cat tree or a few wall shelves near a window give your cat elevation without your mugs in the way. See [cat wall ideas for bored indoor cats](/blog/cat-wall-shelves-vs-cat-trees#wall-setups).
 4. **Clear or anchor the targets.** Move breakables off the edges for a few weeks and use museum putty on what has to stay.
 5. **Stop rewarding the drop.** No reaction when something falls. Pick it up later, and give attention when your cat is calm.
 6. **Rule out a medical cause for sudden changes.** A cat who suddenly starts knocking things over constantly, especially an older cat, may be restless from discomfort or another issue worth a vet check.

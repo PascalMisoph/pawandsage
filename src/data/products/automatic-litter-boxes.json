@@ -1552,11 +1552,6 @@
           "checkedOn": "2026-12-18"
         },
         {
-          "key": "paw-and-sage-puramax-2-comparison",
-          "url": "https://www.pawandsage.com/blog/petkit-pura-max-2-vs-litter-robot-4",
-          "checkedOn": "2026-12-18"
-        },
-        {
           "key": "paw-and-sage-puramax-2-us-listing",
           "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
           "checkedOn": "2026-12-18"
@@ -1567,7 +1562,7 @@
       "specs": {
         "design": {
           "value": "enclosed-drum",
-          "sourceKeys": ["petkit-puramax-2-manual", "paw-and-sage-puramax-2-comparison"]
+          "sourceKeys": ["petkit-puramax-2-manual"]
         },
         "dimensions": {
           "value": {
@@ -1597,7 +1592,7 @@
             "claimedDays": 15,
             "catsForClaim": 1
           },
-          "sourceKeys": ["petkit-2026-buying-guide", "paw-and-sage-puramax-2-comparison"]
+          "sourceKeys": ["petkit-2026-buying-guide"]
         },
         "suitability": {
           "value": {
@@ -1630,7 +1625,7 @@
             "app": "PETKIT",
             "wifiGHz": [2.4]
           },
-          "sourceKeys": ["petkit-2026-buying-guide", "paw-and-sage-puramax-2-comparison"]
+          "sourceKeys": ["petkit-2026-buying-guide"]
         },
         "safetySensors": {
           "value": [
@@ -1645,7 +1640,7 @@
             "Clumping mineral or clay litter with the fine sifter",
             "PETKIT advises against litter over 12 mm long"
           ],
-          "sourceKeys": ["petkit-puramax-2-manual", "paw-and-sage-puramax-2-comparison"]
+          "sourceKeys": ["petkit-puramax-2-manual"]
         }
       },
       "policies": {

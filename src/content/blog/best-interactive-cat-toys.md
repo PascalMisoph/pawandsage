@@ -204,7 +204,7 @@ If your cat has gone cold on their current toys, rotate two or three on a weekly
 
 Consistent play also helps with more than boredom. If your cat is [knocking things off tables](/blog/why-cat-knocks-things-off-tables), waking you up at night, or getting destructive, a 15-minute wand session before their evening meal is one of the most useful habits you can build. For a full picture of keeping an indoor cat stimulated, see our [guide to indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
 
-Buying toys as gifts? Our [cat stocking stuffers](/blog/cat-stocking-stuffers) list has small, safe picks, and a [cat advent calendar](/blog/cat-advent-calendar) spreads the play over December.
+Buying toys as gifts? Our [cat stocking stuffers](/blog/best-gifts-for-cat-lovers#small-gifts) list has small, safe picks, and a [cat advent calendar](/blog/cat-advent-calendar) spreads the play over December.
 
 ## How We Picked
 

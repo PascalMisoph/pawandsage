@@ -95,7 +95,7 @@ If your cat is in any of these groups, the prevention steps below are not option
 Almost all feline heatstroke is preventable with a few habits:
 
 - **Guarantee a cool retreat** your cat can always reach — a tiled floor or a [The Green Pet Shop Cool Pet Pad](https://www.amazon.com/dp/B0047LFDQO?tag=pawandsage21-20) in their favorite spot.
-- **Keep water cold and everywhere.** A [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) encourages the steady drinking that prevents dehydration. Our full guide on [getting your cat to drink more water](/blog/get-cat-to-drink-more-water) has more.
+- **Keep water cold and everywhere.** A [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) encourages the steady drinking that prevents dehydration. Our full guide on [getting your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers) has more.
 - **Never confine a cat in a hot space.** No parked cars, ever, and no sunrooms or carriers left in the sun.
 - **Close blinds early** and run airflow before the house heats up.
 

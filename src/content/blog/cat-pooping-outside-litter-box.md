@@ -47,13 +47,13 @@ Call your vet if you see diarrhea, constipation, straining, blood, or a cat that
 Some cats pee in the box but poop elsewhere. Common reasons from the cited guidance:
 
 - **The box is too small.** The AAFP/ISFM-based owner guide says boxes should be **1.5 times the cat's length** (nose to base of tail) and many commercial boxes are too small.
-- **It isn't clean enough.** Some cats refuse a box with any waste in it (Cornell). Scoop at least daily (ASPCA). A second box gives your cat a clean option; see [how many litter boxes per cat](/blog/how-many-litter-boxes-per-cat).
+- **It isn't clean enough.** Some cats refuse a box with any waste in it (Cornell). Scoop at least daily (ASPCA). A second box gives your cat a clean option; see [how many litter boxes per cat](/blog/how-to-clean-a-litter-box#how-many).
 - **High sides for an older cat.** Kittens and older cats need low sides (Cornell). The ASPCA notes older cats or cats with physical limitations may struggle with top-entry or high-sided boxes.
-- **Litter they dislike.** Most cats prefer unscented litter (Cornell); many dislike scented or dusty litter (AAFP/ISFM-based guide). Change brands gradually; see [how to transition a cat to a new litter](/blog/how-to-transition-cat-to-new-litter).
+- **Litter they dislike.** Most cats prefer unscented litter (Cornell); many dislike scented or dusty litter (AAFP/ISFM-based guide). Change brands gradually; see [how to transition a cat to a new litter](/blog/best-cat-litter#switching).
 
 ## Location and stress
 
-Cats prefer quiet, private spots where they cannot be cornered (AAFP/ISFM-based guide). Keep food and water away from the box. If another pet blocks or ambushes your cat, add a box in a different area. See [where to put a litter box](/blog/where-to-put-litter-box).
+Cats prefer quiet, private spots where they cannot be cornered (AAFP/ISFM-based guide). Keep food and water away from the box. If another pet blocks or ambushes your cat, add a box in a different area. See [where to put a litter box](/blog/how-to-clean-a-litter-box#placement).
 
 ## Clean-up
 

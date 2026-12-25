@@ -10,14 +10,13 @@ import { DEFAULT_SOCIAL_IMAGE, SITE_TAGLINE_LINES, SITE_URL } from '../lib/site'
 import { buildFAQPageSchema, buildPageSchema } from '../lib/schema';
 import { showChristmasGuides } from '../lib/seasonal';
 
-const allPosts = await getBlogPosts(({ data }) => !data.draft);
+const allPosts = await getBlogPosts(({ data }) => !data.draft && !data.noindex);
 const postById = new Map(allPosts.map((post) => [post.id, post]));
 const includeChristmasGuides = showChristmasGuides();
 const featuredSlugs = [
   ...(includeChristmasGuides ? [
     'cat-proof-christmas-tree',
     'best-gifts-for-cat-lovers',
-    'cat-stocking-stuffers',
     'holiday-plants-toxic-to-cats',
   ] : []),
   'best-automatic-litter-box-multiple-cats',

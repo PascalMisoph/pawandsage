@@ -1,12 +1,12 @@
 ---
-title: "How to Clean a Litter Box: Daily, Weekly and Deep Clean"
-seoTitle: "How to Clean a Litter Box (Daily, Weekly & Deep Clean)"
-description: "How to clean a litter box the way vets recommend: daily scooping, a weekly wash with unscented soap or baking soda, and cleaners to avoid, like ammonia."
+title: "Litter Box Setup and Cleaning: How Many, Where and How Often"
+seoTitle: "Litter Box Setup and Cleaning: How Many, Where and How Often"
+description: "How many litter boxes to set up, where to put them, when to scoop and wash them, and what to do if odors linger."
 pubDate: 2026-11-18T16:00:00Z
-updatedDate: 2026-11-18T16:00:00Z
+updatedDate: 2026-12-25
 category: "new-cat"
 tags: ["how to clean a litter box", "wash litter box", "litter box cleaning", "unscented soap"]
-readTime: "3 min read"
+readTime: "4 min read"
 heroImage: "/blog/how-to-clean-a-litter-box-hero.png"
 heroAlt: "An empty plastic litter box being rinsed with warm water in a utility sink, a bottle of plain unscented soap and a scoop nearby, a cat watching from the doorway."
 sources:
@@ -22,6 +22,12 @@ sources:
   - title: "Preventing Toxoplasmosis"
     url: "https://www.cdc.gov/toxoplasmosis/prevention/"
     publisher: "U.S. Centers for Disease Control and Prevention (CDC)"
+  - title: "Essential Oil and Liquid Potpourri Poisoning in Cats"
+    url: "https://vcahospitals.com/know-your-pet/essential-oil-and-liquid-potpourri-poisoning-in-cats"
+    publisher: "VCA Animal Hospitals"
+  - title: "How To Litter Train Your Kitten"
+    url: "https://vcahospitals.com/pediatric/kitten/behavior-training/how-to-litter-train-a-kitten"
+    publisher: "VCA Animal Hospitals"
 faq:
   - question: "What is the best way to clean a litter box?"
     answer: "Scoop daily, then periodically empty it and wash with warm water and unscented soap or baking soda (ASPCA), rinse, dry and refill."
@@ -29,34 +35,39 @@ faq:
     answer: "Avoid vinegar and ammonia, which Cornell says smell like urine. The AAFP/ISFM-based guide says to avoid strong chemicals and use soap and hot water only."
   - question: "How often should I wash the litter box?"
     answer: "Once a week according to the ASPCA, or every 1–4 weeks according to the AAFP/ISFM-based owner guide."
+  - question: "How many litter boxes do I need for two cats?"
+    answer: "Three, placed in different locations. Cornell recommends one box per cat plus one extra."
+  - question: "Can I put a litter box next to the washing machine?"
+    answer: "Choose a quiet, accessible spot. The ASPCA lists washers and dryers among the loud or busy spots to avoid."
 draft: false
 ---
-**Quick answer:** Scoop solids and clumps **at least once a day**. Once a week (ASPCA) or every 1–4 weeks (AAFP/ISFM-based owner guide), **empty the box, wash it with warm water and unscented soap or baking soda, dry it, and refill** with fresh litter. Skip ammonia, vinegar and scented cleaners.
+**Quick answer:** Set out one box per cat plus one extra, in separate quiet locations away from food and water. Scoop solids and clumps **at least once a day**. Once a week (ASPCA) or every 1–4 weeks (AAFP/ISFM-based owner guide), **empty the box, wash it with warm water and unscented soap or baking soda, dry it, and refill** with fresh litter. Skip ammonia, vinegar and scented cleaners.
 
-## Daily: scoop
+<h2 id="how-many">How many litter boxes do you need?</h2>
 
-1. Scoop all feces and urine clumps. The ASPCA and AAFP/ISFM-based guide both say at least once a day.
-2. Top up litter to keep the depth cats prefer: **one to two inches** (ASPCA).
-3. Bag and bin the waste. The CDC recommends daily cleaning because the toxoplasmosis parasite becomes infectious 1 to 5 days after shedding. Wash your hands afterward.
+Start with one box per cat plus one extra. That means two boxes for one cat and three for two cats. Cornell recommends this to reduce competition. The AAFP/ISFM-based owner guide says boxes close together can function as one large box, so spread them out. Put a box on each floor and prioritize the level where an older cat spends the most time.
 
-If daily scooping is hard to keep up, an [automatic litter box](/blog/best-automatic-litter-box) rakes waste for you, though it still needs emptying and regular deep cleaning.
+<h2 id="placement">Where to put the boxes</h2>
 
-## Weekly (or every few weeks): wash
+Choose a quiet, accessible spot away from food, water, busy hallways and noisy appliances. Leave more than one way out so another cat cannot block access. If you need to move a box, Cornell suggests moving it a few inches a day. If your cat stops using it, move it back and go more slowly.
 
-1. Empty all litter.
-2. Wash the box with **warm water and unscented soap, baking soda or no soap** (ASPCA), or **soap and hot water only** (AAFP/ISFM-based guide).
-3. Rinse well and dry completely.
-4. Refill with fresh litter.
+<h2 id="schedule">Scooping and litter-change schedule</h2>
 
-## What not to use
+| Task | ASPCA | AAFP/ISFM-based owner guide |
+| --- | --- | --- |
+| Scoop waste | At least daily | At least daily. Top up as needed. |
+| Wash the box | Weekly | Every 1–4 weeks |
+| Replace all litter | Weekly, with the wash | No separate interval specified |
 
-- **Scented cleaners:** the ASPCA warns your cat could develop an aversion to the scent.
-- **Ammonia and vinegar:** Cornell says they smell like urine and can be irritating.
-- **Strong chemicals:** the AAFP/ISFM-based guide says to avoid them.
+Bag and bin the waste and wash your hands afterward. The CDC recommends daily cleaning because the toxoplasmosis parasite becomes infectious 1–5 days after shedding.
 
-## Check the box itself
+## How to deep-clean a litter box
 
-If a freshly washed box still smells, replace it. While you're at it, check size: boxes should be **1.5 times your cat's length** (AAFP/ISFM-based guide).
+Empty the litter, then wash the box with warm water and unscented soap, baking soda or no soap, as the ASPCA recommends. The AAFP/ISFM-based guide recommends soap and hot water. Rinse, dry completely and refill. Follow the manufacturer’s cleaning instructions for an automatic box, such as the [Litter-Robot 4](/blog/how-to-clean-litter-robot-4).
+
+<h2 id="odor">What to do when the litter box smells</h2>
+
+If odor persists after scooping, wash the box and replace it if the clean plastic still smells. Cornell notes that covers can hold odors in from the cat’s point of view. Try unscented clumping litter and skip scented cleaners, ammonia and vinegar. Keep essential-oil products away from the box. VCA warns that essential oils and liquid potpourri can be toxic to cats.
 
 ## Accidents outside the box
 

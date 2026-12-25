@@ -62,7 +62,7 @@ Hydration carries a cat through a hot day, and it is harder to stay hydrated in 
 
 - **Several bowls in several rooms**, refreshed often so they do not go warm.
 - **Ice cubes in the bowl** to keep it cold and give curious cats a reason to drink.
-- **A fountain** keeps water cooler and moving, which encourages reluctant drinkers — more tactics in [how to get your cat to drink more water](/blog/get-cat-to-drink-more-water).
+- **A fountain** keeps water cooler and moving, which encourages reluctant drinkers — more tactics in [how to get your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers).
 
 ## Cool the Cat Directly, Gently
 

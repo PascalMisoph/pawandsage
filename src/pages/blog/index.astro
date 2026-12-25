@@ -5,7 +5,7 @@ import PostCard from '../../components/PostCard.astro';
 import { getBlogPosts } from '../../lib/posts';
 import { buildCollectionPageSchema } from '../../lib/schema';
 
-const allPosts = await getBlogPosts(({ data }) => !data.draft);
+const allPosts = await getBlogPosts(({ data }) => !data.draft && !data.noindex);
 const sortedPosts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const breadcrumbs = [
   { name: 'Home', path: '/' },

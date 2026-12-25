@@ -103,7 +103,7 @@ In winter the evening energy surge tends to arrive earlier, because it gets dark
 - **The furniture circuit.** Lead the wand toy up onto the sofa, across a chair, down to the floor, and up a cat tree. Climbing and jumping work different muscles than flat sprinting. [Cat wall shelves or a cat tree](/blog/cat-wall-shelves-vs-cat-trees) make this route easier and safer.
 - **Hide-and-seek with food.** Hide a few pieces of kibble around one room and let your cat hunt them out. It is slower, but it tires the brain, which matters just as much.
 
-Finish every game the same way: a final catch, then food. For more toy ideas that hold a cat's interest, see our picks for the [best interactive cat toys](/blog/best-interactive-cat-toys). If space is the limit, [small apartment cat enrichment](/blog/small-apartment-cat-enrichment-vertical-space) shows how to use walls instead of floor space.
+Finish every game the same way: a final catch, then food. For more toy ideas that hold a cat's interest, see our picks for the [best interactive cat toys](/blog/best-interactive-cat-toys). If space is the limit, [small apartment cat enrichment](/blog/cat-wall-shelves-vs-cat-trees#small-apartments) shows how to use walls instead of floor space.
 
 ## What Are Zoomies, and Why Do They Hit at Night?
 
