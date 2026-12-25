@@ -55,6 +55,19 @@ async function readExpectedTags() {
   return expected;
 }
 
+test('Amazon cluster assignments and snapshot cover each current blog slug once', async () => {
+  const contentSlugs = (await readdir('src/content/blog'))
+    .filter(name => /\.mdx?$/.test(name))
+    .map(name => name.replace(/\.mdx?$/, ''))
+    .sort();
+  const clusters = JSON.parse(await readFile('src/lib/amazon-clusters.json', 'utf8'));
+  const snapshot = await readFile(new URL('./fixtures/amazon-cluster-inventory.tsv', import.meta.url), 'utf8');
+  const assignments = Object.entries(clusters)
+    .flatMap(([topic, slugs]) => slugs.map(slug => `${slug}\t${topic}`));
+  assert.deepEqual(assignments.map(row => row.split('\t')[0]).sort(), contentSlugs);
+  assert.deepEqual(snapshot.trim().split(/\r?\n/).sort(), assignments.sort());
+});
+
 function* schemaStrings(value) {
   if (typeof value === 'string') yield value;
   else if (value && typeof value === 'object') {

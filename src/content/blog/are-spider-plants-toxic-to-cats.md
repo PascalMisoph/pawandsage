@@ -83,7 +83,7 @@ Spider plants have long, arching, grass-like leaves that sway and dangle, plus b
 
 - **Hang it high** or put it on a shelf your cat can't reach, and trim runners that trail into paw range.
 - **Pick up fallen plantlets**, since those are an easy snack (Merck).
-- **Offer something better to chase.** A short play session with a wand toy before you leave the room often does more than any deterrent; see [how much playtime a cat needs](/blog/how-much-playtime-does-a-cat-need).
+- **Offer something better to chase.** A short play session with a wand toy before you leave the room often does more than any deterrent; see [how much playtime a cat needs](/blog/how-to-tire-out-a-cat#how-much-play).
 - **Check the neighbors.** A spider plant on a shelf next to a pothos or a peace lily is only as safe as the plants around it ([is pothos toxic to cats?](/blog/is-pothos-toxic-to-cats), [are peace lilies toxic to cats?](/blog/are-peace-lilies-toxic-to-cats)).
 - **Skip leaf-shine sprays and fresh fertilizer** on a plant your cat chews; the ASPCA verdict covers the plant, not products added to it.
 

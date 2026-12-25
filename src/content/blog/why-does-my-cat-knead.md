@@ -43,7 +43,7 @@ Both sources mention **self-soothing**: VCA says cats that aren't feeling well m
 
 ## Kneading with claws: what to do
 
-- **Trim claws regularly.** VCA and AAHA both recommend it; see [how to trim cat nails at home](/blog/how-to-trim-cat-nails-at-home) and [nail clippers vs grinder](/blog/cat-nail-clippers-vs-grinder).
+- **Trim claws regularly.** VCA and AAHA both recommend it; see [how to trim cat nails at home](/blog/cat-nail-clippers-vs-grinder#trim-at-home) and [nail clippers vs grinder](/blog/cat-nail-clippers-vs-grinder).
 - **Give a designated kneading blanket.** AAHA suggests a thick, plush blanket as your cat's kneading surface; VCA suggests redirecting to a designated area with treats, toys and pheromone sprays.
 - **Don't punish.** It's normal behavior.
 

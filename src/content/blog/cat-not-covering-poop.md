@@ -94,7 +94,7 @@ Yes, just scoop promptly. Don't try to "teach" covering by moving your cat's paw
 ## Related
 
 - [Cat sitting in the litter box](/blog/cat-sitting-in-litter-box)
-- [Why cats kick litter everywhere](/blog/why-cats-kick-litter-everywhere)
+- [Why cats kick litter everywhere](/blog/best-litter-box-for-cats-that-pee-high#litter-kicking)
 - [Best cat litter](/blog/best-cat-litter) (unscented clumping picks)
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources as checked in December 2026 and does not replace an exam by your veterinarian.*

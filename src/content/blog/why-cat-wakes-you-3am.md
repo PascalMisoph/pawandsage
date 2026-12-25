@@ -3,7 +3,7 @@ title: "Why Does My Cat Wake Me Up at 3 AM? 3 Reasons and How to Stop It"
 seoTitle: "Why Does My Cat Wake Me Up at 3 AM? 3 Reasons and Fixes"
 description: "Meal timing, too little play, or a rewarded habit can wake you at 3 AM. Try evening play followed by the largest meal at bedtime. See when to call a vet."
 pubDate: 2026-04-10
-updatedDate: 2026-11-28
+updatedDate: 2026-12-25
 category: "behavior"
 tags: ["behavior", "sleep", "night activity", "training"]
 readTime: "6 min read"
@@ -19,6 +19,21 @@ sources:
   - title: "What Your Cat Needs to Feel Secure"
     url: "https://catfriendly.com/cat-friendly-homes/what-your-cat-needs-to-feel-secure/"
     publisher: "Cat Friendly Homes"
+  - title: "Cat Behavior Problems: Vocalization"
+    url: "https://vcahospitals.com/know-your-pet/cat-behavior-problems---vocalization"
+    publisher: "VCA Animal Hospitals"
+  - title: "Meowing and Yowling"
+    url: "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/meowing-and-yowling"
+    publisher: "ASPCA"
+  - title: "Cognitive Dysfunction"
+    url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cognitive-dysfunction"
+    publisher: "Cornell Feline Health Center"
+  - title: "How Often Should You Play with Your Cat?"
+    url: "https://www.aaha.org/resources/how-often-should-you-play-with-your-cat/"
+    publisher: "American Animal Hospital Association (AAHA)"
+  - title: "Litter Box Problems"
+    url: "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/litter-box-problems"
+    publisher: "ASPCA"
 faq:
   - question: "Why does my cat wake me up at 3 AM every night?"
     answer: "The usual reasons are a mismatched food schedule, too little stimulation during the day, or night waking that has been reinforced by attention, food, or door opening."
@@ -35,6 +50,7 @@ It's also one of the most fixable behaviors once you understand what's actually 
 
 <div class="tldr">
 <p class="tldr-label">TL;DR</p>
+<p><strong>If your cat cries while straining in the litter box, call your veterinarian the same day. Little or no urine is an emergency.</strong></p>
 <p>Your cat may wake you at 3 AM because of meal timing, too little daytime play, or a habit reinforced by food, attention, or an open door. For an otherwise healthy cat, try evening play followed by a bedtime meal and stop rewarding the wake-ups.</p>
 </div>
 <p class="last-checked">Last reviewed: November 20, 2026</p>
@@ -86,9 +102,9 @@ The first time your cat woke you up, what did you do? Most people, half-asleep, 
 
 Congratulations — you've just trained them that 3 AM yelling produces a result.
 
-Cats are extremely good at noticing what works. If a behavior gets a response *even sometimes*, they will repeat it. This is called intermittent reinforcement, and it's the strongest form of behavioral conditioning that exists.
+Cats are extremely good at noticing what works. If a behavior gets a response *even sometimes*, they will repeat it. This is called intermittent reinforcement.
 
-**The fix:** Stop responding. Completely. For two to three weeks. No food, no door opening, no acknowledgment. The behavior will get *worse* before it gets better — this is called an "extinction burst," and it's the sign you're on the right track.
+**The fix:** Once you have ruled out unmet needs and health problems, stop responding to attention-seeking calls. No food, no door opening, no acknowledgment. The behavior will get *worse* before it gets better — this is called an "extinction burst," and it's the sign you're on the right track.
 
 If you respond even once during the extinction burst, you've reset the entire training, and you'll have to start over.
 
@@ -100,9 +116,25 @@ Three changes, in this order:
 2. **Add a 10-minute play session before that meal.** Use a wand toy. Make them work.
 3. **Stop responding to night waking.** Completely. The first week will be brutal. The second week, you'll see the change.
 
+<h2 id="night-meowing">Night meowing and yowling</h2>
+
+VCA lists attention-seeking, play, pain, illness and being in heat among the reasons cats call at night. Some breeds, including Siamese cats, are more vocal.
+
+| What you hear | Possible cause | First step |
+| --- | --- | --- |
+| Short calls by the bedroom door | Attention | Check food, water and litter, then reward quiet |
+| Calling near a closed door | Shut out or trapped | Check access |
+| Long calls with restlessness | Heat in an intact cat | Ask your veterinarian about spaying |
+| New nighttime yowling in a senior | Pain, thyroid or kidney disease, high blood pressure or cognitive change | Arrange a veterinary exam |
+| Crying while straining in the box | Possible urinary problem | Seek veterinary care the same day. Little or no urine is an emergency. |
+
+Cornell notes that high blood pressure can cause retinal detachment and that cognitive changes can emerge from about age 10. Watch for disorientation, changed sleep, litter accidents, altered interactions, pacing and new vocalization. The ASPCA describes heat cycles of 4–10 days, repeating every 18–24 days in an unspayed cat.
+
+Once needs and medical causes are addressed, reward quiet and expect calling to briefly intensify when you stop responding. Try a closed bedroom door or white noise if the cat has safe access to essentials. Avoid punishment.
+
 ## When should I call the vet about night waking?
 
-If a previously quiet cat *suddenly* starts night waking — especially with vocalization — it's worth a vet check. Sudden changes in vocalization or activity in older cats can signal hyperthyroidism, cognitive decline, or pain. If the main problem is loud meowing or yowling at night, our guide to [cat meowing at night](/blog/cat-meowing-at-night) walks through the medical causes vets check first and a day-to-night routine that helps. The patterns above describe healthy cats whose biology is just out of sync with their owners' schedules.
+If a previously quiet cat *suddenly* starts night waking — especially with vocalization — it's worth a vet check. Sudden changes in vocalization or activity in older cats can signal hyperthyroidism, cognitive decline, or pain. If the main problem is loud meowing or yowling at night, our guide to [cat meowing at night](#night-meowing) walks through the medical causes vets check first and a day-to-night routine that helps. The patterns above describe healthy cats whose biology is just out of sync with their owners' schedules.
 
 If you've made the three changes above and seen no improvement in three to four weeks, it's worth calling the vet.
 

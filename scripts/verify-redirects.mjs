@@ -14,7 +14,7 @@ export function builtFile(path) {
     .find((file) => statSync(file, { throwIfNoEntry: false })?.isFile());
 }
 
-function containsId(node, id) {
+export function containsId(node, id) {
   return node.attrs?.some((attr) => attr.name === 'id' && attr.value === id) ||
     node.childNodes?.some((child) => containsId(child, id));
 }
@@ -22,7 +22,7 @@ function containsId(node, id) {
 export function validateLocalRedirects() {
   const { redirects } = json('vercel.json');
   assert.deepEqual(redirects, json('tests/fixtures/approved-redirects.json'));
-  assert.equal(redirects.length, 26, 'Expected 25 Sprint 1 redirects and one legacy redirect');
+  assert.equal(redirects.length, 71, 'Expected 25 Sprint 1, 1 legacy, 45 Wave 2');
   const sources = new Set(redirects.map(({ source }) => source));
   assert.equal(sources.size, redirects.length, 'Duplicate redirect sources');
 
@@ -67,16 +67,16 @@ async function verifyPreview(previewUrl, redirects) {
     }
   }
   assert.deepEqual(failures, [], 'Preview redirect violations');
-  console.log(`Verified ${redirects.length} Sprint 1 redirects on ${preview.origin}.`);
+  console.log(`Verified ${redirects.length} redirects on ${preview.origin}.`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const preview = process.argv[2];
   if (preview) {
     const approved = json('tests/fixtures/approved-redirects.json');
-    await verifyPreview(preview, approved.filter(({ source }) => source !== '/blog/low-effort-enrichment-products-busy-owners'));
+    await verifyPreview(preview, approved);
   } else {
     const redirects = validateLocalRedirects();
-    console.log(`Validated ${redirects.length} redirects locally (25 Sprint 1, 1 legacy).`);
+    console.log(`Validated ${redirects.length} redirects locally.`);
   }
 }

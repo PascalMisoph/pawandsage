@@ -5,3 +5,5 @@ The URL baseline comes from `git archive main` at `c998dc14f62a9f40746fc0492efb7
 Run `npm test` to build the current worktree before checking redirects, URLs, links and sitemap output.
 
 After building, run `node scripts/verify-redirects.mjs` to validate the local redirect config and built destinations. Pass a preview URL as the first argument to check live redirect statuses, exact destinations (including fragments), and destination responses.
+
+Wave 2 adds 45 permanent redirects and points the legacy enrichment redirect directly to its surviving section. The 183-article URL baseline stays fixed. The Amazon cluster snapshot covers the 113 surviving articles, and the updated-date allowlist contains the 26 merge targets against `c2b5f55`.

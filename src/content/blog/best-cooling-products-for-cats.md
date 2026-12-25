@@ -145,6 +145,6 @@ A roundup is also about saving you money. You can skip:
 
 If you are buying from scratch, the highest-impact combination for most homes is a **gel cooling mat plus a water fountain** — a cool surface and steady hydration cover the two ways cats manage heat best. In a hot climate or a top-floor flat, add an **elevated mesh bed and a quiet fan**.
 
-Gear helps, but it works alongside the free basics — shade, closed blinds, and cool retreats. For the complete approach, see [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather), and know the [warning signs of heatstroke](/blog/heatstroke-in-cats) in case a hot day ever tips too far.
+Gear helps, but it works alongside the free basics — shade, closed blinds, and cool retreats. For the complete approach, see [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac), and know the [warning signs of heatstroke](/blog/keep-cats-cool-without-ac#heatstroke) in case a hot day ever tips too far.
 
 *Prices and availability change through the season — spot-check before buying. We're also building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily comfort and habits.*

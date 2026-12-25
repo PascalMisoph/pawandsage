@@ -51,7 +51,7 @@ Cornell also notes that other conditions, including hyperthyroidism and hyperten
 
 ## What you can do at home
 
-Give that hunting focus somewhere to go. Short play sessions that mimic stalk, chase and pounce satisfy the same instincts; see [how much playtime a cat needs](/blog/how-much-playtime-does-a-cat-need) and our [best interactive cat toys](/blog/best-interactive-cat-toys). For senior cats, Cornell suggests keeping litter boxes easy to reach with low sides.
+Give that hunting focus somewhere to go. Short play sessions that mimic stalk, chase and pounce satisfy the same instincts; see [how much playtime a cat needs](/blog/how-to-tire-out-a-cat#how-much-play) and our [best interactive cat toys](/blog/best-interactive-cat-toys). For senior cats, Cornell suggests keeping litter boxes easy to reach with low sides.
 
 Related: [why does my cat stare at me?](/blog/why-cat-stares-at-me)
 

@@ -278,8 +278,9 @@ const schema = [
           <span class="eyebrow">Topic hub</span>
           <h2>Part of the {clusterContext.title} cluster.</h2>
           <p>
-            Start with the <a href={clusterContext.hubHref}>{clusterContext.hubTitle}</a> or the
-            foundational guide <a href={clusterContext.featuredHref}>{clusterContext.featuredTitle}</a>, then work through the related pages below.
+            Start with the <a href={clusterContext.hubHref}>{clusterContext.hubTitle}</a>{clusterContext.featuredHref !== Astro.url.pathname.replace(/\/$/, '') && (
+              <> or the foundational guide <a href={clusterContext.featuredHref}>{clusterContext.featuredTitle}</a></>
+            )}, then work through the related pages below.
           </p>
           <ul class="cluster-links">
             {clusterContext.clusterPosts.map((post) => (

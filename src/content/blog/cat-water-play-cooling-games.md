@@ -2,7 +2,7 @@
 title: "Water Play for Cats: Cooling Games That Beat the Heat"
 description: "Not all cats hate water. Gentle water play cools and entertains a cat in summer; here are safe, low-stress water games your cat might actually love."
 pubDate: 2026-08-05
-updatedDate: 2026-08-05
+updatedDate: 2026-12-25
 category: "seasonal"
 tags: ["summer", "enrichment", "water play", "cooling", "play"]
 readTime: "6 min read"
@@ -18,6 +18,15 @@ sources:
   - title: "Feline Behavior and Play"
     url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
     publisher: "Cornell Feline Health Center"
+  - title: "Cat Nutrition and Treats"
+    url: "https://www.aspca.org/pet-care/cat-care/general-cat-care"
+    publisher: "ASPCA"
+  - title: "Feline Enrichment"
+    url: "https://www.mspca.org/pet_resources/feline-enrichment/"
+    publisher: "MSPCA-Angell"
+  - title: "Keeping Cats Safe in Hot Weather"
+    url: "https://icatcare.org/advice/keeping-cats-safe-in-hot-weather/"
+    publisher: "International Cat Care"
 faq:
   - question: "Do cats actually like water?"
     answer: "Many do, in the right form. Plenty of cats are fascinated by dripping taps, batting at water, and fishing for floating objects, even if they dislike being submerged. The key is letting the cat choose to engage with shallow, controlled water rather than ever forcing them into it."
@@ -31,12 +40,14 @@ The idea of a cat enjoying water makes some owners laugh, but the "cats hate wat
 
 ## First, the Safety Rules
 
+**Skip enrichment and call a veterinarian urgently if your cat pants, drools, seems weak or becomes disoriented in the heat.** Follow the [heatstroke first-aid steps](/blog/keep-cats-cool-without-ac#heatstroke).
+
 Water play is only fun if it stays low-stress:
 
 - **Shallow water only**, and never submerge or dunk a cat.
 - **Let the cat opt in.** Set it up and let them approach; a cat dragged to water learns to fear it.
 - **Keep sessions short**, and dry a damp cat afterward, especially long-haired ones.
-- **Skip it for water-averse cats.** If your cat is clearly stressed, this is not their game — try [frozen treats](/blog/frozen-cat-treats-ice-games) instead.
+- **Skip it for water-averse cats.** If your cat is clearly stressed, this is not their game — try [frozen treats](#frozen-treats) instead.
 
 With that in mind, start small and watch what your cat enjoys.
 
@@ -68,6 +79,24 @@ Even cats indifferent to play will often tolerate a gentle paw dip. Cooling the 
 
 ## Work It Into a Hot Day
 
-Water play belongs in the hot middle of the day, exactly when high-energy chase play is a bad idea. Offer a floating treat hunt or some ice-cube fishing as the afternoon activity, keep wand play for the cool morning and evening, and your cat gets engagement and a temperature drop together. For more heat-friendly games, see [summer enrichment for indoor cats](/blog/summer-cat-enrichment-indoor), and for the whole warm-weather routine, [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather).
+On a warm day, offer low-energy enrichment only if your cat is comfortable. Try a floating treat hunt in the afternoon and save wand play for the cooler morning or evening. For more heat-friendly games, see [summer enrichment for indoor cats](#summer-enrichment), and for the whole warm-weather routine, [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac).
+
+<h2 id="frozen-treats">Frozen treats and ice games</h2>
+
+Freeze small portions of your cat’s wet food in an ice tray or spread it on a lick mat and freeze it. For cats that [drink very little](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers), try ice cubes made from broth without onion, garlic or added salt. Let frozen treats soften a little and skip milk products and sweeteners.
+
+Slide an ice cube across a smooth floor for supervised ice-cube hockey, or freeze a toy into a shallow block of ice for supervised batting. Put the block on a tray for the meltwater.
+
+Options to compare: [LickiMat](https://amazon.com/dp/B089DN2HY7?tag=pawandsage21-20).
+
+<h2 id="summer-enrichment">Summer enrichment indoors</h2>
+
+Save wand play for mornings and evenings. Move the perch back from hot glass and make a route between cool resting spots. During the warm part of the day, try a puzzle, snuffle mat, frozen lick mat or scattered food in a cool room. Supervise doorway dispensers. A daily mix can be morning play, midday food work and evening play.
+
+Options to compare: [Cat Amazing maze](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20), [Snuffle mat](https://amazon.com/dp/B0CBV7H8XT?tag=pawandsage21-20), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20), [Door-frame treat dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20).
+
+<h2 id="quick-hot-day-setups">Quick setups for hot days</h2>
+
+Scatter 5–10 treats in shaded spots for a quiet hunt. Refresh the water and put a spare bowl on a route your cat already uses. Set a box with a towel on a cool floor as a resting spot.
 
 *We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play and habits — so you can find the games that genuinely brighten their day.*

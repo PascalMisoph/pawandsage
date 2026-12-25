@@ -57,8 +57,6 @@ const MONEY_GROUPS: Group[] = [
 
 const QUESTION_SLUGS = [
   'why-cat-wakes-you-3am',
-  'how-much-playtime-does-a-cat-need',
-  'can-i-leave-my-cat-alone-for-a-weekend',
   'leaving-cat-alone-on-vacation',
   'cat-proof-christmas-tree',
   'churu-vs-delectables',

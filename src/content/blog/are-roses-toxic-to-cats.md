@@ -61,7 +61,7 @@ The verdict comes straight from the [ASPCA Animal Poison Control Center's entry]
 
 Non-toxic means the plant is not expected to poison your cat, not that it is food. A cat that chews a few petals is fine by the ASPCA's verdict. A cat that eats a lot of any plant material can still vomit, and the [Merck Veterinary Manual](https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals) notes that although many plants are harmless in small quantities, large ingestions can cause problems.
 
-If your cat keeps targeting a vase, move it, and give your cat something better to do ([how much playtime does a cat need?](/blog/how-much-playtime-does-a-cat-need)).
+If your cat keeps targeting a vase, move it, and give your cat something better to do ([how much playtime does a cat need?](/blog/how-to-tire-out-a-cat#how-much-play)).
 
 ## Not every "rose" is a rose
 
@@ -103,7 +103,7 @@ Thorny stems are a physical hazard rather than a toxic one. Strip thorns from st
 
 ## Roses in the garden
 
-Rose bushes themselves are fine by the ASPCA verdict. Garden products are a separate question: the plant verdict doesn't cover fertilizers or sprays used on roses, so follow the product label on keeping pets away. If your cat goes outside, see [how to let a cat outside safely](/blog/let-cat-outside-safely).
+Rose bushes themselves are fine by the ASPCA verdict. Garden products are a separate question: the plant verdict doesn't cover fertilizers or sprays used on roses, so follow the product label on keeping pets away. If your cat goes outside, see [how to let a cat outside safely](/blog/best-catio-outdoor-cat-enclosures#outdoor-access).
 
 ## When to call the vet anyway
 

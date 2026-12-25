@@ -101,7 +101,7 @@ This is the heart of it, and the part to get right. **Modern vet-recommended fle
 
 Be skeptical of "natural" spot-ons and other unlabeled remedies. The Merck Veterinary Manual explains that cats are especially sensitive to essential oils, and tea tree oil is the essential oil most often reported in pet poisonings. Cornell also notes that flea products can harm a cat if misapplied, so use them only with your vet's guidance.
 
-If a bath is part of your cleanup, our [cat shampoo guide](/blog/best-cat-shampoo) covers which flea shampoos are labeled for cats.
+If a bath is part of your cleanup, our [cat shampoo guide](/blog/best-cat-brushes-for-shedding#cat-shampoo) covers which flea shampoos are labeled for cats.
 
 ### 2. Comb daily to clear the live fleas
 
@@ -145,8 +145,8 @@ Fleas are not the only parasite that rides in on warmer days. The CDC notes that
 
 **Ask before you apply anything.** The CDC warns that cats are extremely sensitive to a variety of chemicals and says not to apply any tick prevention product to a cat without first asking your veterinarian. That goes double for dog products.
 
-Fleas are also worth catching early because heavy scratching and over-grooming look a lot like other summer skin issues. If your cat is losing fur and you have ruled out fleas, it may simply be the season — see [why your cat sheds so much in summer](/blog/cat-shedding-summer). And for the rest of the warm-weather care picture, [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather) covers what else changes once the temperature climbs.
+Fleas are also worth catching early because heavy scratching and over-grooming look a lot like other summer skin issues. If your cat is losing fur and you have ruled out fleas, it may simply be the season — see [why your cat sheds so much in summer](/blog/cat-shedding-summer). And for the rest of the warm-weather care picture, [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac) covers what else changes once the temperature climbs.
 
-Bringing home a new kitten or adopted cat? Ask your vet about flea checks at the first visit, and see our [new kitten checklist](/blog/new-kitten-checklist) for the rest of the setup. Many vets recommend prevention through the colder months too, and our winter guide to [keeping cats warm without heat](/blog/keep-cats-warm-without-heat) covers the rest of cold-season care.
+Bringing home a new kitten or adopted cat? Ask your vet about flea checks at the first visit, and see our [new kitten checklist](/blog/new-kitten-checklist) for the rest of the setup. Many vets recommend prevention through the colder months too, and our winter guide to [keeping cats warm without heat](/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan) covers the rest of cold-season care.
 
 *This article is general information, not veterinary advice. Flea products and dosing should be confirmed with your vet, especially for kittens, seniors, or cats with health conditions. We're also building [CatPlay](https://catplay.app), a simple app for logging your cat's daily habits so you spot scratching and coat changes early.*

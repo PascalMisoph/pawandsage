@@ -99,6 +99,6 @@ Peppermint-scented candles and diffuser blends tend to come out in candy-cane se
 
 ## Related safety guides
 
-See the full traffic-light list of plants, foods and oils in our [cat safety hub](/guides/is-it-safe-for-cats), including [lavender](/blog/is-lavender-safe-for-cats), [eucalyptus](/blog/is-eucalyptus-safe-for-cats), [peppermint oil](/blog/is-peppermint-oil-safe-for-cats) and [tea tree oil](/blog/is-tea-tree-oil-safe-for-cats).
+See the full traffic-light list of plants, foods and oils in our [cat safety hub](/guides/is-it-safe-for-cats), including [lavender](/blog/is-lavender-safe-for-cats), [eucalyptus](/blog/is-eucalyptus-safe-for-cats) and [tea tree oil](/blog/is-tea-tree-oil-safe-for-cats).
 
 *Paw & Sage is not a veterinary practice, and this page does not replace advice from your veterinarian or a poison control center. Facts reflect the cited sources as checked in November 2026.*

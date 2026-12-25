@@ -121,7 +121,7 @@ Cornell Feline Health Center says a new cat needs **separate food and water dish
 
 Not a thing to buy, a setup. VCA says it's best to **confine a new kitten to one room** while it adapts, ideally the room where the litter box will stay, and not to let it roam unsupervised until it uses the box consistently. Pick a quiet room (often a bathroom or guest room) and put the litter box, food, water, and a soft hiding spot in it. Your kitten will explore the rest of the house when ready.
 
-Before the door opens, kitten-proof that room and the rest of the house. AAHA flags **cords, strings, unsecured window screens and blind cords**, and says to store medications behind closed doors and pick up dropped pills right away. If your windows open wide in summer, read [cat window and balcony safety](/blog/cat-window-balcony-safety).
+Before the door opens, kitten-proof that room and the rest of the house. AAHA flags **cords, strings, unsecured window screens and blind cords**, and says to store medications behind closed doors and pick up dropped pills right away. If your windows open wide in summer, read [cat window and balcony safety](/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety).
 
 ## Day 1–3: The settling-in essentials
 

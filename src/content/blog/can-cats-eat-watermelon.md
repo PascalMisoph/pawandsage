@@ -57,7 +57,7 @@ VCA lists **grapes and raisins** among foods to avoid, and WSAVA adds **currants
 
 ## Summer hydration
 
-If you're offering watermelon because it's hot, it doesn't replace water. See our [summer dangers guide](/blog/summer-dangers-for-cats) and the [signs of heatstroke in cats](/blog/heatstroke-in-cats).
+If you're offering watermelon because it's hot, it doesn't replace water. See our [summer dangers guide](/blog/summer-dangers-for-cats) and the [signs of heatstroke in cats](/blog/keep-cats-cool-without-ac#heatstroke).
 
 ## How much is "a little"?
 

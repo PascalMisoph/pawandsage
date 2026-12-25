@@ -2,7 +2,7 @@
 title: "How to Keep a Cat Entertained While at Work (Daily Plan)"
 description: "Work all day? This hour-by-hour plan keeps cats and kittens entertained while you're at work: morning play, food puzzles, cat TV and self-play toys."
 pubDate: 2026-05-29
-updatedDate: 2026-11-01
+updatedDate: 2026-12-25
 category: "enrichment"
 tags: ["enrichment", "indoor cats", "play", "home alone", "work"]
 readTime: "7 min read"
@@ -130,7 +130,7 @@ The morning play session matters even more for kittens. A kitten who has chased,
 
 ## Winter Workdays: When You Leave and Come Home in the Dark
 
-Short winter days change the rhythm. Many owners leave before sunrise and get home after dark, so the window view has fewer hours of daylight to work with and the evening energy burst starts as soon as you walk in. Our [winter enrichment for indoor cats](/blog/winter-enrichment-indoor-cats) list has 15 cold-weather ideas, from short wand sessions to warm window perches and puzzle breakfasts.
+Short winter days change the rhythm. Many owners leave before sunrise and get home after dark, so the window view has fewer hours of daylight to work with and the evening energy burst starts as soon as you walk in. Our [winter enrichment for indoor cats](/blog/indoor-cat-enrichment-ideas#winter-indoor-enrichment) list has 15 cold-weather ideas, from short wand sessions to warm window perches and puzzle breakfasts.
 
 A few adjustments help:
 
@@ -138,6 +138,20 @@ A few adjustments help:
 - **Make the after-work session non-negotiable.** In winter it is often the only active play of the day, so do it before you start dinner or open your laptop.
 - **Lean on food puzzles for the dark hours.** Foraging and treat dispenser toys do not depend on daylight the way bird-watching does.
 
-If you work from home part of the week, the routine is slightly different. See [how to keep an indoor cat busy while you work from home](/blog/how-to-keep-indoor-cat-busy-while-working-from-home). If you have an only cat who seems clingy when you return, [do single cats get lonely?](/blog/do-single-cats-get-lonely) helps you tell loneliness from boredom. And for trips longer than a workday, read [leaving your cat home alone on vacation](/blog/leaving-cat-alone-on-vacation). For a Friday-to-Sunday trip, use [can you leave a cat alone for a weekend](/blog/can-i-leave-my-cat-alone-for-a-weekend). In winter, a [heated window perch](/blog/heated-cat-window-perch) can keep that brightest window in use after the glass turns cold.
+If you work from home part of the week, the routine is slightly different. See [how to keep an indoor cat busy while you work from home](#work-from-home). If you have an only cat who seems clingy when you return, [do single cats get lonely?](/blog/signs-cat-is-bored#lonely-single-cat) helps you tell loneliness from boredom. And for trips longer than a workday, read [leaving your cat home alone on vacation](/blog/leaving-cat-alone-on-vacation). For a Friday-to-Sunday trip, use [can you leave a cat alone for a weekend](/blog/leaving-cat-alone-on-vacation#weekend). In winter, a [heated window perch](/blog/cat-window-perch#heated-perches) can keep that brightest window in use after the glass turns cold.
 
 *Trying to figure out which of these actually changes your cat's day? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play and behavior so you can see what is working and what is not.*
+
+<h2 id="low-effort-products">Low-effort products and routines for busy owners</h2>
+
+Set up three layers: a passive outlet such as a window or connected shelves, a food outlet such as a puzzle or dispenser, and a short play session before you serve a meal. Set up water as an extra place to explore, and arrange shelves as a route between resting spots.
+
+Skip unsupervised toys that need monitoring, noisy equipment, and gadgets that add clutter without changing the cat’s routine.
+
+Options to compare: [PETALPAW fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987), [Pokpet fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20).
+
+<h2 id="work-from-home">Working from home with a cat</h2>
+
+Play with a wand for 5–10 minutes before your first work block, then serve breakfast in a puzzle. Set up a bed, shelf or perch near the desk as an approved place to settle. Save a puzzle for calls or load a dispenser before a meeting. A two-minute play break between calls can help. Offer it before your cat starts demanding attention.
+
+If your cat sits on the keyboard, redirect them to the nearby perch. For repeated interruptions, play or feed before the call. If you close the door, give your cat something to do outside it.

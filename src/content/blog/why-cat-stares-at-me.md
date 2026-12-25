@@ -105,7 +105,7 @@ When a cat is anxious, the eyes can go wide and fixed. The body gets stiffer. Th
 
 This can happen after visitors, loud construction, a new pet, a move, or even a subtle shift in household rhythm.
 
-**What helps:** Lower the pressure. Keep the room quiet, make sure hiding spots and vertical escape routes are available, and avoid forcing interaction. If your cat's stress shows up in other ways too, you may also notice behaviors like [knocking things off tables](/blog/why-cat-knocks-things-off-tables) or restless night waking. [FELIWAY Classic Diffuser](https://amazon.com/dp/B01AVIIFRA?tag=pawandsage21-20) is a reasonable environmental support option for stress-related behavior.
+**What helps:** Lower the pressure. Keep the room quiet, make sure hiding spots and vertical escape routes are available, and avoid forcing interaction. If your cat's stress shows up in other ways too, you may also notice behaviors like [knocking things off tables](/blog/signs-cat-is-bored#knocking-things-off-tables) or restless night waking. [FELIWAY Classic Diffuser](https://amazon.com/dp/B01AVIIFRA?tag=pawandsage21-20) is a reasonable environmental support option for stress-related behavior.
 
 ## 7. Sometimes It Really Does Warrant a Vet Check
 

@@ -111,11 +111,8 @@ export const pillars: Pillar[] = [
         blurb: 'Accidents, straining, odd habits. Rule out medical causes first, then look at the box.',
         slugs: [
           'cat-peeing-outside-litter-box',
-          'cat-pooping-outside-litter-box',
-          'cat-peeing-on-bed',
           'cat-sitting-in-litter-box',
           'cat-not-covering-poop',
-          'why-cats-kick-litter-everywhere',
           'best-litter-box-for-cats-that-pee-high',
         ],
       },
@@ -135,7 +132,6 @@ export const pillars: Pillar[] = [
         slugs: [
           'best-cat-litter',
           'really-great-cat-litter-review',
-          'really-great-cat-litter-vs-pidan',
           'worlds-best-cat-litter-review',
           'pretty-litter-vs-tidy-cats',
           'best-litter-for-litter-robot',
@@ -197,7 +193,7 @@ export const pillars: Pillar[] = [
       {
         heading: 'Night-time behavior',
         blurb: 'Early wake-ups, night meowing and the evening zoomies.',
-        slugs: ['why-cat-wakes-you-3am', 'cat-meowing-at-night', 'how-to-tire-out-a-cat'],
+        slugs: ['why-cat-wakes-you-3am', 'how-to-tire-out-a-cat'],
       },
       {
         heading: 'Problem behavior and how to redirect it',
@@ -207,7 +203,7 @@ export const pillars: Pillar[] = [
           anchor: 'why cats bite during petting',
           after: ' and find ways to redirect behaviors like scratching furniture and knocking things over.',
         },
-        slugs: ['why-cat-bites-when-petted', 'why-cat-knocks-things-off-tables', 'how-to-stop-cat-scratching-furniture', 'cat-destroying-everything', 'best-cat-scratchers'],
+        slugs: ['why-cat-bites-when-petted', 'best-cat-scratchers'],
       },
       {
         heading: 'Mood, boredom and loneliness',
@@ -217,12 +213,12 @@ export const pillars: Pillar[] = [
           anchor: '7 signs your cat is bored',
           after: ' to help tell boredom from loneliness or illness.',
         },
-        slugs: ['signs-cat-is-bored', 'cat-bored-lonely-or-sick', 'indoor-cat-depression', 'do-single-cats-get-lonely'],
+        slugs: ['signs-cat-is-bored'],
       },
       {
         heading: 'Litter box behavior',
         blurb: 'Accidents and odd litter habits have their own guide.',
-        slugs: ['cat-peeing-outside-litter-box', 'cat-not-covering-poop', 'why-cats-kick-litter-everywhere'],
+        slugs: ['cat-peeing-outside-litter-box', 'cat-not-covering-poop'],
       },
     ],
     categories: ['behavior'],
@@ -254,7 +250,7 @@ export const pillars: Pillar[] = [
       {
         heading: '1. Play: how much and how',
         blurb: 'The hunt sequence, session length and toys that hold attention.',
-        slugs: ['how-much-playtime-does-a-cat-need', 'how-to-tire-out-a-cat', 'cat-wont-play-with-toys', 'do-cats-get-bored-of-their-toys', 'best-interactive-cat-toys', 'silvervine-vs-catnip'],
+        slugs: ['how-to-tire-out-a-cat', 'cat-wont-play-with-toys', 'best-interactive-cat-toys', 'silvervine-vs-catnip'],
       },
       {
         heading: '2. Food as enrichment',
@@ -269,7 +265,7 @@ export const pillars: Pillar[] = [
       {
         heading: '4. Busy owners and cats home alone',
         blurb: 'Keeping a cat engaged while you work.',
-        slugs: ['how-to-keep-cat-busy-while-at-work', 'how-to-keep-indoor-cat-busy-while-working-from-home', 'low-effort-cat-enrichment-products-busy-owners', 'mental-stimulation-for-cats'],
+        slugs: ['how-to-keep-cat-busy-while-at-work'],
       },
       {
         heading: '5. Ideas and checklists',
@@ -279,7 +275,7 @@ export const pillars: Pillar[] = [
           anchor: 'indoor cat enrichment ideas',
           after: ' for activities you can set up with things you already have.',
         },
-        slugs: ['indoor-cat-enrichment-ideas', 'diy-cat-enrichment', 'winter-enrichment-indoor-cats'],
+        slugs: ['indoor-cat-enrichment-ideas'],
       },
     ],
     categories: ['enrichment'],
@@ -326,12 +322,12 @@ export const pillars: Pillar[] = [
       {
         heading: '3. Safe home',
         blurb: 'Plants, foods and household products to check.',
-        slugs: ['are-spider-plants-toxic-to-cats', 'is-pothos-toxic-to-cats', 'can-cats-drink-milk', 'holiday-plants-toxic-to-cats', 'cat-window-balcony-safety'],
+        slugs: ['are-spider-plants-toxic-to-cats', 'is-pothos-toxic-to-cats', 'can-cats-drink-milk', 'holiday-plants-toxic-to-cats'],
       },
       {
         heading: '4. Everyday care',
         blurb: 'Nails, scratching, water and time alone.',
-        slugs: ['how-to-trim-cat-nails-at-home', 'how-to-stop-cat-scratching-furniture', 'best-cat-water-fountains-cats-not-drinking-enough', 'can-i-leave-my-cat-alone-for-a-weekend'],
+        slugs: ['cat-nail-clippers-vs-grinder', 'best-cat-scratchers', 'best-cat-water-fountains-cats-not-drinking-enough', 'leaving-cat-alone-on-vacation'],
       },
     ],
     categories: ['new-cat'],
@@ -362,7 +358,7 @@ export const pillars: Pillar[] = [
     vetNote: POISON_CONTROL_NOTE,
     sections: [],
     categories: ['health-safety'],
-    alsoInclude: ['holiday-plants-toxic-to-cats', 'is-tinsel-bad-for-cats', 'can-cats-eat-turkey-thanksgiving', 'summer-dangers-for-cats', 'heatstroke-in-cats'],
+    alsoInclude: ['holiday-plants-toxic-to-cats', 'can-cats-eat-turkey-thanksgiving', 'summer-dangers-for-cats'],
     faq: [
       {
         question: 'What is the ASPCA poison control number?',

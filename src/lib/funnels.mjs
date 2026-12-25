@@ -99,15 +99,6 @@ export const MONEY_PAGES = {
       { name: 'K&H Heated Kitty Sill Window Perch', href: A('B07PF1L6LP'), note: 'Warm window seat' },
     ],
   },
-  'heated-cat-window-perch': {
-    title: 'Best heated window perches',
-    problem: 'Window-watching in winter?',
-    cta: 'See the window perch picks',
-    picks: [
-      { name: 'K&H Heated Kitty Sill Window Perch', href: A('B07PF1L6LP'), note: 'Heated sill perch' },
-      { name: 'Tuft & Paw Cloud Nine Window Hammock', href: TP('cloud-nine-window-hammock'), note: 'Rated to 30 lb on glass' },
-    ],
-  },
   'cat-window-perch': {
     title: 'Best cat window perches',
     problem: 'Give your indoor cat a view',
@@ -135,15 +126,6 @@ export const MONEY_PAGES = {
     picks: [
       { name: 'PETLIBRO Granary 5L WiFi Feeder', href: A('B0DRBCCK7V'), note: 'App scheduling' },
       { name: 'PetSafe Healthy Pet Simply Feed', href: A('B00VIXRB6O'), note: 'Programmable meals' },
-    ],
-  },
-  'furbo-vs-petcube': {
-    title: 'Furbo vs Petcube',
-    problem: 'Want to check on your cat while away?',
-    cta: 'Compare pet cameras',
-    picks: [
-      { name: 'Furbo 360° Cat Camera (no ongoing cost)', href: A('B0C4XXBY44'), note: 'Rotating view' },
-      { name: 'Petcube Cam', href: A('B088C4NHRS'), note: 'Compact, budget' },
     ],
   },
   'feliway-vs-comfort-zone': {
@@ -214,19 +196,11 @@ export const MONEY_PAGES = {
 // Guides that readers may open while deciding whether their cat needs urgent care.
 const URGENT_HEALTH_POSTS = new Set([
   'can-cats-eat-turkey-thanksgiving',
-  'can-cats-get-sunburn',
-  'cat-bored-lonely-or-sick',
-  'cat-meowing-at-night',
   'cat-not-covering-poop',
-  'cat-peeing-on-bed',
   'cat-peeing-outside-litter-box',
-  'cat-pooping-outside-litter-box',
   'cat-sitting-in-litter-box',
   'get-rid-of-fleas-on-cats',
-  'heatstroke-in-cats',
   'holiday-plants-toxic-to-cats',
-  'is-tinsel-bad-for-cats',
-  'keep-cats-warm-without-heat',
   'kitten-milk-replacement',
   'summer-dangers-for-cats',
 ]);
@@ -237,50 +211,24 @@ export function isUrgentHealthPost(slug) {
 
 /** Informational article -> money page it feeds. */
 export const FUNNEL_MAP = {
-  '5-minute-cat-enrichment-hot-summer-days': 'best-interactive-cat-toys',
-  'can-i-leave-my-cat-alone-for-a-weekend': 'petlibro-vs-petsafe-automatic-feeder',
-  'cat-destroying-everything': 'best-cat-scratchers',
   'cat-sensory-garden-summer': 'silvervine-vs-catnip',
   'cat-shedding-summer': 'best-cooling-products-for-cats',
-  'cat-sitter-checklist-summer': 'furbo-vs-petcube',
   'cat-water-play-cooling-games': 'best-cat-water-fountains-cats-not-drinking-enough',
-  'cat-window-balcony-safety': 'cat-window-perch',
   'cat-wont-play-with-toys': 'best-interactive-cat-toys',
-  'diy-cat-enrichment': 'best-puzzle-feeders-cats',
-  'do-cats-get-bored-of-their-toys': 'best-interactive-cat-toys',
-  'do-single-cats-get-lonely': 'furbo-vs-petcube',
-  'frozen-cat-treats-ice-games': 'churu-vs-delectables',
   'how-to-keep-cat-busy-while-at-work': 'best-puzzle-feeders-cats',
-  'how-to-keep-indoor-cat-busy-while-working-from-home': 'best-interactive-cat-toys',
-  'how-to-stop-cat-scratching-furniture': 'best-cat-scratchers',
   'how-to-tire-out-a-cat': 'best-interactive-cat-toys',
-  'how-to-trim-cat-nails-at-home': 'cat-nail-clippers-vs-grinder',
-  'indoor-cat-depression': 'cat-window-perch',
   'indoor-cat-enrichment-ideas': 'best-modern-cat-trees',
-  'indoor-cat-summer-station': 'best-cooling-products-for-cats',
-  'keep-cat-cool-hot-weather': 'best-cooling-products-for-cats',
   'keep-cats-cool-without-ac': 'best-cooling-products-for-cats',
   'leaving-cat-alone-on-vacation': 'petlibro-vs-petsafe-automatic-feeder',
-  'let-cat-outside-safely': 'cat-window-perch',
-  'mental-stimulation-for-cats': 'best-puzzle-feeders-cats',
   'new-kitten-checklist': 'best-cat-litter',
   'signs-cat-is-bored': 'best-interactive-cat-toys',
-  'summer-cat-enrichment-indoor': 'best-interactive-cat-toys',
-  'summer-grooming-checklist-indoor-cats': 'cat-nail-clippers-vs-grinder',
   'where-to-put-cat-water-fountain': 'best-cat-water-fountains-cats-not-drinking-enough',
   'why-cat-bites-when-petted': 'best-interactive-cat-toys',
-  'why-cat-knocks-things-off-tables': 'best-puzzle-feeders-cats',
   'why-cat-stares-at-me': 'best-interactive-cat-toys',
   'why-cat-wakes-you-3am': 'petlibro-vs-petsafe-automatic-feeder',
-  'why-indoor-cats-get-bored-summer': 'best-interactive-cat-toys',
-  'winter-enrichment-indoor-cats': 'heated-cat-window-perch',
-  'cat-wipes-when-they-help': 'best-cat-litter',
-  'low-effort-cat-enrichment-products-busy-owners': 'best-puzzle-feeders-cats',
   'how-to-clean-litter-robot-4': 'litter-robot-4-vs-5-vs-evo',
-  'why-cats-kick-litter-everywhere': 'best-litter-box-for-cats-that-pee-high',
   'how-to-clean-a-litter-box': 'best-cat-litter',
   'why-does-my-cat-stare-at-the-wall': 'best-interactive-cat-toys',
-  'how-much-playtime-does-a-cat-need': 'best-interactive-cat-toys',
   'why-does-my-cat-knead': 'cat-nail-clippers-vs-grinder',
   'why-does-my-cat-headbutt-me': 'feliway-vs-comfort-zone',
 };
@@ -312,7 +260,6 @@ export const RELATED_GROUPS = {
   space: [
     ['best-modern-cat-trees', 'Best modern cat trees'],
     ['cat-window-perch', 'Best cat window perches'],
-    ['heated-cat-window-perch', 'Best heated window perches'],
     ['cat-wall-shelves-vs-cat-trees', 'Cat wall shelves vs cat trees'],
     ['best-cat-scratchers', 'Best cat scratchers'],
   ],
@@ -323,11 +270,10 @@ export const RELATED_GROUPS = {
   warm: [
     ['best-heated-cat-beds-senior-cats', 'Best heated cat beds'],
     ['self-warming-vs-heated-cat-bed', 'Self-warming vs heated cat bed'],
-    ['heated-cat-window-perch', 'Best heated window perches'],
   ],
   away: [
     ['petlibro-vs-petsafe-automatic-feeder', 'Petlibro vs PetSafe automatic feeder'],
-    ['furbo-vs-petcube', 'Furbo vs Petcube'],
+    ['best-cat-cameras', 'Best cat cameras'],
   ],
   holiday: [
     ['black-friday-cat-deals', 'Black Friday cat deals'],
@@ -376,9 +322,9 @@ const MONEY_GROUP = {
   'litter-robot-4-vs-5-vs-evo': 'robot',
   'best-interactive-cat-toys': 'play', 'best-puzzle-feeders-cats': 'play',
   'silvervine-vs-catnip': 'play', 'best-cat-scratchers': 'space', 'best-modern-cat-trees': 'space', 'cat-window-perch': 'space',
-  'heated-cat-window-perch': 'warm', 'best-heated-cat-beds-senior-cats': 'warm',
+  'best-heated-cat-beds-senior-cats': 'warm',
   'best-cat-water-fountains-cats-not-drinking-enough': 'water', 'best-cooling-products-for-cats': 'water',
-  'petlibro-vs-petsafe-automatic-feeder': 'away', 'furbo-vs-petcube': 'away',
+  'petlibro-vs-petsafe-automatic-feeder': 'away',
   'cat-proof-christmas-tree': 'holiday', 'best-gifts-for-cat-lovers': 'holiday',
   'feliway-vs-comfort-zone': 'care', 'churu-vs-delectables': 'care', 'cat-nail-clippers-vs-grinder': 'care',
 };
@@ -386,7 +332,7 @@ const MONEY_GROUP = {
 /** Money / commercial pages that get only the "Related comparisons" block (no top box). */
 const PAGE_GROUP = {
   'best-cat-litter': 'litter', 'best-litter-box-for-cats-that-pee-high': 'litter', 'best-litter-box-furniture': 'litter',
-  'really-great-cat-litter-review': 'litter', 'really-great-cat-litter-vs-pidan': 'litter',
+  'really-great-cat-litter-review': 'litter',
   'worlds-best-cat-litter-review': 'litter', 'pretty-litter-vs-tidy-cats': 'litter', 'tuft-and-paw-cove-vs-cubby': 'litter',
   'litter-robot-4-vs-5-vs-evo': 'robot', 'litter-robot-alternatives': 'robot',
   'best-automatic-litter-box': 'robot',
@@ -396,10 +342,10 @@ const PAGE_GROUP = {
   'silvervine-vs-catnip': 'play', 'best-cat-scratchers': 'space', 'best-modern-cat-trees': 'space',
   'cat-window-perch': 'space', 'cat-wall-shelves-vs-cat-trees': 'space',
   'best-cat-water-fountains-cats-not-drinking-enough': 'water', 'best-cooling-products-for-cats': 'water',
-  'best-heated-cat-beds-senior-cats': 'warm', 'self-warming-vs-heated-cat-bed': 'warm', 'heated-cat-window-perch': 'warm',
-  'petlibro-vs-petsafe-automatic-feeder': 'away', 'furbo-vs-petcube': 'away',
+  'best-heated-cat-beds-senior-cats': 'warm', 'self-warming-vs-heated-cat-bed': 'warm',
+  'petlibro-vs-petsafe-automatic-feeder': 'away',
   'black-friday-cat-deals': 'holiday', 'best-gifts-for-cat-lovers': 'holiday', 'cat-proof-christmas-tree': 'holiday',
-  'cat-advent-calendar': 'holiday', 'cat-tunnel-christmas-tree-skirt': 'holiday',
+  'cat-advent-calendar': 'holiday',
   'feliway-vs-comfort-zone': 'care', 'churu-vs-delectables': 'care', 'cat-nail-clippers-vs-grinder': 'care', 'tuft-and-paw-review': 'care',
 };
 
@@ -441,7 +387,6 @@ function relatedFor(group, slug, target) {
 export const STICKY_TOP = {
   'tuft-and-paw-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
   'really-great-cat-litter-review': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
-  'really-great-cat-litter-vs-pidan': { name: 'Really Great Cat Litter (Tuft & Paw)', href: TP('really-great-cat-litter') },
   'tuft-and-paw-cove-vs-cubby': { name: 'Tuft & Paw Cubby Litter Box', href: TP('cubby-litter-box') },
   'worlds-best-cat-litter-review': { name: "World's Best Multiple Cat Unscented", href: A('B07DGYXWX1') },
   'best-automatic-litter-box-multiple-cats': { name: 'Whisker Litter-Robot 4', href: A('B0B7835C46') },

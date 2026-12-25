@@ -17,8 +17,8 @@ test('sitemap contains exactly the indexable blog pages after consolidation', (t
     const html = readFileSync(`dist${path}/index.html`, 'utf8');
     return !/<meta name="robots" content="[^"]*\bnoindex\b/i.test(html);
   }).sort();
-  assert.equal(built.length - indexable.length, 0, 'Sprint 1 should have no noindex articles');
-  assert.equal(listed.length, 158);
+  assert.equal(built.length - indexable.length, 0, 'Wave 2 should have no noindex articles');
+  assert.equal(listed.length, 113);
   assert.deepEqual(listed, indexable);
   t.diagnostic(`${listed.length} blog URLs, ${built.length - indexable.length} noindex articles`);
 });

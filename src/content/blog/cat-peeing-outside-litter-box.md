@@ -3,7 +3,7 @@ title: "Cat Peeing Outside the Litter Box? Causes and Fixes That Work"
 seoTitle: "Cat Peeing Outside the Litter Box? Causes & Fixes"
 description: "Why is my cat peeing outside the litter box? A vet-backed checklist: medical causes, then box, litter, location and stress, from Cornell, ASPCA and AAFP."
 pubDate: 2026-11-18T16:00:00Z
-updatedDate: 2026-11-18T16:00:00Z
+updatedDate: 2026-12-25
 category: "behavior"
 tags: ["cat peeing outside litter box", "house soiling", "litter box problems", "cat urinating outside box"]
 readTime: "3 min read"
@@ -31,6 +31,9 @@ sources:
   - title: "Feline Lower Urinary Tract Disease"
     url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease"
     publisher: "Cornell Feline Health Center"
+  - title: "Cognitive Dysfunction"
+    url: "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cognitive-dysfunction"
+    publisher: "Cornell Feline Health Center"
 faq:
   - question: "Why is my cat suddenly peeing outside the litter box?"
     answer: "Start with a vet visit. Cornell Feline Health Center lists medical problems, aversion to the box and a preference for another location as the main causes, and urinary inflammation can make urinating painful."
@@ -40,6 +43,8 @@ faq:
     answer: "An enzymatic cleaner designed for pet odors (ASPCA). Avoid ammonia or vinegar, which Cornell says smell like urine."
   - question: "When is peeing outside the box an emergency?"
     answer: "If your cat strains and passes little or no urine. VCA Animal Hospitals calls a urethral obstruction an absolute emergency."
+  - question: "How do I get cat urine out of a mattress?"
+    answer: "Blot first and treat the mattress with an enzymatic pet cleaner. Cornell advises avoiding ammonia and vinegar, which can smell like urine to cats."
 draft: false
 ---
 **Quick answer:** Rule out a medical problem first, because painful urination is one of the most common reasons cats avoid the box. Then work through the box itself: cleanliness, litter type, size, location and stress. Cornell Feline Health Center says house soiling is **the most common behavior problem cat owners report**, and that the fix depends on the cause: a medical problem, an aversion to the box, or a preference for another spot.
@@ -76,11 +81,23 @@ Cornell says odors must be **neutralized, not just deodorized**, and warns again
 
 Cornell says cats probably lack the cognitive ability for "revenge" and do not see urine as unpleasant the way we do. Punishment adds stress, and stress makes FIC and avoidance worse. If a cat is spraying (backing up to a vertical surface with the tail upright, as the ASPCA describes), that is marking, a different problem. Cornell notes that a synthetic pheromone (Feliway) can discourage spraying on treated areas; we compare the options in [Feliway vs Comfort Zone](/blog/feliway-vs-comfort-zone).
 
+<h2 id="pooping-outside-the-box">Pooping outside the litter box</h2>
+
+Cornell describes digestive problems, mobility limits and cognitive changes as possible causes. Arthritis can make it hard to reach or climb into the box. Call your veterinarian about diarrhea, constipation, straining, blood or pain when entering the box.
+
+Try a second box if your cat avoids one once it contains stool. Older cats may need a low entry, and the ASPCA notes that top-entry designs can be difficult. Once a suitable box is available, foil or an upside-down plastic runner can discourage reuse of a soiled spot.
+
+<h2 id="peeing-on-the-bed">Peeing on the bed</h2>
+
+Some cats prefer soft surfaces such as bedding, carpet or soil, according to the ASPCA. Cornell also points to stress from moving, unfamiliar furniture or conflict between cats. A puddle on a bed is different from spraying against a vertical surface.
+
+Wash all the bedding, treat the mattress with an enzymatic cleaner, and block access while it dries or protect the surface with plastic. Cornell suggests offering a carpet remnant in the box and gradually adding litter if the cat has developed a strong surface preference.
+
 ## Related litter box guides
 
 - [How to stop cat spraying and spot urine marking](/blog/how-to-stop-cat-spraying)
-- [Cat pooping outside the litter box](/blog/cat-pooping-outside-litter-box)
-- [Cat peeing on the bed](/blog/cat-peeing-on-bed)
+- [Cat pooping outside the litter box](#pooping-outside-the-box)
+- [Cat peeing on the bed](#peeing-on-the-bed)
 - [How to transition a cat to a new litter](/blog/best-cat-litter#switching)
 - [The complete litter box guide](/guides/litter-box)
 

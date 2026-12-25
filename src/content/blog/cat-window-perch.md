@@ -3,7 +3,7 @@ title: "Best Cat Window Perches {year}: \"Cat TV\" for Indoor Cats (Incl. Large 
 seoTitle: "Best Cat Window Perches {year} (Incl. Large Cats)"
 description: "The best cat window perches and how to set one up: why 'Cat TV' cures indoor boredom, suction-cup vs sill perches, picks for large cats, and bird feeders."
 pubDate: 2026-06-19
-updatedDate: 2026-11-18T15:00:00Z
+updatedDate: 2026-12-25
 category: "enrichment"
 tags: ["enrichment", "indoor cats", "window perch", "cat tv", "boredom"]
 readTime: "7 min read"
@@ -19,6 +19,18 @@ sources:
   - title: "Indoor Pet Initiative — Cats"
     url: "https://indoorpet.osu.edu/cats"
     publisher: "The Ohio State University College of Veterinary Medicine"
+  - title: "K&H Kitty Sill and Thermo-Kitty Sill"
+    url: "https://khpet.com/products/kitty-sill-thermo-kitty-sill"
+    publisher: "K&H Pet Products"
+  - title: "Cold Weather Animal Safety"
+    url: "https://www.avma.org/resources-tools/pet-owners/petcare/cold-weather-animal-safety"
+    publisher: "American Veterinary Medical Association"
+  - title: "How Cold Is Too Cold for Cats?"
+    url: "https://www.petmd.com/cat/general-health/how-cold-is-too-cold-for-cats"
+    publisher: "PetMD (Sandra C. Mitchell, DVM, DABVP)"
+  - title: "Basic Indoor Cat Needs"
+    url: "https://indoorpet.osu.edu/cats/basic-indoor-cat-needs"
+    publisher: "Ohio State University Indoor Pet Initiative"
 faq:
   - question: "Do window perches actually help with cat boredom?"
     answer: "Yes, and they punch well above their price. A window with a view gives an indoor cat hours of passive stimulation: birds, movement, weather, and changing light to track and stalk. Behaviorists routinely name a window view as the single cheapest high-impact upgrade for an indoor cat."
@@ -81,8 +93,8 @@ Big cats need a perch with a real weight rating, not a guess. The [Tuft & Paw Cl
 
 - Check the maker's weight limit and leave a margin above your cat's weight.
 - Mount suction cups on clean, smooth glass only, and press them again every week or two.
-- For heavy jumpers, a [heated window perch](/blog/heated-cat-window-perch) that sits on the sill, or a [modern cat tree](/blog/best-modern-cat-trees) placed beside the window, takes the load off the glass.
-- Check screens and balconies too: [cat window and balcony safety](/blog/cat-window-balcony-safety).
+- For heavy jumpers, a [heated window perch](#heated-perches) that sits on the sill, or a [modern cat tree](/blog/best-modern-cat-trees) placed beside the window, takes the load off the glass.
+- Check screens and balconies too: [cat window and balcony safety](/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety).
 
 ## Getting a Reluctant Cat to Use It
 
@@ -97,10 +109,18 @@ If your cat ignores a new perch, it is almost always about placement or incentiv
 
 A window perch is not a complete enrichment plan on its own, it is the passive layer that runs in the background while the active layers, play and puzzles, fill the rest. Pair Cat TV with a daily play session and a foraging meal and you have covered the whole spectrum: things to watch, things to chase, and things to solve.
 
-For the active side of that equation, see [mental stimulation for cats](/blog/mental-stimulation-for-cats), and for the broader set of quick wins, [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
+For the active side of that equation, see [mental stimulation for cats](/blog/indoor-cat-enrichment-ideas#mental-stimulation), and for the broader set of quick wins, [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
 
 Of every upgrade in this niche, a window perch with a feeder is the one with the best ratio of cost to payoff. A modest, one-time setup buys your cat hours of daily engagement, and buys you a cat that watches the birds instead of redecorating the living room.
 
-In winter, the glass next to a perch gets cold after dark. See our dedicated guide to [heated window perches](/blog/heated-cat-window-perch), and [keeping cats warm in winter](/blog/keep-cats-warm-without-heat) for other warm spots.
+In winter, the glass next to a perch gets cold after dark. See our dedicated guide to [heated window perches](#heated-perches), and [keeping cats warm in winter](/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan) for other warm spots.
 
 *Wondering whether the window is actually keeping your cat content? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily behavior so you can see what genuinely fills their day and what still needs an outlet.*
+
+<h2 id="heated-perches">Heated window perches</h2>
+
+K&H lists its Heated Kitty Sill at 14 by 24 inches and up to 40 lb. It needs a windowsill at least two inches deep. Its 6 W heater is MET tested. K&H says the surface is about 15°F above room temperature when empty and about 102°F with a cat on it. It has a 5.5 ft cord, no switch and a one-year warranty. Follow the instruction against using an extension cord.
+
+PetMD notes that temperatures below about 45–50°F can be uncomfortable for cats. AVMA cautions that heating pads can burn. Offer an unheated spot nearby and skip heating pads made for people.
+
+Options to compare: [K&H Heated Kitty Sill](https://www.amazon.com/dp/B07PF1L6LP?tag=pawandsage21-20).

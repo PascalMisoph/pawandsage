@@ -2,7 +2,7 @@
 title: "Cat Enrichment Ideas: 20 Easy Indoor Activities"
 description: "20 cat enrichment ideas for indoor cats, from free DIY games to under-$30 upgrades. Easy activities for bored house cats in any season, winter included."
 pubDate: 2026-04-12
-updatedDate: 2026-11-01
+updatedDate: 2026-12-25
 category: "enrichment"
 tags: ["enrichment", "indoor cat", "boredom", "diy"]
 readTime: "10 min read"
@@ -18,6 +18,18 @@ sources:
   - title: "General Principles of Feline Well-being"
     url: "https://catvets.com/resource/general-principles-of-feline-well-being-position-statement/"
     publisher: "FelineVMA"
+  - title: "Feline Environmental Needs"
+    url: "https://indoorpet.osu.edu/cats"
+    publisher: "Ohio State University Indoor Pet Initiative"
+  - title: "Cold Weather Animal Safety"
+    url: "https://www.avma.org/resources-tools/pet-owners/petcare/cold-weather-animal-safety"
+    publisher: "AVMA"
+  - title: "How Cold Is Too Cold for Cats?"
+    url: "https://www.petmd.com/cat/general-health/how-cold-is-too-cold-for-cats"
+    publisher: "PetMD"
+  - title: "Feline Environmental Needs and Enrichment"
+    url: "https://www.mspca.org/pet_resources/feline-enrichment/"
+    publisher: "MSPCA-Angell"
 faq:
   - question: "How can I enrich my indoor cat without spending much money?"
     answer: "Boxes, paper bags with handles removed, treat hunts, moved food locations, window access, and short wand sessions are all low-cost ways to make indoor life more stimulating."
@@ -81,7 +93,7 @@ If your cat likes to paw upward or chase small movements, a doorway treat toy ca
 
 ### 9. A window perch
 
-If you don't have furniture by a window, a suction-cup window perch is around $25 and gives your cat front-row seats to the outdoor show. In the colder months, pair that perch with the ideas in [winter enrichment for indoor cats](/blog/winter-enrichment-indoor-cats).
+If you don't have furniture by a window, a suction-cup window perch is around $25 and gives your cat front-row seats to the outdoor show. In the colder months, pair that perch with the ideas in [winter enrichment for indoor cats](#winter-indoor-enrichment).
 
 ### 10. Catnip toys (rotated)
 
@@ -135,7 +147,19 @@ The most overlooked enrichment is paying attention. Notice which corner they avo
 
 ---
 
-## Winter Indoor Enrichment
+<h2 id="winter-indoor-enrichment">Winter Indoor Enrichment</h2>
+
+Try a three-minute hallway chase on a dark afternoon. Start food puzzles with wide openings and use foods your cat already eats. A timed feeder can keep meals on schedule, but it does not provide puzzle work by itself. Offer a warm resting spot after play, and in a multi-cat home give each cat a high spot and feeding station and play with them separately if needed.
+
+AVMA cautions that a heated bed cannot make a cold room safe. Less play in an older cat can reflect arthritis. Call your vet about sudden hiding or changes in litter box habits. For a scent change, see [silvervine vs. catnip](/blog/silvervine-vs-catnip).
+
+| When | Activity |
+| --- | --- |
+| Early in the week | Hallway wand chase and a warm rest spot afterward |
+| Midweek | Easy food puzzle at a regular meal |
+| Weekend | Rotate the toy or scent and give each cat a separate turn |
+
+Options to compare: [SmartyKat Silly Silver Stix](https://www.amazon.com/dp/B0BSNYWB1X?tag=pawandsage21-20), [From The Field silvervine and catnip](https://www.amazon.com/dp/B01G3IBQIC?tag=pawandsage21-20), [K&H Thermo-Kitty heated bed](https://www.amazon.com/dp/B07HMVNXXS?tag=pawandsage21-20), [K&H self-warming pad](https://www.amazon.com/dp/B07PF1KYYK?tag=pawandsage21-20).
 
 Cold, dark months shrink an indoor cat's world: fewer daylight hours at the window, less going on outside, and often less play because everyone is tired. A few seasonal tweaks keep enrichment going:
 
@@ -154,17 +178,17 @@ Every idea above has a deeper guide. Pick the one that matches what your cat nee
 - [Why your cat won't play with toys](/blog/cat-wont-play-with-toys)
 
 **Work the brain**
-- [Mental stimulation for cats: 12 ways](/blog/mental-stimulation-for-cats)
+- [Mental stimulation for cats: 12 ways](#mental-stimulation)
 - [Best puzzle feeders for cats](/blog/best-puzzle-feeders-cats)
 - [Puzzle feeders for wet food](/blog/best-puzzle-feeders-cats#wet-food)
 - [Best treat dispenser toys](/blog/best-puzzle-feeders-cats#treat-dispensers)
 
 **Free and DIY**
-- [DIY cat enrichment from things you already have](/blog/diy-cat-enrichment)
-- [The toy rotation system](/blog/do-cats-get-bored-of-their-toys)
+- [DIY cat enrichment from things you already have](#diy)
+- [The toy rotation system](/blog/cat-wont-play-with-toys#toy-rotation)
 
 **Holiday enrichment**
-- [Cat tunnel Christmas tree skirts](/blog/cat-tunnel-christmas-tree-skirt)
+- [Cat tunnel Christmas tree skirts](/blog/cat-proof-christmas-tree#tunnel-skirts)
 
 **Vertical space and views**
 - [Cat window perches](/blog/cat-window-perch)
@@ -174,15 +198,31 @@ Every idea above has a deeper guide. Pick the one that matches what your cat nee
 
 **When you're busy or away**
 - [How to keep your cat entertained while you're at work](/blog/how-to-keep-cat-busy-while-at-work)
-- [Keeping an indoor cat busy while you work from home](/blog/how-to-keep-indoor-cat-busy-while-working-from-home)
-- [Low-effort enrichment products for busy owners](/blog/low-effort-cat-enrichment-products-busy-owners)
-- [Do single cats get lonely?](/blog/do-single-cats-get-lonely)
+- [Keeping an indoor cat busy while you work from home](/blog/how-to-keep-cat-busy-while-at-work#work-from-home)
+- [Low-effort enrichment products for busy owners](/blog/how-to-keep-cat-busy-while-at-work#low-effort-products)
+- [Do single cats get lonely?](/blog/signs-cat-is-bored#lonely-single-cat)
 
 **Is it boredom?**
 - [7 signs your cat is bored](/blog/signs-cat-is-bored)
-- [Bored, lonely, or sick? How to tell](/blog/cat-bored-lonely-or-sick)
-- [Indoor cat depression: signs and fixes](/blog/indoor-cat-depression)
+- [Bored, lonely, or sick? How to tell](/blog/signs-cat-is-bored#bored-lonely-or-sick)
+- [Indoor cat depression: signs and fixes](/blog/signs-cat-is-bored#withdrawn-or-depressed)
 
 The point of all this: indoor life isn't a sentence. It's a setup that needs to be designed. The cats whose owners commit to even three or four of these are noticeably calmer, more confident, and easier to live with.
 
-Pick three to start with this week. See what changes. To keep track, print the free [indoor cat enrichment checklist](/indoor-cat-enrichment-checklist): daily, weekly, and monthly tasks on one page. If the slump is seasonal, [why indoor cats get bored in summer](/blog/why-indoor-cats-get-bored-summer) is the shorter diagnostic. Shopping for durable upgrades this month? Start with the [Black Friday cat deals](/blog/black-friday-cat-deals) hub or browse [Compare](/compare).
+Pick three to start with this week. See what changes. To keep track, print the free [indoor cat enrichment checklist](/indoor-cat-enrichment-checklist): daily, weekly, and monthly tasks on one page. If the slump is seasonal, [why indoor cats get bored in summer](/blog/signs-cat-is-bored#summer-boredom) is the shorter diagnostic. Shopping for durable upgrades this month? Start with the [Black Friday cat deals](/blog/black-friday-cat-deals) hub or browse [Compare](/compare).
+
+<h2 id="mental-stimulation">Mental stimulation beyond the basics</h2>
+
+Start with a maze feeder and progress to a puzzle with several mechanisms. Once a cat has memorized the puzzle, change something about the task. A snuffle mat is a gentler option for older cats. A lick mat offers a quieter activity. Try five minutes of simple reward-based training.
+
+A workable minimum is one puzzle-fed meal, two short play sessions, a passive outlet and a weekly rotation. Change one thing at a time.
+
+Options to compare: [Cat Amazing maze](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20), [TRIXIE Flip Board](https://amazon.com/dp/B08C53X29M?tag=pawandsage21-20), [Snuffle mat](https://amazon.com/dp/B0CBV7H8XT?tag=pawandsage21-20), [LickiMat](https://amazon.com/dp/B089DN2HY7?tag=pawandsage21-20).
+
+<h2 id="diy">DIY enrichment</h2>
+
+Fold the ends of a cardboard toilet roll around a few pieces of kibble and punch openings. For easier food work, put food in a muffin tin or clean egg carton. Cut openings in a box for peekaboo play or connect boxes to form a maze or fort. Stack corrugated cardboard for a scratcher, roll a ping-pong ball in a dry tub, or make a sock kicker.
+
+Remove tape and staples. Use a ball too big to swallow, and supervise play with loose caps, corks and homemade wands. If your cat swallows string, call your veterinarian.
+
+Options to compare: [Cat grass growing kit](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20).

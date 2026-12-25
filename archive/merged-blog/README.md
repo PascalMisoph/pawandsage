@@ -29,3 +29,53 @@ These source articles were merged into the destinations below. Their original he
 | `best-breakaway-cat-collars` | `/blog/best-gps-cat-trackers#breakaway-collars` |
 | `cat-stocking-stuffers` | `/blog/best-gifts-for-cat-lovers#small-gifts` |
 | `gifts-for-new-cat-owners` | `/blog/best-gifts-for-cat-lovers#new-cat-owners` |
+
+## Wave 2
+
+| Archived article | Redirect destination |
+| --- | --- |
+| `litter-genie-review.mdx` | `/blog/litter-genie-refill-compatibility#review` |
+| `really-great-cat-litter-vs-pidan.mdx` | `/blog/really-great-cat-litter-review#vs-pidan` |
+| `why-cats-kick-litter-everywhere.md` | `/blog/best-litter-box-for-cats-that-pee-high#litter-kicking` |
+| `frozen-cat-treats-ice-games.md` | `/blog/cat-water-play-cooling-games#frozen-treats` |
+| `best-calming-treats-for-cats.mdx` | `/blog/feliway-vs-comfort-zone#calming-treats` |
+| `how-much-playtime-does-a-cat-need.md` | `/blog/how-to-tire-out-a-cat#how-much-play` |
+| `winter-enrichment-indoor-cats.mdx` | `/blog/indoor-cat-enrichment-ideas#winter-indoor-enrichment` |
+| `best-cat-wand-toys.mdx` | `/blog/best-interactive-cat-toys#wand-toys` |
+| `low-effort-cat-enrichment-products-busy-owners.md` | `/blog/how-to-keep-cat-busy-while-at-work#low-effort-products` |
+| `mental-stimulation-for-cats.md` | `/blog/indoor-cat-enrichment-ideas#mental-stimulation` |
+| `summer-cat-enrichment-indoor.md` | `/blog/cat-water-play-cooling-games#summer-enrichment` |
+| `why-indoor-cats-get-bored-summer.md` | `/blog/signs-cat-is-bored#summer-boredom` |
+| `diy-cat-enrichment.md` | `/blog/indoor-cat-enrichment-ideas#diy` |
+| `how-to-keep-indoor-cat-busy-while-working-from-home.md` | `/blog/how-to-keep-cat-busy-while-at-work#work-from-home` |
+| `5-minute-cat-enrichment-hot-summer-days.md` | `/blog/cat-water-play-cooling-games#quick-hot-day-setups` |
+| `do-cats-get-bored-of-their-toys.md` | `/blog/cat-wont-play-with-toys#toy-rotation` |
+| `heated-cat-window-perch.mdx` | `/blog/cat-window-perch#heated-perches` |
+| `cat-tunnel-christmas-tree-skirt.mdx` | `/blog/cat-proof-christmas-tree#tunnel-skirts` |
+| `let-cat-outside-safely.md` | `/blog/best-catio-outdoor-cat-enclosures#outdoor-access` |
+| `cat-window-balcony-safety.md` | `/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety` |
+| `is-tinsel-bad-for-cats.mdx` | `/blog/cat-proof-christmas-tree#tinsel` |
+| `can-cats-get-sunburn.md` | `/blog/best-catio-outdoor-cat-enclosures#sun-safety` |
+| `heatstroke-in-cats.md` | `/blog/keep-cats-cool-without-ac#heatstroke` |
+| `how-to-stop-cat-scratching-furniture.md` | `/blog/best-cat-scratchers#stop-scratching-furniture` |
+| `cat-meowing-at-night.md` | `/blog/why-cat-wakes-you-3am#night-meowing` |
+| `cat-pooping-outside-litter-box.md` | `/blog/cat-peeing-outside-litter-box#pooping-outside-the-box` |
+| `cat-peeing-on-bed.md` | `/blog/cat-peeing-outside-litter-box#peeing-on-the-bed` |
+| `cat-bored-lonely-or-sick.md` | `/blog/signs-cat-is-bored#bored-lonely-or-sick` |
+| `cat-destroying-everything.md` | `/blog/signs-cat-is-bored#destructive-behavior` |
+| `do-single-cats-get-lonely.md` | `/blog/signs-cat-is-bored#lonely-single-cat` |
+| `indoor-cat-depression.md` | `/blog/signs-cat-is-bored#withdrawn-or-depressed` |
+| `why-cat-knocks-things-off-tables.md` | `/blog/signs-cat-is-bored#knocking-things-off-tables` |
+| `keep-cat-cool-hot-weather.md` | `/blog/keep-cats-cool-without-ac` |
+| `keep-cats-warm-without-heat.mdx` | `/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan` |
+| `cat-wipes-when-they-help.md` | `/blog/cat-shedding-summer#cat-wipes` |
+| `cat-sitter-checklist-summer.md` | `/blog/leaving-cat-alone-on-vacation#sitter-checklist` |
+| `best-cat-shampoo.mdx` | `/blog/best-cat-brushes-for-shedding#cat-shampoo` |
+| `indoor-cat-summer-station.md` | `/blog/keep-cats-cool-without-ac#summer-station` |
+| `summer-grooming-checklist-indoor-cats.md` | `/blog/cat-shedding-summer#summer-grooming-checklist` |
+| `best-hairball-remedies-for-cats.mdx` | `/blog/best-cat-brushes-for-shedding#hairballs` |
+| `best-cat-heating-pads.mdx` | `/blog/best-heated-cat-beds-senior-cats#heating-pads` |
+| `how-to-trim-cat-nails-at-home.md` | `/blog/cat-nail-clippers-vs-grinder#trim-at-home` |
+| `best-cat-backpacks.mdx` | `/blog/best-cat-strollers#cat-backpacks` |
+| `can-i-leave-my-cat-alone-for-a-weekend.mdx` | `/blog/leaving-cat-alone-on-vacation#weekend` |
+| `furbo-vs-petcube.mdx` | `/blog/best-cat-cameras#furbo-vs-petcube` |

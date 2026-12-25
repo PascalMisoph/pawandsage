@@ -63,7 +63,7 @@ A cat-safe treat or a little plain cooked meat keeps them happily included witho
 
 Not every summer danger is something they eat:
 
-- **Open windows and balconies** cause a seasonal spike in falls — see [cat window and balcony safety](/blog/cat-window-balcony-safety).
+- **Open windows and balconies** cause a seasonal spike in falls — see [cat window and balcony safety](/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety).
 - **Hot cars and sealed rooms** can become lethal in minutes; never confine a cat in one.
 - **Sheds, garages, and greenhouses** trap cats that wander in and bake or starve — check before closing them.
 - **Garden tools, twine, and netting** can entangle a curious cat.
@@ -74,12 +74,12 @@ Warm weather brings more bugs, and more interactions with them:
 
 - **Bee and wasp stings** are usually minor, but a sting in the mouth or throat, or signs of an allergic reaction (swelling, difficulty breathing), is an emergency.
 - **Fleas and ticks** peak now — stay on top of prevention, covered in [how to get rid of fleas on cats](/blog/get-rid-of-fleas-on-cats).
-- **Overheating** is itself a top summer danger; know the [signs of heatstroke](/blog/heatstroke-in-cats).
+- **Overheating** is itself a top summer danger; know the [signs of heatstroke](/blog/keep-cats-cool-without-ac#heatstroke).
 
 ## Keep These Two Numbers Handy
 
 Before the season gets busy, save your **vet's number** and a **pet poison helpline** somewhere you can find them fast. With poisoning, minutes matter, and knowing exactly who to call removes the panic from a scary moment.
 
-Summer hazards look like a long list, but managing them is mostly a handful of habits: no lilies, cat-safe plants, scraps off-limits, windows secured, and sheds checked. Do those, and the season goes back to being what it should be for your cat — the best one of the year. Cats that nap in a sunny window can also burn; see [can cats get sunburn](/blog/can-cats-get-sunburn). For the rest of warm-weather care, start with [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather).
+Summer hazards look like a long list, but managing them is mostly a handful of habits: no lilies, cat-safe plants, scraps off-limits, windows secured, and sheds checked. Do those, and the season goes back to being what it should be for your cat — the best one of the year. Cats that nap in a sunny window can also burn; see [can cats get sunburn](/blog/best-catio-outdoor-cat-enclosures#sun-safety). For the rest of warm-weather care, start with [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac).
 
 *This article is general information, not veterinary advice. If you suspect poisoning, contact your vet or a pet poison helpline immediately. We're also building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily habits so you notice when something's off.*

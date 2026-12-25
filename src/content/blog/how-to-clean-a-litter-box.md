@@ -71,12 +71,12 @@ If odor persists after scooping, wash the box and replace it if the clean plasti
 
 ## Accidents outside the box
 
-If the accident is on bedding, see [what to do when your cat pees on the bed](/blog/cat-peeing-on-bed) for cleanup and when to call the vet.
+If the accident is on bedding, see [what to do when your cat pees on the bed](/blog/cat-peeing-outside-litter-box#peeing-on-the-bed) for cleanup and when to call the vet.
 
 Use an **enzymatic cleaner** made for pet odors (ASPCA). Cornell says odors must be **neutralized, not just deodorized**, or the cat may return to the spot. If accidents keep happening, see [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box).
 
 ## Make it easier
 
-Clumping, unscented litter makes daily scooping faster and is what most cats prefer (Cornell; AAFP/ISFM-based guide). See the [best cat litter guide](/blog/best-cat-litter). Automatic boxes have their own routine: [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4). A disposal pail next to the box makes daily scooping one step; see our [Litter Genie review](/blog/litter-genie-review).
+Clumping, unscented litter makes daily scooping faster and is what most cats prefer (Cornell; AAFP/ISFM-based guide). See the [best cat litter guide](/blog/best-cat-litter). Automatic boxes have their own routine: [how to clean a Litter-Robot 4](/blog/how-to-clean-litter-robot-4). A disposal pail next to the box makes daily scooping one step; see our [Litter Genie review](/blog/litter-genie-refill-compatibility#review).
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources and does not replace an exam by your veterinarian.*

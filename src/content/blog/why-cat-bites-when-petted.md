@@ -126,7 +126,7 @@ That is play aggression, not petting discomfort. The cause is usually too little
 
 **The fix for play biting is more wand time before petting, not simply shorter petting sessions.**
 
-If your cat also [knocks objects off surfaces](/blog/why-cat-knocks-things-off-tables) or ambushes your feet as you walk past, treat the biting as part of a larger play and enrichment pattern.
+If your cat also [knocks objects off surfaces](/blog/signs-cat-is-bored#knocking-things-off-tables) or ambushes your feet as you walk past, treat the biting as part of a larger play and enrichment pattern.
 
 ## The Bottom Line
 

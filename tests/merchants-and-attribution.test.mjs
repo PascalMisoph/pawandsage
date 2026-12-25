@@ -373,7 +373,7 @@ test('an ineligible named-seller link retains its editorial text as plain text',
 });
 
 test('funnel builder keeps authored picks and internal funnel-click while shared attribution runs once', () => {
-  const slug = 'how-to-stop-cat-scratching-furniture';
+  const slug = 'how-to-tire-out-a-cat';
   const pickNames = funnelFor(slug).money.picks.map(pick => pick.name);
   const file = { path: `/blog/${slug}.md` };
   const tree = root(el('p', {}, [string('Intro')]), el('h2', {}, [string('Advice')]));

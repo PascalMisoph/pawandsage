@@ -10,7 +10,7 @@ test('every baseline URL is built or has an approved redirect', (t) => {
   assert.equal(live.filter((url) => url.startsWith('/blog/')).length, 183);
   assert.equal(new Set(live).size, live.length);
   const redirected = live.filter((url) => redirects.has(url));
-  assert.equal(redirected.length, 25);
+  assert.equal(redirected.length, 70);
   assert.deepEqual(live.filter((url) => !redirects.has(url) && !builtFile(url)), []);
   t.diagnostic(`${live.length} baseline URLs preserved, including ${redirected.length} redirects`);
 });

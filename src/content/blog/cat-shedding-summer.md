@@ -2,7 +2,7 @@
 title: "Do Cats Shed More in Summer? Why + the Grooming Fix"
 description: "Yes, most cats shed more when it's hot. Why summer shedding happens, how much is normal, and the short brushing routine that keeps the fur under control."
 pubDate: 2026-07-06
-updatedDate: 2026-07-06
+updatedDate: 2026-12-25
 category: "seasonal"
 tags: ["summer", "shedding", "grooming", "cat health", "hairballs"]
 readTime: "7 min read"
@@ -18,6 +18,12 @@ sources:
   - title: "Hairballs in Cats"
     url: "https://icatcare.org/advice/"
     publisher: "International Cat Care"
+  - title: "General Principles of Feline Well-being"
+    url: "https://catvets.com/resource/general-principles-of-feline-well-being-position-statement/"
+    publisher: "FelineVMA"
+  - title: "Keeping Cats Safe in Hot Weather"
+    url: "https://icatcare.org/advice/keeping-cats-safe-in-hot-weather/"
+    publisher: "International Cat Care"
 faq:
   - question: "Is it normal for cats to shed more in summer?"
     answer: "Yes. Cats shed year-round, but most ramp up in late spring and summer as daylight lengthens and they drop the dense undercoat they grew for winter. Indoor cats with artificial light shed more evenly all year, but still tend to peak in the warm months."
@@ -25,6 +31,8 @@ faq:
     answer: "Short-haired cats do well with two or three brushings a week; long-haired cats benefit from a short daily session. A few minutes is enough. Consistency matters more than length, and daily brushing prevents the mats that build up fast in a heavy coat."
   - question: "When is shedding a sign of a health problem?"
     answer: "See your vet if you notice bald patches, redness, scabs, excessive scratching, or a dull, greasy coat. Sudden heavy shedding with skin changes can point to allergies, parasites, stress, or an underlying medical issue rather than a normal seasonal coat change."
+  - question: "Should I shave my cat in summer?"
+    answer: "Usually leave the coat in place because it protects the skin. Discuss shaving with a veterinarian or professional groomer if there is matting or a medical need."
 draft: false
 ---
 
@@ -40,7 +48,7 @@ Indoor cats blur this rhythm, because artificial light and climate control keep 
 
 When a cat sheds and you are not capturing the loose fur, it goes one of two places: into the environment, or into your cat. Cats groom by licking, which means they swallow a large share of what they shed. In summer that adds up to more hairballs, more vomiting, and occasionally a real digestive blockage.
 
-In long-haired cats it also means matting. A mat is not just unsightly — it pulls on the skin, traps heat and moisture against the body, and can hide skin problems until they are serious. Brushing is how you intercept the fur before it becomes a hairball or a mat. If hairballs are already a regular thing, talk to your vet and see our [hairball remedy guide](/blog/best-hairball-remedies-for-cats).
+In long-haired cats it also means matting. A mat is not just unsightly — it pulls on the skin, traps heat and moisture against the body, and can hide skin problems until they are serious. Brushing is how you intercept the fur before it becomes a hairball or a mat. If hairballs are already a regular thing, talk to your vet and see our [hairball remedy guide](/blog/best-cat-brushes-for-shedding#hairballs).
 
 ## The Routine That Actually Works
 
@@ -70,6 +78,12 @@ This is also a good moment to check nails. Long, sharp claws can snag bedding, s
 
 **What helps:** The [Picky zoom 2-in-1 Nail Clippers and Grinder](https://www.amazon.com/dp/B0FS1WBYTN?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1R2465HYLV5XN&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1R2465HYLV5XN_1782828288428) combines a clipper and grinder with a safety guard and LED light. Use it as a tool for careful, gradual nail maintenance, not as a promise that trimming will be painless or stress-free. If your cat panics, stop and ask a vet or groomer to show you the safe depth.
 
+<h3 id="cat-wipes">When to use cat wipes</h3>
+
+Skip wipes and contact your vet about unknown sticky residues, oil, chemicals, paint, possible poisons, wounds, red skin, bald patches, crusting or a cat that can no longer groom. Avoid household cleaning and disinfecting wipes because cats lick the residue. Avoid alcohol, strong fragrance and essential oils.
+
+For ordinary surface dirt, wipe one spot, reward the cat and stop. A wipe can pick up loose flakes in winter but does not treat dandruff.
+
 ## When to Stop Brushing and Call the Vet
 
 Normal seasonal shedding is even, all over, and leaves healthy skin underneath. Book a vet visit if you see:
@@ -82,6 +96,16 @@ Normal seasonal shedding is even, all over, and leaves healthy skin underneath. 
 
 These can signal allergies, fleas, stress, or a medical issue — and summer is also flea season, which is its own cause of scratching and hair loss. If fleas are on your radar, see [how to get rid of fleas on cats](/blog/get-rid-of-fleas-on-cats).
 
-Otherwise, summer shedding is just your cat doing exactly what it should. A deshedding tool and a few minutes a few times a week turns it from a household nuisance into a non-event — and keeps your cat cooler and more comfortable in the process. For the bigger picture, see [how to keep your cat cool in hot weather](/blog/keep-cat-cool-hot-weather). For picking up loose fur between brushings, see [when cat wipes help](/blog/cat-wipes-when-they-help).
+Otherwise, summer shedding is just your cat doing exactly what it should. A deshedding tool and a few minutes a few times a week turns it from a household nuisance into a non-event — and keeps your cat cooler and more comfortable in the process. For the bigger picture, see [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac). For picking up loose fur between brushings, see [when cat wipes help](#cat-wipes).
+
+<h2 id="summer-grooming-checklist">Weekly summer grooming checklist</h2>
+
+1. Brush before midday heat.
+2. Look for mats in the armpits, chest, belly and hind legs.
+3. Check for sudden flakes, tender skin or fleas.
+4. Check nails every two weeks for sharp tips, snagging or excess curl. Trim only as needed.
+5. Refresh the water.
+6. Clean the grooming spot and restock supplies.
+
 
 *We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily habits — including grooming and coat changes — so you can tell normal seasonal shifts from something worth a vet visit.*

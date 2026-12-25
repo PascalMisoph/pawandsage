@@ -88,7 +88,7 @@ Mild does not mean ignore it. Repeated vomiting and diarrhea can dehydrate a cat
 
 This is the most common question we see. A lick of pure inner-leaf gel matches what the ASPCA calls edible. Store-bought gels are a different product: read the label for added ingredients such as fragrance, alcohol or essential oils, and call your vet or a poison line with the bottle in hand if you are unsure. Cats are especially sensitive to essential oils ([is tea tree oil safe for cats?](/blog/is-tea-tree-oil-safe-for-cats)).
 
-Do not apply aloe products to a cat without asking your veterinarian first. Cats groom off whatever is on their fur. If your cat gets sunburn, see [can cats get sunburn?](/blog/can-cats-get-sunburn)
+Do not apply aloe products to a cat without asking your veterinarian first. Cats groom off whatever is on their fur. If your cat gets sunburn, see [can cats get sunburn?](/blog/best-catio-outdoor-cat-enclosures#sun-safety)
 
 ## Symptoms to watch for
 

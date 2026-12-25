@@ -3,7 +3,7 @@ title: "Why Your Cat Won't Play With Toys (And How to Get Them Interested)"
 seoTitle: "Why Your Cat Won't Play With Toys (and How to Fix It)"
 description: "If your cat ignores every toy, the problem is usually motion, timing or habituation, not your cat. How to get a bored or fussy cat to play again."
 pubDate: 2026-05-29
-updatedDate: 2026-05-29
+updatedDate: 2026-12-25
 category: "enrichment"
 tags: ["enrichment", "play", "indoor cats", "toys", "behavior"]
 readTime: "7 min read"
@@ -19,6 +19,9 @@ sources:
   - title: "Playing With Your Cat"
     url: "https://icatcare.org/advice/playing-with-your-cat/"
     publisher: "International Cat Care"
+  - title: "Playing With Your Cat"
+    url: "https://www.battersea.org.uk/pet-advice/cat-advice/playing-your-cat"
+    publisher: "Battersea"
 faq:
   - question: "Why does my cat ignore all of its toys?"
     answer: "Usually because the toy is not moving like prey, the timing is wrong, or your cat has habituated to it. Static toys are nearly invisible to cats, who are wired to react to erratic, fleeing movement, especially around dawn and dusk."
@@ -45,7 +48,7 @@ Real prey darts, freezes, scurries, and hides. That stop-start pattern is what t
 
 **What helps:** A wand toy you control directly lets you create that prey pattern on demand. The [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is a reliable starting point because the feather genuinely flutters and tumbles like a bird.
 
-If a feather lure gets ignored, compare [wand toys with different lures and movement](/blog/best-cat-wand-toys) for your next play session.
+If a feather lure gets ignored, compare [wand toys with different lures and movement](/blog/best-interactive-cat-toys#wand-toys) for your next play session.
 
 ## 2. You're Moving It Toward the Cat
 
@@ -73,11 +76,15 @@ The good news: many catnip-immune cats respond strongly to **silvervine**, a dif
 
 **What helps:** A blend like [From The Field Ultimate Blend catnip and silvervine](https://amazon.com/dp/B01G3IBQIC?tag=pawandsage21-20) covers both, and the silvervine often reaches the cats that shrug at catnip.
 
-## 5. The Toy Has Gone Stale
+<h2 id="toy-rotation">5. The Toy Has Gone Stale</h2>
+
+Toys that stay out can become part of the scenery. Keep three or four active, put the rest away, and swap one or two each week. Cover different play styles with a prey wand, a self-play toy, something to carry and kick, and a scent toy. Store scent toys in an airtight container with a little catnip to refresh them. See [silvervine vs. catnip](/blog/silvervine-vs-catnip) for another scent option.
+
+Options to compare: [Cat Dancer Rainbow Cat Charmer](https://amazon.com/dp/B007VPFC8C?tag=pawandsage21-20).
 
 Cats habituate fast. A toy that has been sitting out for two weeks is, to your cat, part of the furniture. The novelty that made it interesting is gone.
 
-Keep three or four toys in rotation and put the rest away. Swap them weekly. A toy stored in a closet for seven days comes back out as something "new." See our guide to [toy rotation for cats](/blog/do-cats-get-bored-of-their-toys) for a simple schedule.
+Keep three or four toys in rotation and put the rest away. Swap them weekly. A toy stored in a closet for seven days comes back out as something "new." See our guide to [toy rotation for cats](#toy-rotation) for a simple schedule.
 
 **What helps:** Rotating in a completely different *type* of motion resets interest. A self-propelled toy like the [Potaroma Flopping Fish](https://amazon.com/dp/B083S3ZXDF?tag=pawandsage21-20) moves in a way wand toys cannot, which can re-engage a cat bored of feathers.
 

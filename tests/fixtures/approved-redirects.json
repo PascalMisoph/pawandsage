@@ -1,7 +1,7 @@
 [
   {
     "source": "/blog/low-effort-enrichment-products-busy-owners",
-    "destination": "/blog/low-effort-cat-enrichment-products-busy-owners",
+    "destination": "/blog/how-to-keep-cat-busy-while-at-work#low-effort-products",
     "permanent": true
   },
   {
@@ -127,6 +127,231 @@
   {
     "source": "/blog/gifts-for-new-cat-owners",
     "destination": "/blog/best-gifts-for-cat-lovers#new-cat-owners",
+    "permanent": true
+  },
+  {
+    "source": "/blog/litter-genie-review",
+    "destination": "/blog/litter-genie-refill-compatibility#review",
+    "permanent": true
+  },
+  {
+    "source": "/blog/really-great-cat-litter-vs-pidan",
+    "destination": "/blog/really-great-cat-litter-review#vs-pidan",
+    "permanent": true
+  },
+  {
+    "source": "/blog/why-cats-kick-litter-everywhere",
+    "destination": "/blog/best-litter-box-for-cats-that-pee-high#litter-kicking",
+    "permanent": true
+  },
+  {
+    "source": "/blog/frozen-cat-treats-ice-games",
+    "destination": "/blog/cat-water-play-cooling-games#frozen-treats",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-calming-treats-for-cats",
+    "destination": "/blog/feliway-vs-comfort-zone#calming-treats",
+    "permanent": true
+  },
+  {
+    "source": "/blog/how-much-playtime-does-a-cat-need",
+    "destination": "/blog/how-to-tire-out-a-cat#how-much-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/winter-enrichment-indoor-cats",
+    "destination": "/blog/indoor-cat-enrichment-ideas#winter-indoor-enrichment",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-cat-wand-toys",
+    "destination": "/blog/best-interactive-cat-toys#wand-toys",
+    "permanent": true
+  },
+  {
+    "source": "/blog/low-effort-cat-enrichment-products-busy-owners",
+    "destination": "/blog/how-to-keep-cat-busy-while-at-work#low-effort-products",
+    "permanent": true
+  },
+  {
+    "source": "/blog/mental-stimulation-for-cats",
+    "destination": "/blog/indoor-cat-enrichment-ideas#mental-stimulation",
+    "permanent": true
+  },
+  {
+    "source": "/blog/summer-cat-enrichment-indoor",
+    "destination": "/blog/cat-water-play-cooling-games#summer-enrichment",
+    "permanent": true
+  },
+  {
+    "source": "/blog/why-indoor-cats-get-bored-summer",
+    "destination": "/blog/signs-cat-is-bored#summer-boredom",
+    "permanent": true
+  },
+  {
+    "source": "/blog/diy-cat-enrichment",
+    "destination": "/blog/indoor-cat-enrichment-ideas#diy",
+    "permanent": true
+  },
+  {
+    "source": "/blog/how-to-keep-indoor-cat-busy-while-working-from-home",
+    "destination": "/blog/how-to-keep-cat-busy-while-at-work#work-from-home",
+    "permanent": true
+  },
+  {
+    "source": "/blog/5-minute-cat-enrichment-hot-summer-days",
+    "destination": "/blog/cat-water-play-cooling-games#quick-hot-day-setups",
+    "permanent": true
+  },
+  {
+    "source": "/blog/do-cats-get-bored-of-their-toys",
+    "destination": "/blog/cat-wont-play-with-toys#toy-rotation",
+    "permanent": true
+  },
+  {
+    "source": "/blog/heated-cat-window-perch",
+    "destination": "/blog/cat-window-perch#heated-perches",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-tunnel-christmas-tree-skirt",
+    "destination": "/blog/cat-proof-christmas-tree#tunnel-skirts",
+    "permanent": true
+  },
+  {
+    "source": "/blog/let-cat-outside-safely",
+    "destination": "/blog/best-catio-outdoor-cat-enclosures#outdoor-access",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-window-balcony-safety",
+    "destination": "/blog/best-catio-outdoor-cat-enclosures#window-balcony-safety",
+    "permanent": true
+  },
+  {
+    "source": "/blog/is-tinsel-bad-for-cats",
+    "destination": "/blog/cat-proof-christmas-tree#tinsel",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-cats-get-sunburn",
+    "destination": "/blog/best-catio-outdoor-cat-enclosures#sun-safety",
+    "permanent": true
+  },
+  {
+    "source": "/blog/heatstroke-in-cats",
+    "destination": "/blog/keep-cats-cool-without-ac#heatstroke",
+    "permanent": true
+  },
+  {
+    "source": "/blog/how-to-stop-cat-scratching-furniture",
+    "destination": "/blog/best-cat-scratchers#stop-scratching-furniture",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-meowing-at-night",
+    "destination": "/blog/why-cat-wakes-you-3am#night-meowing",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-pooping-outside-litter-box",
+    "destination": "/blog/cat-peeing-outside-litter-box#pooping-outside-the-box",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-peeing-on-bed",
+    "destination": "/blog/cat-peeing-outside-litter-box#peeing-on-the-bed",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-bored-lonely-or-sick",
+    "destination": "/blog/signs-cat-is-bored#bored-lonely-or-sick",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-destroying-everything",
+    "destination": "/blog/signs-cat-is-bored#destructive-behavior",
+    "permanent": true
+  },
+  {
+    "source": "/blog/do-single-cats-get-lonely",
+    "destination": "/blog/signs-cat-is-bored#lonely-single-cat",
+    "permanent": true
+  },
+  {
+    "source": "/blog/indoor-cat-depression",
+    "destination": "/blog/signs-cat-is-bored#withdrawn-or-depressed",
+    "permanent": true
+  },
+  {
+    "source": "/blog/why-cat-knocks-things-off-tables",
+    "destination": "/blog/signs-cat-is-bored#knocking-things-off-tables",
+    "permanent": true
+  },
+  {
+    "source": "/blog/keep-cat-cool-hot-weather",
+    "destination": "/blog/keep-cats-cool-without-ac",
+    "permanent": true
+  },
+  {
+    "source": "/blog/keep-cats-warm-without-heat",
+    "destination": "/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-wipes-when-they-help",
+    "destination": "/blog/cat-shedding-summer#cat-wipes",
+    "permanent": true
+  },
+  {
+    "source": "/blog/cat-sitter-checklist-summer",
+    "destination": "/blog/leaving-cat-alone-on-vacation#sitter-checklist",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-cat-shampoo",
+    "destination": "/blog/best-cat-brushes-for-shedding#cat-shampoo",
+    "permanent": true
+  },
+  {
+    "source": "/blog/indoor-cat-summer-station",
+    "destination": "/blog/keep-cats-cool-without-ac#summer-station",
+    "permanent": true
+  },
+  {
+    "source": "/blog/summer-grooming-checklist-indoor-cats",
+    "destination": "/blog/cat-shedding-summer#summer-grooming-checklist",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-hairball-remedies-for-cats",
+    "destination": "/blog/best-cat-brushes-for-shedding#hairballs",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-cat-heating-pads",
+    "destination": "/blog/best-heated-cat-beds-senior-cats#heating-pads",
+    "permanent": true
+  },
+  {
+    "source": "/blog/how-to-trim-cat-nails-at-home",
+    "destination": "/blog/cat-nail-clippers-vs-grinder#trim-at-home",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-cat-backpacks",
+    "destination": "/blog/best-cat-strollers#cat-backpacks",
+    "permanent": true
+  },
+  {
+    "source": "/blog/can-i-leave-my-cat-alone-for-a-weekend",
+    "destination": "/blog/leaving-cat-alone-on-vacation#weekend",
+    "permanent": true
+  },
+  {
+    "source": "/blog/furbo-vs-petcube",
+    "destination": "/blog/best-cat-cameras#furbo-vs-petcube",
     "permanent": true
   }
 ]
