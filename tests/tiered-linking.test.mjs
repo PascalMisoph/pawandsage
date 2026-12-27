@@ -8,13 +8,14 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { parse } from 'parse5';
 import registry from '../src/lib/link-tiers.json' with { type: 'json' };
-import { canLink, normalizePath, tierOf } from '../src/lib/link-tiers.mjs';
+import { canLink, isSafetyException, normalizePath, tierOf } from '../src/lib/link-tiers.mjs';
 import { FUNNEL_MAP } from '../src/lib/funnels.mjs';
 
 const origin = 'https://www.pawandsage.com';
 const hosts = new Set(['www.pawandsage.com', 'pawandsage.com']);
 
 const attribute = (node, name) => node.attrs?.find((attr) => attr.name === name)?.value;
+const textOf = (node) => node.nodeName === '#text' ? node.value : (node.childNodes ?? []).map(textOf).join('');
 
 function regionOf(ancestors, node) {
   const classes = new Set([...ancestors, node].flatMap((item) => (attribute(item, 'class') ?? '').split(/\s+/)));
@@ -39,7 +40,7 @@ function readPage(file) {
     const href = node.tagName === 'a' ? attribute(node, 'href') : undefined;
     const url = href === undefined ? null : URL.parse(href, `${origin}${path}`);
     if (url && hosts.has(url.hostname)) {
-      page.links.push({ href, to: normalizePath(url.href), hash: decodeURIComponent(url.hash.slice(1)), region: regionOf(ancestors, node) });
+      page.links.push({ href, to: normalizePath(url.href), hash: decodeURIComponent(url.hash.slice(1)), region: regionOf(ancestors, node), text: textOf(node).replace(/\s+/g, ' ').trim() });
     }
     const chain = node.tagName ? [...ancestors, node] : ancestors;
     for (const child of node.childNodes ?? []) visit(child, chain);
@@ -54,7 +55,9 @@ const pages = new Map(readdirSync('dist', { recursive: true, withFileTypes: true
 const allLinks = [...pages.values()].flatMap(({ path, links }) => links.map((link) => ({ from: path, ...link })));
 // Links to files (such as the market report's JSON download) are checked for breakage but have no tier.
 const editorial = allLinks.filter(({ region, from, to }) => region !== 'chrome' && from !== to && pages.has(to));
-const show = ({ from, href, region }) => `${from} → ${href} (${region})`;
+// The allowlisted safety links count only in article text, never in a component.
+const isSafety = ({ from, href, text, region }) => region === 'body' && isSafetyException(from, href, text);
+const show = ({ from, href, region, text }) => `${from} → ${href} "${text}" (${region})`;
 const sitemap = [...readFileSync('dist/sitemap-0.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => normalizePath(url));
 const isFile = (path) => existsSync(path) && statSync(path).isFile();
 
@@ -75,24 +78,42 @@ test('no internal link points to a redirect source', (t) => {
   t.diagnostic(`${sources.size} redirect sources, 0 links to them`);
 });
 
-test('editorial links never point down a tier', (t) => {
+test('each safety exception matches exactly one link in article text and is needed', (t) => {
+  const { safetyExceptions } = registry;
+  // The approved list is closed: changing its size must be a deliberate edit here too.
+  assert.equal(safetyExceptions.length, 14);
+  assert.equal(new Set(safetyExceptions.map(({ source, target }) => `${source} → ${target}`)).size, 14, 'duplicate entries');
+  for (const { source, target, anchor } of safetyExceptions) {
+    const label = `${source} → ${target} "${anchor}"`;
+    const uses = editorial.filter((link) => isSafety(link) && link.from === source && link.to + (link.hash && `#${link.hash}`) === target);
+    assert.equal(uses.length, 1, `${label} is used ${uses.length} times`);
+    assert.equal(canLink(source, target), false, `${label} is allowed without an exception`);
+    assert.equal(canLink(source, target, anchor), true, label);
+  }
+  assert.equal(editorial.filter(isSafety).length, safetyExceptions.length);
+  t.diagnostic(`${safetyExceptions.length} safety exceptions, each present once`);
+});
+
+test('editorial links never point down a tier, except the safety exceptions', (t) => {
   const rank = { T1: 1, T2: 2, T3: 3 };
   const tiered = editorial.filter(({ from, to }) => rank[tierOf(from)] && rank[tierOf(to)]);
   // Guard against markup changes that would hide a whole block from this test.
   for (const region of ['body', 'funnel', 'sticky-cta', 'related-posts', 'cluster-map', 'other']) {
     assert.ok(tiered.some((link) => link.region === region), `no ${region} links found`);
   }
-  assert.deepEqual(tiered.filter(({ from, to }) => rank[tierOf(from)] < rank[tierOf(to)]).map(show), []);
-  t.diagnostic(`${tiered.length} editorial links between tiered pages, 0 downward`);
+  const down = tiered.filter(({ from, to }) => rank[tierOf(from)] < rank[tierOf(to)]);
+  assert.deepEqual(down.filter((link) => !isSafety(link)).map(show), []);
+  t.diagnostic(`${tiered.length} editorial links between tiered pages, 0 downward besides ${down.length} safety exceptions`);
 });
 
-test('editorial links follow canLink, and only whitelisted links reach noindex posts', (t) => {
-  assert.deepEqual(editorial.filter(({ from, to }) => !canLink(from, to)).map(show), []);
-  const kept = editorial.filter(({ from, to }) => tierOf(to) === 'noindex' && tierOf(from) !== 'noindex');
+test('editorial links follow canLink, and only whitelisted or safety links reach noindex posts', (t) => {
+  assert.deepEqual(editorial.filter((link) => !canLink(link.from, link.to) && !isSafety(link)).map(show), []);
+  const toNoindex = editorial.filter(({ from, to }) => tierOf(to) === 'noindex' && tierOf(from) !== 'noindex');
+  const kept = toNoindex.filter((link) => !isSafety(link));
   for (const { from, to } of kept) {
     assert.ok(registry.noindexTargetWhitelist[to]?.includes(tierOf(from)), `${from} → ${to}`);
   }
-  t.diagnostic(`${kept.length} whitelisted links from indexable pages to noindex posts`);
+  t.diagnostic(`links from indexable pages to noindex posts: ${kept.length} whitelisted, ${toNoindex.length - kept.length} safety exceptions`);
 });
 
 test('every T3 page links up to T2 and every T2 page links up to T1', () => {
@@ -133,6 +154,15 @@ test('canLink allows links up and sideways, blocks links down, and rejects unkno
     [t2, `${origin}${t3}/?ref=x#odor`, false],
   ]) {
     assert.equal(canLink(from, to), allowed, `${from} → ${to}`);
+  }
+  // A safety exception needs the exact source, target with #fragment, and anchor text.
+  const [cooling, heatstroke, signs] = ['/blog/best-cooling-products-for-cats', '/blog/keep-cats-cool-without-ac#heatstroke', 'warning signs of heatstroke'];
+  assert.equal(canLink(cooling, heatstroke, signs), true);
+  for (const [from, to, anchor] of [
+    [cooling, heatstroke], [cooling, heatstroke, 'heatstroke'], [t1, heatstroke, signs],
+    [cooling, '/blog/keep-cats-cool-without-ac', signs], [cooling, '/blog/keep-cats-cool-without-ac#other', signs],
+  ]) {
+    assert.equal(canLink(from, to, anchor), false, `${from} → ${to} "${anchor}"`);
   }
   assert.throws(() => canLink('/blog/not-in-the-registry', t1), /No link tier/);
   for (const [slug, target] of Object.entries(FUNNEL_MAP)) assert.ok(canLink(`/blog/${slug}`, `/blog/${target}`), slug);
