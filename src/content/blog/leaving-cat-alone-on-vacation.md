@@ -71,7 +71,7 @@ Set up a backup visitor before leaving in case one night becomes two. A fountain
 
 Kittens, seniors and cats on medication may need more frequent care. A shy solo cat still needs someone to confirm they are well, and in a multi-cat home the sitter should check each cat individually. Consider boarding when you cannot arrange reliable visits or the cat needs care a sitter cannot provide.
 
-Before leaving Friday, confirm the visit schedule and backup, try the feeder in advance, set out spare water, scoop the litter and hand over the [sitter checklist](#sitter-checklist).
+Before leaving Friday, confirm the visit schedule and backup, try the feeder in advance, [set out spare water](/blog/where-to-put-cat-water-fountain), scoop the litter and hand over the [sitter checklist](#sitter-checklist).
 
 ## Can I leave my cat alone with an automatic feeder?
 

@@ -99,7 +99,7 @@ These four things should be set up before your kitten walks through the door. Ev
 
 ### 1. Litter box + litter
 
-AAHA's rule is **one litter box per cat, plus one extra**, in separate, easy-to-reach places. Get one larger than you think you need: AAHA says to choose a box at least **one and a half times your cat's body length**, and notes that many standard boxes feel too small. For a young kitten, VCA adds that the sides must be low enough to climb in and out easily. If you want a box that grows with the cat and keeps litter in, the [Tuft & Paw Cubby](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fcubby-litter-box) has an open top with removable 8-inch walls.
+AAHA's rule is **[one litter box per cat, plus one extra](/blog/how-to-clean-a-litter-box#how-many)**, in separate, easy-to-reach places. Get one larger than you think you need: AAHA says to choose a box at least **one and a half times your cat's body length**, and notes that many standard boxes feel too small. For a young kitten, VCA adds that the sides must be low enough to climb in and out easily. If you want a box that grows with the cat and keeps litter in, the [Tuft & Paw Cubby](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fcubby-litter-box) has an open top with removable 8-inch walls.
 
 For litter, VCA says most cats prefer **clumping-style litter**, and a box should hold at least 3 inches of it. AAHA suggests exposing kittens to different litter types early, which may improve long-term acceptance. [Tofu vs clay cat litter](/blog/best-cat-litter#materials) and [PrettyLitter vs Tidy Cats](/blog/pretty-litter-vs-tidy-cats) compare the options. For the step-by-step first week, see [how to litter train a kitten](#litter-training-in-week-one).
 
@@ -109,7 +109,7 @@ This is the most important rule of the first week: **don't change the food.** Wh
 
 If you want to switch food later, do it gradually. For kitten food changes, VCA recommends switching over **7 to 14 days**, mixing increasing amounts of the new food into the old, slowing down if you see loose stools, vomiting or a smaller appetite, and calling your vet if things don't settle within 24 hours.
 
-If your kitten has loose stools after the move, check with your vet before adding anything to their food. If they recommend a supplement, our [guide to cat probiotics](/blog/best-cat-probiotics) explains the different formats.
+If your kitten has loose stools after the move, check with your vet before adding anything to their food. If they recommend a supplement, our guide to cat probiotics explains the different formats.
 
 **Is your kitten still on the bottle?** AAHA says most kittens move to commercial kitten food between 3 and 5 weeks of age. Younger kittens need a commercial kitten milk replacer, never cow's milk. If you are fostering an unweaned kitten, ask your vet or rescue for a feeding plan and use our [kitten milk replacement guide](/blog/kitten-milk-replacement) to compare formulas and learn the warning signs that mean call a vet now.
 
@@ -133,11 +133,11 @@ The biggest mistake new owners make: buying a small, wobbly decorative post. Cat
 
 ### 6. A carrier (hard-sided, top-loading)
 
-You'll need this within the first week for the first vet visit. AAHA recommends a carrier that **doubles as a bed or has a removable lid** to reduce stress during exams, and suggests letting your kitten explore the carrier, with treats, well before the appointment. The [Petmate Two-Door Top-Load Carrier](https://amazon.com/dp/B0062JFGM0?tag=pawandsage21-20) opens from the top and the front. If you will also travel with your cat, a structured soft carrier with seatbelt straps like the [Tuft & Paw Porto](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fporto-cat-carrier) is the upgrade; see [best cat carrier for car travel](/blog/best-airline-approved-cat-carriers#car-travel).
+You'll need this within the first week for the first vet visit. AAHA recommends a carrier that **doubles as a bed or has a removable lid** to reduce stress during exams, and suggests letting your kitten explore the carrier, with treats, well before the appointment. The [Petmate Two-Door Top-Load Carrier](https://amazon.com/dp/B0062JFGM0?tag=pawandsage21-20) opens from the top and the front. If you will also travel with your cat, a structured soft carrier with seatbelt straps like the [Tuft & Paw Porto](https://www.awin1.com/cread.php?awinmid=59149&awinaffid=3141803&ued=https%3A%2F%2Fwww.tuftandpaw.com%2Fproducts%2Fporto-cat-carrier) is the upgrade; see [best cat carrier for car travel](/blog/best-airline-approved-cat-carriers#car-travel). Flying home with your kitten? Check the [airline carrier size limits](/blog/airline-cat-carrier-size-chart) before you buy.
 
 ### 7. A simple wand toy
 
-One wand toy with feathers or a small fabric mouse. That's it. You don't need a basket of toys yet; kittens will tell you what they like. [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is still one of the best first toys because the movement is believable enough to trigger real chase behavior. AAHA's rule for play: **never use your hands or feet as toys**, or your kitten learns that biting and scratching people is fine.
+One wand toy with feathers or a small fabric mouse. That's it. You don't need a basket of toys yet; kittens will tell you what they like. [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) is still one of the best first toys because the movement is believable enough to trigger [real chase behavior](/blog/how-to-tire-out-a-cat). AAHA's rule for play: **never use your hands or feet as toys**, or your kitten learns that biting and scratching people is fine.
 
 ## Litter training in week one
 
@@ -172,7 +172,7 @@ Shopping for a friend who just adopted? Our [gifts for new cat owners](/blog/bes
 
 [See our full enrichment guide →](/categories/enrichment)
 
-If you are curious about your kitten's ancestry once they have settled in, our [guide to cat DNA tests](/blog/best-cat-dna-tests) explains what breed-similarity reports can tell you.
+If you are curious about your kitten's ancestry once they have settled in, our guide to cat DNA tests explains what breed-similarity reports can tell you.
 
 ## Kitten season: if you're adopting (or finding kittens) in spring
 

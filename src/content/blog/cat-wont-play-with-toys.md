@@ -90,7 +90,7 @@ Keep three or four toys in rotation and put the rest away. Swap them weekly. A t
 
 ## 6. The Game Never Ends in a Catch
 
-In the wild, a hunt ends with a catch and a meal. If every play session is pure chase with no payoff, some cats simply give up, because the hunt feels broken.
+In the wild, [a hunt ends with a catch and a meal](/blog/how-to-tire-out-a-cat). If every play session is pure chase with no payoff, some cats simply give up, because the hunt feels broken.
 
 Let your cat actually catch and "kill" the toy a few times. End the session while they are still interested, then offer a small meal or treat. That completed sequence is deeply satisfying and makes the next session more appealing.
 

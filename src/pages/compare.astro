@@ -3,6 +3,7 @@ import { getBlogPosts } from '../lib/posts';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { buildCollectionPageSchema } from '../lib/schema';
+import { canLink } from '../lib/link-tiers.mjs';
 
 const allPosts = (await getBlogPosts(({ data }) => !data.draft && !data.noindex));
 
@@ -12,9 +13,9 @@ const isComparison = (id: string) =>
   id.startsWith('best-') ||
   id.includes('black-friday');
 
-const comparisonPosts = allPosts.filter((post) => isComparison(post.id));
+const comparisonPosts = allPosts.filter((post) => isComparison(post.id) && canLink('/compare', `/blog/${post.id}`));
 
-const groups: { title: string; blurb: string; slugs: string[] }[] = [
+const groups: { title: string; blurb: string; slugs: string[]; pages?: { href: string; title: string; best: string }[] }[] = [
   {
     title: 'Automatic litter boxes',
     blurb: 'Litter-Robot comparisons, open-top alternatives, and budget self-cleaning boxes.',
@@ -25,7 +26,23 @@ const groups: { title: string; blurb: string; slugs: string[] }[] = [
       'litter-robot-vs-neakasa-m1',
       'litter-robot-alternatives',
       'best-automatic-litter-box-multiple-cats',
-      'how-to-clean-litter-robot-4',
+    ],
+    pages: [
+      {
+        href: '/tools/automatic-litter-box-finder',
+        title: 'Automatic litter box finder',
+        best: 'Filter models by cats, floor and budget',
+      },
+      {
+        href: '/tools/automatic-litter-box-cost-calculator',
+        title: 'Automatic litter box cost calculator',
+        best: 'One, three or five years of ownership costs',
+      },
+      {
+        href: '/reports/automatic-litter-box-market-report-2027',
+        title: '2027 automatic litter box market report',
+        best: 'Specs, list prices and supply costs by model',
+      },
     ],
   },
   {
@@ -180,6 +197,14 @@ const schema = buildCollectionPageSchema({
               <a href={`/blog/${post.id}`}>
                 <span class="compare-title">{post.data.title}</span>
                 <span class="compare-best">{bestFor[post.id] ?? post.data.description}</span>
+              </a>
+            </li>
+          ))}
+          {group.pages?.map((page) => (
+            <li>
+              <a href={page.href}>
+                <span class="compare-title">{page.title}</span>
+                <span class="compare-best">{page.best}</span>
               </a>
             </li>
           ))}

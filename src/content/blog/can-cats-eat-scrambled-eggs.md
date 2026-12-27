@@ -60,7 +60,7 @@ draft: false
 
 ## Do cats like scrambled eggs?
 
-Many do. Egg is an animal protein, and Cornell Feline Health Center describes cats as obligate carnivores that rely on nutrients found in animal products. VCA notes that finding what your cat considers a treat may take some testing, so don't worry if your cat sniffs it and walks away.
+Many do. Egg is an animal protein, and Cornell Feline Health Center describes cats as obligate carnivores that rely on nutrients found in animal products. VCA notes that finding [what your cat considers a treat](/blog/churu-vs-delectables) may take some testing, so don't worry if your cat sniffs it and walks away.
 
 ## Are scrambled eggs good for cats?
 
@@ -98,7 +98,7 @@ For the onion family, see [can cats eat onions and garlic?](/guides/is-it-safe-f
 
 ## Can kittens eat scrambled eggs?
 
-A small taste of plain, fully cooked egg is fine for a kitten that is already eating solid food. VCA's kitten guidance says that if you share table food at all, **at least 90% of the diet should be good-quality commercial kitten food**, and that sudden diet changes can upset kittens' stomachs. VCA also advises introducing new treats slowly and one at a time. Raw egg is a firm no for kittens too. See our [new kitten checklist](/blog/new-kitten-checklist) for feeding basics.
+A small taste of plain, fully cooked egg is fine for a kitten that is [already eating solid food](/blog/kitten-milk-replacement). VCA's kitten guidance says that if you share table food at all, **at least 90% of the diet should be good-quality commercial kitten food**, and that sudden diet changes can upset kittens' stomachs. VCA also advises introducing new treats slowly and one at a time. Raw egg is a firm no for kittens too. See our [new kitten checklist](/blog/new-kitten-checklist) for feeding basics.
 
 ## How much egg, and how often?
 

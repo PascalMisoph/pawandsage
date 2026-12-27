@@ -66,7 +66,7 @@ You do not need a grooming station or an hour a day. You need the right tool and
 
 A surprising amount of coat quality comes from the inside. A well-hydrated cat has healthier skin and a more resilient coat that sheds in a controlled way rather than coming out in dull clumps. This is doubly true in summer, when cats are prone to running slightly dry.
 
-Keeping water appealing helps — a [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) nudges reluctant drinkers, and leaning on wet food adds moisture. Our guide on [getting your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers) covers the rest. A diet with enough quality fat and protein rounds out a coat that holds together better through the shedding season.
+[Keeping water appealing](/blog/where-to-put-cat-water-fountain) helps — a [fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) nudges reluctant drinkers, and leaning on wet food adds moisture. Our guide on [getting your cat to drink more water](/blog/best-cat-water-fountains-cats-not-drinking-enough#reluctant-drinkers) covers the rest. A diet with enough quality fat and protein rounds out a coat that holds together better through the shedding season.
 
 ## Build a Small Summer Grooming Station
 
@@ -74,7 +74,7 @@ The easiest routine is the one you do without thinking. Keep the brush, a towel,
 
 **What helps:** The [HICC PET Glove Wipes](https://www.amazon.com/dp/B0BRML7424?tag=pawandsage21-20) are a practical cleanup add-on because each wipe is shaped like a glove and individually wrapped. They make the most sense for quick paw, coat, face, or rear-area cleanup after brushing, litter tracking, or travel. Treat them as a convenience tool, not a treatment: wipes do not replace bathing when a cat is truly soiled, and they do not treat skin problems.
 
-This is also a good moment to check nails. Long, sharp claws can snag bedding, scratch posts, and furniture more aggressively, especially when a shedding cat is grooming and scratching more often.
+This is also a good moment to [check nails](/blog/cat-nail-clippers-vs-grinder). Long, sharp claws can snag bedding, scratch posts, and furniture more aggressively, especially when a shedding cat is grooming and scratching more often.
 
 **What helps:** The [Picky zoom 2-in-1 Nail Clippers and Grinder](https://www.amazon.com/dp/B0FS1WBYTN?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1R2465HYLV5XN&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.1R2465HYLV5XN_1782828288428) combines a clipper and grinder with a safety guard and LED light. Use it as a tool for careful, gradual nail maintenance, not as a promise that trimming will be painless or stress-free. If your cat panics, stop and ask a vet or groomer to show you the safe depth.
 

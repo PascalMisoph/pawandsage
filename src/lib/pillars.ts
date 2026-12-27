@@ -173,7 +173,7 @@ export const pillars: Pillar[] = [
       {
         heading: 'Problem behavior and how to redirect it',
         blurb: 'Find ways to redirect behaviors like scratching furniture and knocking things over.',
-        slugs: ['best-cat-scratchers'],
+        slugs: ['best-cat-scratchers', 'feliway-vs-comfort-zone'],
       },
       {
         heading: 'Mood, boredom and loneliness',

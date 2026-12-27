@@ -4,6 +4,7 @@ import { getBlogPosts } from '../../lib/posts';
 import BlogPostLayout from '../../layouts/BlogPostLayout.astro';
 import { clusterConfigBySlug } from '../../lib/clusters';
 import { buildAmazonHref, legacyItemListHref } from '../../lib/affiliate-links.mjs';
+import { canLink, relatedPathsFor, tierOf } from '../../lib/link-tiers.mjs';
 
 export async function getStaticPaths() {
   const posts = await getBlogPosts(({ data }) => !data.draft);
@@ -11,10 +12,12 @@ export async function getStaticPaths() {
   const postMap = new Map(listedPosts.map((post) => [post.id, post]));
 
   return posts.map((post) => {
+    const path = `/blog/${post.id}`;
+    const tier = tierOf(path);
     const cluster = clusterConfigBySlug[post.data.category];
     const orderedClusterPosts = cluster.orderedPosts
       .map((slug) => postMap.get(slug))
-      .filter(Boolean);
+      .filter((candidate) => candidate && canLink(path, `/blog/${candidate.id}`));
     const currentIndex = orderedClusterPosts.findIndex((candidate) => candidate?.id === post.id);
     const previousPost = currentIndex > 0 ? orderedClusterPosts[currentIndex - 1] : null;
     const nextPost = currentIndex >= 0 ? orderedClusterPosts[currentIndex + 1] : null;
@@ -23,8 +26,18 @@ export async function getStaticPaths() {
       title: candidate!.data.title,
       current: candidate!.id === post.id,
     }));
-    const relatedPosts = listedPosts
+    // Tiered articles hide the block when fewer than two other pages remain.
+    const showCluster = tier === 'noindex' || clusterPosts.filter(({ current }) => !current).length >= 2;
+    // "Read next" comes from the link-tiers registry. An article without an entry falls back
+    // to same-category posts; noindex posts keep the site-wide category and tag scoring.
+    const curatedPosts = relatedPathsFor(path)
+      ?.map((related) => postMap.get(related.replace('/blog/', '')))
+      .filter((candidate) => candidate && canLink(path, `/blog/${candidate.id}`))
+      .map((candidate) => ({ href: `/blog/${candidate!.id}`, title: candidate!.data.title }));
+    const relatedPosts = curatedPosts ?? listedPosts
       .filter((candidate) => candidate.id !== post.id)
+      .filter((candidate) => tier === 'noindex' || candidate.data.category === post.data.category)
+      .filter((candidate) => canLink(path, `/blog/${candidate.id}`))
       .map((candidate) => {
         const sameCategoryScore = candidate.data.category === post.data.category ? 3 : 0;
         const sharedTags = (candidate.data.tags ?? []).filter((tag) => (post.data.tags ?? []).includes(tag)).length;
@@ -43,8 +56,9 @@ export async function getStaticPaths() {
       props: {
         post,
         relatedPosts,
-        clusterContext: {
+        clusterContext: showCluster ? {
           title: cluster.title,
+          tier,
           hubHref: `/categories/${cluster.slug}`,
           hubTitle: `${cluster.title} hub`,
           featuredHref: cluster.featured,
@@ -56,7 +70,7 @@ export async function getStaticPaths() {
           nextPost: nextPost
             ? { href: `/blog/${nextPost.id}`, title: nextPost.data.title }
             : null,
-        },
+        } : undefined,
       },
     };
   });

@@ -181,7 +181,7 @@ Stainless steel gives you most of ceramic's easy-clean benefit without the weigh
 
 ## Cat Fountain Filters: Replace on Schedule
 
-A clogged filter slows flow and makes the pump noisier. Buy filters made for your model. If you own a Catit Flower fountain, the [Catit Triple Action Fountain Filters](https://www.amazon.com/dp/B07FDH8X9D?tag=pawandsage21-20) combine mesh, activated carbon and an ion-exchange resin, and Catit says to replace them monthly. Comparing the two big brands? See [Catit vs PetSafe fountains](#catit-vs-petsafe) and [where to put a cat water fountain](/blog/where-to-put-cat-water-fountain).
+A clogged filter slows flow and makes the pump noisier. Buy filters made for your model. If you own a Catit Flower fountain, the [Catit Triple Action Fountain Filters](https://www.amazon.com/dp/B07FDH8X9D?tag=pawandsage21-20) combine mesh, activated carbon and an ion-exchange resin, and Catit says to replace them monthly. Comparing the two big brands? See [Catit vs PetSafe fountains](#catit-vs-petsafe) and where to put a cat water fountain.
 
 ## How to Choose a Quiet, Easy-to-Clean Fountain
 
@@ -198,7 +198,7 @@ Noise and cleaning are the two reasons fountains end up unplugged in a closet, s
 | **Standout feature** | Visible water window, multiple flow modes | 10L reservoir, motion sensing, multiple water modes |
 | **Best for** | Picky drinkers, spots without an outlet | Multiple cats or pets, bigger water stations |
 
-Hydration is not only a summer issue. Heated indoor air is dry in winter, and some cats move less and drink less in the cold months. Keeping water appealing year-round is the point of a good fountain. Placement matters as much as the fountain itself. Our guide on [where to put a cat water fountain](/blog/where-to-put-cat-water-fountain) covers the spots cats actually use, and [how much water a cat should drink](#how-much-water) explains what normal looks like.
+Hydration is not only a summer issue. For July and August, we compare [cooling mats and other hot-weather gear](/blog/best-cooling-products-for-cats) separately. Heated indoor air is dry in winter, and some cats move less and drink less in the cold months. Keeping water appealing year-round is the point of a good fountain. Placement matters as much as the fountain itself. Our guide on where to put a cat water fountain covers the spots cats actually use, and [how much water a cat should drink](#how-much-water) explains what normal looks like.
 
 ## What parts of a stainless steel cat water fountain are actually steel?
 

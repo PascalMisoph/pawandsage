@@ -40,7 +40,7 @@ draft: false
 
 *We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
-There is a lot of summer pet gear out there, and not all of it earns its place. Cats cool themselves through cool surfaces, airflow, and water — so the products worth buying are the ones that support those three things, and the rest is mostly noise. This is a practical roundup of cat cooling gear that genuinely helps, organized by what it does, so you can pick what your home actually needs. (For the no-spend version, see [how to keep cats cool without air conditioning](/blog/keep-cats-cool-without-ac).)
+There is a lot of summer pet gear out there, and not all of it earns its place. Cats cool themselves through cool surfaces, airflow, and water — so the products worth buying are the ones that support those three things, and the rest is mostly noise. This is a practical roundup of cat cooling gear that genuinely helps, organized by what it does, so you can pick what your home actually needs. (For the no-spend version, see how to keep cats cool without air conditioning.)
 
 ## Quick verdict by situation
 
@@ -79,7 +79,7 @@ A pressure-activated gel mat cools the moment your cat lies on it, with no water
 
 Raising a cat off the floor onto breathable mesh lets air circulate underneath, carrying heat away from all sides instead of trapping it against a cushion. Great for hotter climates and cats that run warm.
 
-**The pick:** The [Feandrea Elevated Cat Hammock Bed](https://amazon.com/dp/B0CZ9GP89V?tag=pawandsage21-20) uses breathable mesh on a sturdy frame, so your cat lounges in moving air. Pair it with a fan and the effect is noticeably cooler than any plush bed.
+**The pick:** The [Feandrea Elevated Cat Hammock Bed](https://amazon.com/dp/B0CZ9GP89V?tag=pawandsage21-20) uses breathable mesh on a sturdy frame, so your cat lounges in moving air. Pair it with a fan and the effect is noticeably cooler than any [plush bed](/blog/best-cat-beds).
 
 **Who should skip it:** Your cat cannot step onto it comfortably.
 
@@ -145,6 +145,6 @@ A roundup is also about saving you money. You can skip:
 
 If you are buying from scratch, the highest-impact combination for most homes is a **gel cooling mat plus a water fountain** — a cool surface and steady hydration cover the two ways cats manage heat best. In a hot climate or a top-floor flat, add an **elevated mesh bed and a quiet fan**.
 
-Gear helps, but it works alongside the free basics — shade, closed blinds, and cool retreats. For the complete approach, see [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac), and know the [warning signs of heatstroke](/blog/keep-cats-cool-without-ac#heatstroke) in case a hot day ever tips too far.
+Gear helps, but it works alongside the free basics — shade, closed blinds, and cool retreats. For the complete approach, see how to keep your cat cool in hot weather, and know the warning signs of heatstroke in case a hot day ever tips too far.
 
 *Prices and availability change through the season — spot-check before buying. We're also building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily comfort and habits.*

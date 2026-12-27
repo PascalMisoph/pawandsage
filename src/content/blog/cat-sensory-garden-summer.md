@@ -32,7 +32,7 @@ One of the kindest things you can give an indoor cat in summer is a patch of liv
 
 ## Why a Cat Garden Works
 
-Cats are sensory animals, and scent and texture are huge parts of how they experience the world. A living plant offers something a toy never can: it grows, it smells, it moves in a breeze, and it invites a cat to nibble and rub. For an indoor cat whose world can get a little flat, that is genuine enrichment.
+Cats are sensory animals, and scent and texture are huge parts of how they experience the world. A living plant offers something a toy never can: it grows, it smells, it moves in a breeze, and it invites a cat to nibble and rub. For an indoor cat whose world can get a little flat, that is [genuine enrichment](/blog/indoor-cat-enrichment-ideas).
 
 It also solves a problem. Cats chew greenery instinctively, and if the only greenery around is your houseplants, some of which may be toxic, that is a risk. Give them a safe, appealing plant of their own and they will usually leave the others alone.
 
@@ -42,7 +42,7 @@ Build your garden from these cat-safe favorites:
 
 - **Cat grass** — oat, wheat, or barley grass. The cornerstone of any cat garden: safe to nibble, aids digestion, and helps with hairballs. A [cat grass growing kit](https://amazon.com/dp/B074SZ17C7?tag=pawandsage21-20) makes it foolproof, and you can sow a fresh pot every couple of weeks for a steady supply.
 - **Catnip** — the classic. Many cats get a joyful buzz from sniffing and rolling in it. A [catnip and silver vine blend](https://amazon.com/dp/B01G3IBQIC?tag=pawandsage21-20) covers cats that do not respond to catnip alone, since silver vine works on many that catnip doesn't.
-- **Silver vine, valerian, and cat thyme** — alternative "happy" plants for the roughly one in three cats indifferent to catnip.
+- **Silver vine, valerian, and cat thyme** — alternative "happy" plants for the roughly one in three cats [indifferent to catnip](/blog/silvervine-vs-catnip).
 - **Cat-safe herbs** — basil, rosemary, and thyme add scent variety and are safe to be around.
 - **Spider plant** — a non-toxic leafy option many cats enjoy batting (though it has a mild fascination factor, so plant extra).
 
@@ -60,7 +60,7 @@ Before adding to your garden, check the [plant safety guide](/guides/is-it-safe-
 
 You do not need a yard or a green thumb:
 
-1. **Pick a sunny spot** — a windowsill, a shelf, or a small balcony table.
+1. **Pick a sunny spot** — [a windowsill](/blog/cat-window-perch), a shelf, or a small balcony table.
 2. **Use heavy, stable pots** so a pouncing cat cannot tip them, and skip cocoa-based or chemically treated soil and fertilizers.
 3. **Plant in waves.** Sow fresh cat grass every couple of weeks so there is always a tender new pot, since cats prefer young shoots.
 4. **Place it near a lounging spot.** Beside a [window perch](https://amazon.com/dp/B07MH7WTSN?tag=pawandsage21-20) is ideal — your cat gets the view, the breeze, and the garden all in one favorite corner.

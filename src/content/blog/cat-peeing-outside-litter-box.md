@@ -59,7 +59,7 @@ The owner guide based on the AAFP and ISFM house-soiling guidelines lists **feli
 
 ## Step 2: Look at the box through your cat's eyes
 
-Cornell's red flags for **litter box aversion**: your cat cries in the box, won't bury its waste, perches on the edge without touching the litter, or goes right next to the box. Check these:
+Cornell's red flags for **litter box aversion**: your cat cries in the box, [won't bury its waste](/blog/cat-not-covering-poop), perches on the edge without touching the litter, or goes right next to the box. Check these:
 
 - **Cleanliness.** Some cats refuse a box with any waste in it. The ASPCA says to scoop **at least once a day**.
 - **Litter.** Most cats prefer **unscented** litter (Cornell). The AAFP/ISFM-based guide says most prefer soft, unscented clumping litter and many dislike scented or dusty litter and box liners.
@@ -83,7 +83,7 @@ Cornell says cats probably lack the cognitive ability for "revenge" and do not s
 
 <h2 id="pooping-outside-the-box">Pooping outside the litter box</h2>
 
-Cornell describes digestive problems, mobility limits and cognitive changes as possible causes. Arthritis can make it hard to reach or climb into the box. Call your veterinarian about diarrhea, constipation, straining, blood or pain when entering the box.
+Cornell describes digestive problems, mobility limits and cognitive changes as possible causes. Arthritis can make it hard to reach or climb into the box. Call your veterinarian about diarrhea, constipation, straining, blood or pain when entering the box. Our guide to a [cat sitting in the litter box](/blog/cat-sitting-in-litter-box) explains how to tell resting from straining.
 
 Try a second box if your cat avoids one once it contains stool. Older cats may need a low entry, and the ASPCA notes that top-entry designs can be difficult. Once a suitable box is available, foil or an upside-down plastic runner can discourage reuse of a soiled spot.
 

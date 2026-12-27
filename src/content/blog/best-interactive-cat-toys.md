@@ -201,7 +201,7 @@ The Cat Charmer uses a flexible wand with a long fleece ribbon that snakes, glid
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
-If your cat keeps looking for room to sprint after play, compare [cat exercise wheels](/blog/best-cat-wheel) and measure the space you can set aside for one.
+If your cat keeps looking for room to sprint after play, compare cat exercise wheels and measure the space you can set aside for one.
 
 ## Puzzle Feeders: Interactive Play at Mealtime
 
@@ -211,7 +211,7 @@ A puzzle feeder turns part of your cat's regular meal into a small hunt: your ca
 - **[TRIXIE Cat Activity Flip Board](https://amazon.com/dp/B08C53X29M?tag=pawandsage21-20): stationary puzzle.** A low, flat tray with small compartments your cat has to paw, nudge or uncover. A good step up from a rolling ball.
 - **[Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20): harder challenge.** A cardboard box with multiple openings and difficulty levels. Skip it if your cat chews cardboard, and keep it dry.
 
-Start easier than you think: use a small portion of your cat's usual ration with the food in plain sight, then increase the difficulty once your cat gets the idea. Our full [puzzle feeder guide](/blog/best-puzzle-feeders-cats) covers more formats, wet-food options and a day-by-day introduction plan.
+Start easier than you think: use a small portion of your cat's usual ration with the food in plain sight, then increase the difficulty once your cat gets the idea. Our full puzzle feeder guide covers more formats, wet-food options and a day-by-day introduction plan.
 
 ## Interactive Toy Safety
 
@@ -227,17 +227,17 @@ For more on wand storage and lure care, see our [cat wand toy guide](#wand-toys)
 
 If you're unsure where to begin, start with the **[Da Bird wand](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20)** for structured play sessions and the **[Tower of Tracks](https://amazon.com/dp/B00DT2WL26?tag=pawandsage21-20)** for independent play. That combination covers both modes — human-led and solo. Check today's price on both.
 
-If your cat has gone cold on their current toys, rotate two or three on a weekly cycle and keep the others completely out of sight. See [how to rotate your cat’s toys](/blog/cat-wont-play-with-toys#toy-rotation) for a simple schedule.
+If your cat has gone cold on their current toys, rotate two or three on a weekly cycle and keep the others completely out of sight. See how to rotate your cat’s toys for a simple schedule.
 
-Consistent play also helps with more than boredom. If your cat is [knocking things off tables](/blog/signs-cat-is-bored#knocking-things-off-tables), waking you up at night, or getting destructive, a 15-minute wand session before their evening meal is one of the most useful habits you can build. For a full picture of keeping an indoor cat stimulated, see our [guide to indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
+Consistent play also helps with more than boredom. If your cat is knocking things off tables, waking you up at night, or getting destructive, a 15-minute wand session before their evening meal is one of the most useful habits you can build. For a full picture of keeping an indoor cat stimulated, see our guide to indoor cat enrichment ideas. For cats that would rather climb than chase, compare [modern cat trees](/blog/best-modern-cat-trees).
 
-Buying toys as gifts? Our [cat stocking stuffers](/blog/best-gifts-for-cat-lovers#small-gifts) list has small, safe picks, and a [cat advent calendar](/blog/cat-advent-calendar) spreads the play over December.
+Buying toys as gifts? Our [cat stocking stuffers](/blog/best-gifts-for-cat-lovers#small-gifts) list has small, safe picks, and a cat advent calendar spreads the play over December.
 
 ## How We Picked
 
 - Picks are based on manufacturer specs and retailer listings, and we don't publish ratings or test results we didn't earn.
 - **Play guidance** follows the [FelineVMA guidance on indoor cats' physical and emotional needs](https://catvets.com/resource/2025-meeting-the-physical-and-emotional-needs-of-indoor-cats/) and the AAFP and ISFM environmental needs guidelines.
-- **Safety notes** come from VCA and the AAFP and ISFM guidelines. **Puzzle feeder picks** reuse the verified listings from our [puzzle feeder guide](/blog/best-puzzle-feeders-cats), with background from the JFMS food puzzle review and MSPCA-Angell.
+- **Safety notes** come from VCA and the AAFP and ISFM guidelines. **Puzzle feeder picks** reuse the verified listings from our puzzle feeder guide, with background from the JFMS food puzzle review and MSPCA-Angell.
 - **Prices** are not listed because they change often. Check today's price on each listing. Our [editorial policy](/editorial-policy) explains how we research and pick products.
 
 ---

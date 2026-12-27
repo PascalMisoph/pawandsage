@@ -69,7 +69,7 @@ Airflow is your most powerful free tool. A cat barely sweats, so a fan does less
 
 ## Guarantee a Cool Retreat
 
-Never leave a cat in a parked car or shut in a hot room or sunroom. Move the perch one to two feet back from hot glass and brush loose undercoat before it mats.
+Never leave a cat in a parked car or shut in a hot room or sunroom. Move the perch one to two feet back from hot glass and [brush loose undercoat](/blog/cat-shedding-summer) before it mats.
 
 This is the one a cat cares about most. Cats cool down by lying on cold surfaces, so the job is to make sure they always have access to one.
 
@@ -106,8 +106,8 @@ Give your cat a cool surface, moving air and fresh water, and check on them duri
 
 <h2 id="summer-station">Set up a summer station</h2>
 
-Put water along a route your cat uses, away from food and litter. Add a brush, towel and treats to a grooming spot, plus a food puzzle or scent toy for a quiet activity in the cool room. Save active hunting games for cooler hours.
+Put water [along a route your cat uses](/blog/where-to-put-cat-water-fountain), away from food and litter. Add a brush, towel and treats to a grooming spot, plus a food puzzle or scent toy for a quiet activity in the cool room. Save active hunting games for cooler hours.
 
-Ask the sitter to refresh the water, check the backup bowl, close blinds on sunny windows and call a veterinarian if the cat pants, drools or grows weak. Ohio State’s indoor pet guidance has more on arranging separate resources.
+[Ask the sitter](/blog/leaving-cat-alone-on-vacation#sitter-checklist) to refresh the water, check the backup bowl, close blinds on sunny windows and call a veterinarian if the cat pants, drools or grows weak. Ohio State’s indoor pet guidance has more on arranging separate resources.
 
 *We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily comfort, eating, and drinking — so you can tell when the heat is getting to them.*

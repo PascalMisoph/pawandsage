@@ -57,7 +57,7 @@ A toy on the floor is static until you pick it up. A window is *always on*. That
 
 Cats are ambush predators built to observe far more than they act. Watching a bird hop across a lawn, a cat is running the full front half of its hunting program, locating, tracking, assessing, without burning much energy. That is deeply satisfying mental work, and it fills exactly the long, flat daytime hours when an indoor cat would otherwise slide into boredom.
 
-It also runs with zero effort from you. Once the window is set up, it entertains your cat while you are at work, asleep, or busy. For the full daily plan around this, see [how to keep your cat busy while at work](/blog/how-to-keep-cat-busy-while-at-work).
+It also runs with zero effort from you. Once the window is set up, it entertains your cat while you are at work, asleep, or busy. For the full daily plan around this, see how to keep your cat busy while at work.
 
 ## Step 1: Give Them a Front-Row Seat
 
@@ -85,7 +85,7 @@ For cats who want to survey rather than lounge at glass level, a tall tree by th
 
 **What helps:** A tall, stable [cat tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) positioned next to the window adds elevated perches and a sense of safe high ground, so your cat can watch the show from the height it instinctively prefers.
 
-If floor space is tight, use the wall instead of adding another piece of furniture. The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) can turn the area beside a window into a small vertical route, with wooden shelves, a long perch and sisal posts. The best setup is not just a perch at the glass; it is a route to the perch that gives your cat choices.
+If floor space is tight, [use the wall](/blog/cat-wall-shelves-vs-cat-trees) instead of adding another piece of furniture. The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) can turn the area beside a window into a small vertical route, with wooden shelves, a long perch and sisal posts. The best setup is not just a perch at the glass; it is a route to the perch that gives your cat choices.
 
 ## Best Cat Window Perch for Large Cats
 
@@ -109,11 +109,11 @@ If your cat ignores a new perch, it is almost always about placement or incentiv
 
 A window perch is not a complete enrichment plan on its own, it is the passive layer that runs in the background while the active layers, play and puzzles, fill the rest. Pair Cat TV with a daily play session and a foraging meal and you have covered the whole spectrum: things to watch, things to chase, and things to solve.
 
-For the active side of that equation, see [mental stimulation for cats](/blog/indoor-cat-enrichment-ideas#mental-stimulation), and for the broader set of quick wins, [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas).
+For the active side of that equation, see [puzzle feeders for cats](/blog/best-puzzle-feeders-cats), and for the broader set of quick wins, [interactive toys for indoor cats](/blog/best-interactive-cat-toys).
 
 Of every upgrade in this niche, a window perch with a feeder is the one with the best ratio of cost to payoff. A modest, one-time setup buys your cat hours of daily engagement, and buys you a cat that watches the birds instead of redecorating the living room.
 
-In winter, the glass next to a perch gets cold after dark. See our dedicated guide to [heated window perches](#heated-perches), and [keeping cats warm in winter](/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan) for other warm spots.
+In winter, the glass next to a perch gets cold after dark. See our dedicated guide to [heated window perches](#heated-perches), and [keeping cats warm in winter](/blog/self-warming-vs-heated-cat-bed#no-heat-winter-plan) for [other warm spots](/blog/best-heated-cat-beds-senior-cats).
 
 *Wondering whether the window is actually keeping your cat content? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily behavior so you can see what genuinely fills their day and what still needs an outlet.*
 

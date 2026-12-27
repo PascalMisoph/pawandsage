@@ -55,7 +55,7 @@ The question is not whether height helps. It is which kind of height fits your c
 
 ## When should I choose a cat tree?
 
-A cat tree is the easiest vertical upgrade. You unpack it, place it near a window or social room, and your cat gets platforms, scratching posts, and resting spots without drilling into the wall.
+A cat tree is the easiest vertical upgrade. You unpack it, place it near a window or social room, and your cat gets platforms, [scratching posts](/blog/best-cat-scratchers), and resting spots without drilling into the wall.
 
 Choose a cat tree if you rent, move often, want something reversible, or have a cat who prefers a familiar central tower.
 
@@ -83,7 +83,7 @@ For senior cats or cats with mobility issues, keep routes low, wide, and easy. H
 
 If you have space, pair a tree with shelves. The tree becomes the base, and shelves extend the route toward a window or quiet resting zone. This turns one object into a mini territory.
 
-For more broad setup ideas, read [20 indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) and [Cat TV window perch setups](/blog/cat-window-perch).
+For more broad setup ideas, read 20 indoor cat enrichment ideas and [Cat TV window perch setups](/blog/cat-window-perch).
 
 Prefer a tree that looks like furniture? See our [best modern cat trees](/blog/best-modern-cat-trees).
 
@@ -115,4 +115,4 @@ Whatever you choose:
 
 Vertical space works because it gives a cat control. Build it like a route, not a decoration.
 
-If you are buying a tree around Black Friday or Cyber Monday, [cat tree Black Friday deals](/blog/best-modern-cat-trees) covers what to measure and which mid-height trees and shelves to watch. For the rest of the holiday cart, use the main [Black Friday cat deals](/blog/black-friday-cat-deals) hub.
+If you are buying a tree around Black Friday or Cyber Monday, [cat tree Black Friday deals](/blog/best-modern-cat-trees) covers what to measure and which mid-height trees and shelves to watch. For the rest of the holiday cart, use the main Black Friday cat deals hub.

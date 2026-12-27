@@ -4,6 +4,7 @@
 // Picks reuse ASINs / Awin links already verified on the target money page. No prices.
 
 import { buildAmazonHref as A, buildAwinHref } from './affiliate-links.mjs';
+import { canLink, tierOf } from './link-tiers.mjs';
 
 const TP = (handle) => buildAwinHref('tuft-and-paw', `https://www.tuftandpaw.com/products/${handle}`);
 
@@ -230,6 +231,12 @@ export const FUNNEL_MAP = {
   'why-does-my-cat-headbutt-me': 'feliway-vs-comfort-zone',
 };
 
+// A feeder must point up the tiers (src/lib/link-tiers.json), never sideways or down.
+for (const [slug, target] of Object.entries(FUNNEL_MAP)) {
+  const [from, to] = [`/blog/${slug}`, `/blog/${target}`];
+  if (tierOf(from) === tierOf(to) || !canLink(from, to)) throw new Error(`FUNNEL_MAP: ${from} must feed a higher tier than ${to}`);
+}
+
 /** Topic groups for the "Related comparisons" block (money pages and their neighbors). */
 export const RELATED_GROUPS = {
   litter: [
@@ -340,7 +347,8 @@ export function funnelFor(slug) {
 }
 
 function relatedFor(group, slug, target) {
-  const list = (RELATED_GROUPS[group] ?? []).filter(([s]) => s !== slug);
+  const list = (RELATED_GROUPS[group] ?? [])
+    .filter(([s]) => s !== slug && canLink(`/blog/${slug}`, `/blog/${s}`));
   // Put the funnel target first so it always gets a contextual link.
   if (target) list.sort((a, b) => (a[0] === target ? -1 : b[0] === target ? 1 : 0));
   return list.slice(0, 5);

@@ -47,7 +47,7 @@ Here is how to actually tire out a hyper cat.
 
 Waving a toy around is not the same as tiring a cat out. A cat's energy drains when it completes a full predatory sequence: **stalk, chase, pounce, catch, kill.** Random flailing skips most of that and leaves your cat frustrated rather than satisfied.
 
-Run each session like a hunt. Let the toy act like prey: dart it away from your cat, let it "hide" behind furniture, slow it down so your cat can stalk, then let them have the occasional catch so they do not give up.
+Run each session like a hunt. Let the toy act like prey: dart it away from your cat, let it "hide" behind furniture, slow it down so your cat can stalk, then let them have the occasional catch so they do not give up. If your cat [ignores the toy completely](/blog/cat-wont-play-with-toys), change how it moves before you buy another one.
 
 **What helps:** A wand toy with a realistic flutter is the most reliable way to trigger a true chase. The [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) moves like a real bird and pulls even lazy cats into a genuine stalk-and-pounce instead of a bored swat.
 
@@ -61,7 +61,7 @@ In the wild the sequence ends with a kill and a meal, which triggers grooming an
 
 ## Give the Energy a Self-Service Outlet
 
-You cannot be the only source of exercise, especially for a high-drive young cat. Self-play gear lets your cat burn energy when you are busy, at work, or asleep.
+You cannot be the only source of exercise, especially for a high-drive young cat. Self-play gear lets your cat burn energy when you are [busy, at work, or asleep](/blog/how-to-keep-cat-busy-while-at-work).
 
 Try simple [DIY cat enrichment games](/blog/indoor-cat-enrichment-ideas#diy) with boxes or hidden treats, and check which activities need supervision.
 

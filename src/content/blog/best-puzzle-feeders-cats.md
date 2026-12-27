@@ -86,7 +86,7 @@ Food puzzles are widely used as feline enrichment because they support natural f
 
 **A better meal is not just slower. It gives the brain something to do.**
 
-If your cat also shows boredom patterns like [biting during petting](/blog/why-cat-bites-when-petted) or [knocking objects off surfaces](/blog/signs-cat-is-bored#knocking-things-off-tables), feeding enrichment is a useful place to start. A timed hopper is a different tool: it schedules meals, it does not make the cat work. See [PETLIBRO vs PetSafe automatic feeders](/blog/petlibro-vs-petsafe-automatic-feeder) if you need that kind of machine.
+If your cat also shows boredom patterns like biting during petting or knocking objects off surfaces, feeding enrichment is a useful place to start. [A timed hopper](/blog/best-automatic-cat-feeders) is a different tool: it schedules meals, it does not make the cat work. See [PETLIBRO vs PetSafe automatic feeders](/blog/petlibro-vs-petsafe-automatic-feeder) if you need that kind of machine.
 
 ## What to Look For
 
@@ -193,7 +193,7 @@ Start with visible food. Let your cat succeed quickly. Then hide the food more g
 
 Once your cat understands the setup, most cats can work through a meal in several focused minutes instead of emptying a bowl immediately.
 
-For more daily enrichment beyond feeding, our guide to [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) covers quick setups at every effort level. The [interactive toy roundup](/blog/best-interactive-cat-toys) pairs well with puzzle feeding if your cat needs more movement too.
+For more daily enrichment beyond feeding, our guide to indoor cat enrichment ideas covers quick setups at every effort level. The [interactive toy roundup](/blog/best-interactive-cat-toys) pairs well with puzzle feeding if your cat needs more movement too.
 
 ## The Bottom Line
 

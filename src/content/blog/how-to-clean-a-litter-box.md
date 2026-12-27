@@ -67,7 +67,7 @@ Empty the litter, then wash the box with warm water and unscented soap, baking s
 
 <h2 id="odor">What to do when the litter box smells</h2>
 
-If odor persists after scooping, wash the box and replace it if the clean plastic still smells. Cornell notes that covers can hold odors in from the cat’s point of view. Try unscented clumping litter and skip scented cleaners, ammonia and vinegar. Keep essential-oil products away from the box. VCA warns that essential oils and liquid potpourri can be toxic to cats.
+If odor persists after scooping, wash the box and replace it if the clean plastic still smells. Cornell notes that covers can hold odors in from the cat’s point of view. Try unscented clumping litter and skip scented cleaners, ammonia and vinegar. Keep essential-oil products away from the box. VCA warns that essential oils and liquid potpourri can be toxic to cats. If your [cat has stopped covering waste](/blog/cat-not-covering-poop), a box that smells to them is one thing to rule out.
 
 ## Accidents outside the box
 

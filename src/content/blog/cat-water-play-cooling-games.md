@@ -79,7 +79,7 @@ Even cats indifferent to play will often tolerate a gentle paw dip. Cooling the 
 
 ## Work It Into a Hot Day
 
-On a warm day, offer low-energy enrichment only if your cat is comfortable. Try a floating treat hunt in the afternoon and save wand play for the cooler morning or evening. For more heat-friendly games, see [summer enrichment for indoor cats](#summer-enrichment), and for the whole warm-weather routine, [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac).
+On a warm day, offer [low-energy enrichment](/blog/indoor-cat-enrichment-ideas) only if your cat is comfortable. Try a floating treat hunt in the afternoon and save wand play for the cooler morning or evening. For more heat-friendly games, see [summer enrichment for indoor cats](#summer-enrichment), and for the whole warm-weather routine, [how to keep your cat cool in hot weather](/blog/keep-cats-cool-without-ac).
 
 <h2 id="frozen-treats">Frozen treats and ice games</h2>
 
@@ -91,12 +91,12 @@ Options to compare: [LickiMat](https://amazon.com/dp/B089DN2HY7?tag=pawandsage21
 
 <h2 id="summer-enrichment">Summer enrichment indoors</h2>
 
-Save wand play for mornings and evenings. Move the perch back from hot glass and make a route between cool resting spots. During the warm part of the day, try a puzzle, snuffle mat, frozen lick mat or scattered food in a cool room. Supervise doorway dispensers. A daily mix can be morning play, midday food work and evening play.
+Save wand play for mornings and evenings. Move the perch back from hot glass and make a route between cool resting spots. During the warm part of the day, [try a puzzle](/blog/best-puzzle-feeders-cats), snuffle mat, frozen lick mat or scattered food in a cool room. Supervise doorway dispensers. A daily mix can be morning play, midday food work and evening play.
 
 Options to compare: [Cat Amazing maze](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20), [Snuffle mat](https://amazon.com/dp/B0CBV7H8XT?tag=pawandsage21-20), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20), [Door-frame treat dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20).
 
 <h2 id="quick-hot-day-setups">Quick setups for hot days</h2>
 
-Scatter 5–10 treats in shaded spots for a quiet hunt. Refresh the water and put a spare bowl on a route your cat already uses. Set a box with a towel on a cool floor as a resting spot.
+Scatter 5–10 treats in shaded spots for a quiet hunt. Refresh the water and put a spare bowl on [a route your cat already uses](/blog/where-to-put-cat-water-fountain). Set a box with a towel on a cool floor as a resting spot.
 
 *We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play and habits — so you can find the games that genuinely brighten their day.*

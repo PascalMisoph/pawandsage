@@ -77,11 +77,11 @@ Put water on that route. Cats drink more when water is easy to stumble across.
 
 Skip spots beside washing machines, dishwashers, loud fridges, sunny windows, litter boxes, and doors that swing open. A fountain can be interesting without being stressful. If your cat approaches, sniffs, and leaves, the issue may be noise, vibration, or a spot that feels exposed.
 
-In summer, also avoid direct sun. Warm water gets ignored fast.
+In summer, also avoid direct sun. Warm water gets ignored fast. If your cat likes to paw at the water, try these [water play ideas for hot days](/blog/cat-water-play-cooling-games).
 
 ## What size fountain fits the spot and the cats using it?
 
-A small fountain in a quiet bedroom can be perfect for one cat. A larger shared station may make more sense in a multi-pet home, especially during hot weather or short trips.
+A small fountain in a quiet bedroom can be perfect for one cat. A larger shared station may make more sense in a multi-pet home, especially during hot weather or [short trips](/blog/leaving-cat-alone-on-vacation).
 
 Once you know where the fountain will go, [compare cat water fountains by size and material](/blog/best-cat-water-fountains-cats-not-drinking-enough).
 

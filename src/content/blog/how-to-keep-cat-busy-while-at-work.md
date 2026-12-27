@@ -46,7 +46,7 @@ Here is the all-day plan.
 
 The single most useful thing you can do happens before you even put your shoes on.
 
-Ten to fifteen minutes of real chase-and-pounce play in the morning gives your cat a full hunting sequence to complete. A cat who has "caught" something at 7 AM is a cat who eats, grooms, and sleeps through the quiet morning instead of inventing a project at 10.
+Ten to fifteen minutes of real chase-and-pounce play in the morning gives your cat [a full hunting sequence](/blog/how-to-tire-out-a-cat) to complete. A cat who has "caught" something at 7 AM is a cat who eats, grooms, and sleeps through the quiet morning instead of inventing a project at 10.
 
 **A tired cat at breakfast is a calm cat at lunch.**
 
@@ -90,7 +90,7 @@ Scatter a few treats or part of a meal into a foraging mat and tuck a couple of 
 
 This one is as much for you as for your cat.
 
-A camera that lets you watch in and toss a treat does two things: it tells you whether your cat is actually distressed or just napping happily, and it lets you trigger a small midday event from your desk. For a lot of owners, the relief of *seeing* the calm is the real payoff.
+[A camera](/blog/best-cat-cameras) that lets you watch in and toss a treat does two things: it tells you whether your cat is actually distressed or just napping happily, and it lets you trigger a small midday event from your desk. For a lot of owners, the relief of *seeing* the calm is the real payoff.
 
 **What helps:** A [pet camera with a treat dispenser](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20) gives you a live view, two-way audio, and a remote treat toss, so your cat gets a surprise mid-afternoon and you get peace of mind.
 
@@ -106,7 +106,7 @@ For the deeper version of this idea, see our guide to [indoor cat enrichment ide
 
 ## Your Cat's Workday, Hour by Hour
 
-You do not need every item above. Here is the minimum effective routine:
+You do not need every item above. If you like ticking boxes, print the [indoor enrichment checklist](/indoor-cat-enrichment-checklist). Here is the minimum effective routine:
 
 - **Before you leave:** 10–15 minutes of wand play, then breakfast through a puzzle feeder.
 - **While you are gone:** window perch for daytime watching, one self-play toy on a timer, a foraging mat or two hidden portions.

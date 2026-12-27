@@ -84,7 +84,7 @@ If your cat free-feeds (food always available), this is harder to manage. Switch
 
 ## Can too little daytime play cause night waking?
 
-A cat who has been alone all day, with no real play and no novelty, has a full tank of unspent energy. By 3 AM, that energy has to go somewhere.
+A cat who has been [alone all day](/blog/how-to-keep-cat-busy-while-at-work), with no real play and no novelty, has [a full tank of unspent energy](/blog/signs-cat-is-bored). By 3 AM, that energy has to go somewhere.
 
 This is the most common cause, and the easiest to fix.
 
@@ -140,7 +140,7 @@ If you've made the three changes above and seen no improvement in three to four 
 
 ---
 
-For a full evening play routine that drains energy before bed, see [how to tire out a hyper cat](/blog/how-to-tire-out-a-cat). And if the wake-up call starts with your cat silently watching you from the foot of the bed, here is [why your cat stares at you](/blog/why-cat-stares-at-me).
+For a full evening play routine that drains energy before bed, see [how to tire out a hyper cat](/blog/how-to-tire-out-a-cat). And if the wake-up call starts with your cat silently watching you from the foot of the bed, here is why your cat stares at you.
 
 To turn that bedtime meal into a small hunt, serve the last meal of the evening in a [treat dispenser toy](/blog/best-puzzle-feeders-cats#treat-dispensers) so hunt, eat and sleep happen before you go to bed. If that meal is dry food, a [puzzle feeder](/blog/best-puzzle-feeders-cats) does the same job.
 

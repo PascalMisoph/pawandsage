@@ -163,9 +163,9 @@ No tool makes nail care safe by itself. The routine does:
 1. Handle paws without trimming for a few days.
 2. Trim after play or a meal.
 3. Cut or grind only the sharp tip.
-4. Reward every tiny step.
+4. Reward every tiny step. A [lickable treat](/blog/churu-vs-delectables) keeps many cats busy between nails.
 5. Stop while things are still calm.
 
-If your cat pulls away during handling, pause. Learn to recognize [signs of petting overstimulation](/blog/why-cat-bites-when-petted) so you can stop before your cat bites.
+If your cat pulls away during handling, pause. Learn to recognize signs of petting overstimulation so you can stop before your cat bites.
 
-Regular trims also help with furniture damage. Blunter claws do less harm while your cat learns better scratching habits, which we cover in [how to stop your cat from scratching furniture](/blog/best-cat-scratchers#stop-scratching-furniture). Bringing home a kitten? Nail clippers belong on the [new kitten checklist](/blog/new-kitten-checklist), and starting paw handling early makes every future trim easier.
+Regular trims also help with furniture damage. Blunter claws do less harm while your cat learns better scratching habits, which we cover in [how to stop your cat from scratching furniture](/blog/best-cat-scratchers#stop-scratching-furniture). Bringing home a kitten? Nail clippers belong on the new kitten checklist, and starting paw handling early makes every future trim easier. Making it a grooming session? Pick a [cat brush for your cat's coat type](/blog/best-cat-brushes-for-shedding).

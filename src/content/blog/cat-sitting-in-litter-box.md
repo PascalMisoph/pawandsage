@@ -56,10 +56,10 @@ draft: false
 - **Another pet.** Cornell asks whether another animal ambushes your cat near the box. A cat guarding or hiding may sit in it. Add boxes in different locations, and make sure there is more than one way out.
 - **Age.** Cornell's cognitive dysfunction page lists spatial disorientation and litter box lapses among signs in cats 10 years and older.
 
-If resting in the box is new and you can't explain it, call your vet. It is easier to rule out a medical cause early.
+If resting in the box is new and you can't explain it, call your vet. It is easier to rule out a medical cause early. Mention other box changes at the same visit, such as a cat that has [stopped covering their poop](/blog/cat-not-covering-poop).
 
 ## Make the box comfortable for its real job
 
-Clean daily, keep one to two inches of unscented litter (ASPCA), and use a box big enough for your cat (1.5 times its length per the AAFP/ISFM-based owner guide). See our [best cat litter guide](/blog/best-cat-litter) and [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box).
+[Clean daily](/blog/how-to-clean-a-litter-box), keep one to two inches of unscented litter (ASPCA), and use [a box big enough for your cat](/blog/best-litter-box-for-cats-that-pee-high) (1.5 times its length per the AAFP/ISFM-based owner guide). See our [best cat litter guide](/blog/best-cat-litter) and [cat peeing outside the litter box](/blog/cat-peeing-outside-litter-box).
 
 *Paw & Sage is not a veterinary practice. This guide summarizes the cited veterinary sources and does not replace an exam by your veterinarian.*

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig } from 'astro/config';
@@ -34,6 +35,8 @@ function readPostMetadata() {
 const { lastmods: postLastmods, noindex } = readPostMetadata();
 const blogSlug = (page) => new URL(page).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 const registryDigest = getRegistryDigest();
+// Funnel lists depend on the link tiers, so a registry edit must re-render the articles too.
+const linkTiersDigest = createHash('sha256').update(fs.readFileSync('./src/lib/link-tiers.json')).digest('hex');
 
 export default defineConfig({
   site: 'https://www.pawandsage.com',
@@ -71,7 +74,7 @@ export default defineConfig({
     // Bump `version` whenever the plugin changes: it alters the config digest so
     // Astro's content cache (also restored on Vercel) re-renders every article.
     rehypePlugins: [
-      [rehypeFunnelBox, { version: 10, registryDigest }],
+      [rehypeFunnelBox, { version: 11, registryDigest, linkTiersDigest }],
       [rehypeAffiliateLinks, { version: 6, registryDigest }],
       [rehypeTableScroll, { version: 1 }],
     ],

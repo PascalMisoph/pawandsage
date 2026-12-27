@@ -71,7 +71,7 @@ Here is what that can look like.
 
 <h2 id="bored-lonely-or-sick">Bored, lonely, stressed or sick?</h2>
 
-Ask your veterinarian first about sudden changes in appetite, thirst, litter habits, weight, hiding or energy. Boredom often improves with enrichment, loneliness follows your absence, and stress often follows a change such as a move, a new household member, construction or an unfamiliar cat outside.
+Ask your veterinarian first about sudden changes in appetite, thirst, litter habits, weight, hiding or energy. Boredom often improves with enrichment, loneliness follows your absence, and [stress often follows a change](/blog/feliway-vs-comfort-zone) such as a move, a new household member, construction or an unfamiliar cat outside.
 
 Ask three questions: How quickly did it start? What changed around the same time? Does the behavior improve when you offer play or food work?
 
@@ -118,13 +118,13 @@ Play before the usual hour, offer a puzzle meal, provide a more inviting high sp
 
 A cat that ambushes your feet, bites your hand, or launches into rough play is not necessarily aggressive by nature.
 
-Predatory energy has to go somewhere. If your cat does not get enough chase, stalk, pounce, and catch through play, moving hands and ankles become convenient targets.
+Predatory energy has to go somewhere. If your cat does not get enough [chase, stalk, pounce, and catch](/blog/how-to-tire-out-a-cat) through play, moving hands and ankles become convenient targets.
 
 This is especially common in young cats and in homes where interactive play happens only when the cat starts causing trouble.
 
 **Rough play often means the hunting drive has no better job.**
 
-**What helps:** Schedule a wand session before the rough behavior usually appears. [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) works well because the feather movement can trigger a full chase and catch sequence. If the roughness happens during petting, see [why cats bite when petted](/blog/why-cat-bites-when-petted).
+**What helps:** Schedule a wand session before the rough behavior usually appears. [Go Cat Da Bird](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) works well because the feather movement can trigger a full chase and catch sequence. If the roughness happens during petting, see why cats bite when petted.
 
 ## 4. Sleeping Much More Than Usual
 
@@ -162,7 +162,7 @@ That said, cats may lick, pace, or repeat small behaviors when they are stressed
 
 This one is subtle.
 
-A bored cat might swat once, follow a toy for a second, then walk away. The play looks half hearted. It is not that your cat refuses all fun. It is that the movement pattern may not be strong enough to switch the hunting system on.
+A bored cat might swat once, [follow a toy for a second, then walk away](/blog/cat-wont-play-with-toys). The play looks half hearted. It is not that your cat refuses all fun. It is that the movement pattern may not be strong enough to switch the hunting system on.
 
 **Sometimes you do not need a new toy. You need a better prey pattern.**
 
@@ -176,7 +176,7 @@ Start with one daily structured play session. Add foraging to one meal. Give you
 
 The signs above do not require a complete life overhaul. They require noticing what is missing and adding the right kind of stimulation. Our free [indoor cat enrichment checklist](/indoor-cat-enrichment-checklist) turns that into a simple daily and weekly routine.
 
-For a deeper routine, read our [cat enrichment ideas](/blog/indoor-cat-enrichment-ideas). If the slump started when the days got shorter, try [winter enrichment for indoor cats](/blog/indoor-cat-enrichment-ideas#winter-indoor-enrichment). If your cat seems withdrawn rather than restless, [indoor cat depression](#withdrawn-or-depressed) covers the low-energy side of boredom, and [why your cat stares at you](/blog/why-cat-stares-at-me) helps you read the quieter signals. For feeding specifically, [puzzle feeders](/blog/best-puzzle-feeders-cats) are one of the highest impact additions most cat owners have not tried yet. If the boredom only showed up in warm weather, start with [why indoor cats get bored in summer](#summer-boredom).
+For a deeper routine, read our [cat enrichment ideas](/blog/indoor-cat-enrichment-ideas). If the slump started when the days got shorter, try [winter enrichment for indoor cats](/blog/indoor-cat-enrichment-ideas#winter-indoor-enrichment). If your cat seems withdrawn rather than restless, [indoor cat depression](#withdrawn-or-depressed) covers the low-energy side of boredom, and why your cat stares at you helps you read the quieter signals. For feeding specifically, [puzzle feeders](/blog/best-puzzle-feeders-cats) are one of the highest impact additions most cat owners have not tried yet. If the boredom only showed up in warm weather, start with [why indoor cats get bored in summer](#summer-boredom).
 
 *Noticing patterns in when your cat acts bored or restless? We're building [CatPlay](https://catplay.app), a simple app for tracking your cat's daily play and behavior so you can see what's working and what is not.*
 
