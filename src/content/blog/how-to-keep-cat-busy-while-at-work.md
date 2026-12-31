@@ -74,7 +74,7 @@ The trouble with most toys is that they only work when you are holding them. Sel
 
 Look specifically for toys with an **automatic shut-off** so they pulse on and off through the day rather than running flat in an hour. And a safety note: never leave anything with strings, or a laser, running unsupervised.
 
-**What helps:** The [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) combines a popping feather, a fluttering fabric butterfly and a ball track. ORSDA says the toy runs for 10 to 12 minutes every three hours, then enters standby. Supervise the first sessions and put the toy away if your cat chews the feather or a ribbon.
+**What helps:** The [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) combines a popping feather, a fluttering fabric butterfly and a ball track. ORSDA says the toy runs for 10 to 12 minutes every three hours, then enters standby. Supervise play while a feather or ribbon is attached, and put the toy away if your cat chews either one.
 
 For treat-based movement, start more cautiously. The Door-Frame Cat Treat Dispenser can be a useful short puzzle because it makes your cat paw, investigate, and earn food instead of just staring at a toy. Use it while you are home first, then only leave it out if your cat uses it calmly and the attachment stays secure. If your cat chews strings, feathers, or small parts, this becomes a supervised-only toy.
 
