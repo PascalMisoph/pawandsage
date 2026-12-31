@@ -40,7 +40,7 @@ const threeYear = oneCatTco.horizons.find(row => row.years === 3)!;
 const threeYearAutomatic = threeYear.automaticUsd;
 const hasLowerBounds = totalCost.some(({ horizons }) => horizons.some(({ automaticUsd }) => automaticUsd.lowerBoundCount > 0));
 const supplyCoverage = ({ knownCount, completeCount, lowerBoundCount }: typeof threeYearAutomatic) =>
-  `${completeCount} of ${knownCount} with complete supply pricing · ${lowerBoundCount} lower ${lowerBoundCount === 1 ? 'bound' : 'bounds'}`;
+  `${completeCount} of ${knownCount} with complete supply pricing${lowerBoundCount ? ` · ${lowerBoundCount} lower ${lowerBoundCount === 1 ? 'bound' : 'bounds'}` : ''}`;
 const standardClumping = consumables.litterCompatibility.groups.find(group => group.key === 'standard-clumping');
 const returnMetrics = [
   { ...policies.warrantyMonths, label: 'Standard warranty', unit: 'months' },
@@ -281,7 +281,7 @@ const schema = [
 
     <section id="ownership-costs" class="litter-box-section" aria-labelledby="ownership-heading">
       <h2 id="ownership-heading">One-, three-, and five-year ownership costs</h2>
-      <p>The projection adds one box’s MSRP, any priced upfront supplies, and monthly supplies over the chosen period. Loose litter uses catalog rates or a {money(baseline.monthlyLitterPerCatUsd)} per-cat monthly budget. Supplies with no price or replacement rate are omitted. Optional expenses and taxes, shipping, electricity, replacement hardware, and inflation are excluded.</p>
+      <p>The projection adds one box’s MSRP, any priced upfront supplies, and monthly supplies over the chosen period. We assume 20 lb of litter per cat per month for Whisker models and a {money(baseline.monthlyLitterPerCatUsd)} per-cat monthly budget for other loose-litter models. Bag and liner use assumes one per emptying in a 30-day month. Where a maker gives a 7–10 day range, we assume the 8.5-day midpoint. The estimates exclude optional supplies and subscriptions, taxes, shipping, electricity, replacement hardware, and inflation.</p>
       <p>The editable manual benchmark assumes a {money(baseline.hardwareUsd)} box, {money(baseline.monthlyLitterPerCatUsd)} in monthly litter per cat, and {money(baseline.monthlyLinersPerCatUsd)} for bags or liners. Two-cat estimates double supply use and keep the hardware price fixed.</p>
       <figure class="litter-box-card report-chart">
         <figcaption>Cumulative ownership cost for one cat</figcaption>
@@ -325,7 +325,7 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <p><a class="btn btn-primary" href={calculator}>Calculate your ownership cost</a> or <a href="/tools/automatic-litter-box-finder">filter the models by cat and budget</a></p>
+      <p><a class="btn btn-primary" href={calculator}>Calculate your ownership cost</a> or <a href="/tools/automatic-litter-box-finder">filter the models by cat and budget</a>. See the <a href="/blog/best-automatic-litter-box">automatic litter box buying guide</a> for picks by household.</p>
     </section>
 
     <section id="verified-models" class="litter-box-section" aria-labelledby="model-heading">
@@ -350,7 +350,7 @@ const schema = [
               return (
                 <tr>
                   <th scope="row" class="sticky-model">{labels.get(row.slug)}</th>
-                  <td class="litter-box-money">{msrp ? <a href={`#${sourceId(row.slug, msrp.sourceKey)}`}>{money(row.msrpUsd)}</a> : 'Unavailable'}</td>
+                  <td class="litter-box-money">{msrp ? <a href={`#${sourceId(row.slug, msrp.sourceKey)}`}>{money(row.msrpUsd)}</a> : 'Unavailable'}{msrp?.basis && <small>{msrp.basis}</small>}</td>
                   <td>
                     {specs.design ? designLabels[specs.design.value] : 'Unverified'}
                     <small>{dimensions ? `${dimensions.widthIn} × ${dimensions.depthIn} × ${dimensions.heightIn} in (W × D × H)` : 'Dimensions unverified'}</small>

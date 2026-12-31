@@ -37,7 +37,7 @@ const models = slugs.map(slug => {
   const sourcesByKey = new Map(box.sources.map(source => [source.key, source]));
   const required = inputs.monthlyItems.filter(item => !item.optional);
   const priced = required.filter(item => item.monthlyUsd !== null).map(item =>
-    `${kinds[item.kind]} ${usd.format(item.monthlyUsd!)} (${usd.format(item.packUsd!)} ÷ ${item.unitsPerPack}${units[item.unit]} × ${number.format(item.unitsPerMonth!)})`);
+    `${kinds[item.kind]} ${usd.format(item.monthlyUsd!)} (${usd.format(item.packUsd!)} ÷ ${item.unitsPerPack}${units[item.unit]} × ${number.format(item.unitsPerMonth!)})${item.kind === 'litter' ? ' (usage is our assumption)' : ''}`);
   if (year1.assumptions.litterBasis === 'budget') priced.push(`litter ${usd.format(DEFAULT_MANUAL_BASELINE.monthlyLitterPerCatUsd)} (our assumption)`);
   const missing = required.filter(item => item.monthlyUsd === null).map(item => item.packUsd === null
     ? `${kinds[item.kind]} (refill price)`
@@ -53,6 +53,7 @@ const models = slugs.map(slug => {
     priced: priced.join(' + ') + (cats > 1 ? `, times ${cats} cats` : ''),
     monthly: usd.format(year1.monthlyTotalUsd),
     missing: missing.join('; ') || 'None',
+    isLowerBound: year3.isLowerBound,
     totals: [total(year1), total(year3)],
     sources: [
       ...[...sourceKeys].map(key => key && sourcesByKey.get(key)).filter(source => !!source)
@@ -63,7 +64,7 @@ const models = slugs.map(slug => {
 });
 ---
 
-<p><strong>Total = device price + 12 × years × monthly supplies.</strong> Monthly supplies = pack price ÷ units in the pack × units used per month, added up for each supply. The table assumes {household}, constant prices and maker list prices. Tax, shipping, electricity, starter supplies and optional plans are excluded.</p>
+<p><strong>Total = device price + 12 × years × monthly supplies.</strong> Monthly supplies = pack price ÷ units in the pack × units used per month, added up for each supply. The table assumes {household}, constant prices and US list prices. Tax, shipping, electricity, starter supplies, and optional supplies and plans are excluded.</p>
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
   <table>
@@ -83,7 +84,7 @@ const models = slugs.map(slug => {
   </table>
 </div>
 <p><small>
-  “At least” marks a total that leaves out the supplies in the fourth column, so do not rank it against a complete total. Price sources:
+  {models.some(model => model.isLowerBound) && `“At least” marks a total with missing supplies listed in the fourth column. `}Price sources:
   {models.filter(({ sources }) => sources.length).map(({ name, sources }, index) => (
     <>{index > 0 && '; '}{name}: {sources.map(({ label, url, checkedOn }, i) => <>{i > 0 && ', '}<a href={url}>{label}</a> ({date(checkedOn)})</>)}</>
   ))}.

@@ -79,7 +79,7 @@ const fieldDefinitions = {
   warranty: { label: 'Standard warranty', fact: b => b.policies.warranty, text: b => b.policies.warranty && `${b.policies.warranty.value.months} months` },
   returns: { label: 'Return window, bought direct', fact: b => b.policies.returns, text: b => b.policies.returns && `${b.policies.returns.value.days} days` },
   price: {
-    label: 'Maker list price',
+    label: 'US list price',
     fact: b => b.costs.msrp && { sourceKeys: [b.costs.msrp.sourceKey] },
     text: b => b.costs.msrp && usd.format(b.costs.msrp.cents / 100),
   },

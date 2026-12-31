@@ -19,7 +19,7 @@
         {
           "key": "whisker-comparison",
           "url": "https://www.whisker.com/litter-robot-comparison-chart",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-model-history",
@@ -39,30 +39,30 @@
         {
           "key": "whisker-liners",
           "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-filters",
           "url": "https://www.whisker.com/litter-robot-carbon-filters",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-litter",
           "url": "https://www.whisker.com/greatlitter",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whiskercare-lr4",
           "url": "https://www.whisker.com/whiskercare-litter-robot-4",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
-          "key": "paw-and-sage-lr4-cost-example",
-          "url": "https://www.pawandsage.com/blog/best-automatic-litter-box",
-          "checkedOn": "2026-12-18"
+          "key": "whisker-lr4-vs-evo",
+          "url": "https://www.whisker.com/blog/litter-robot-4-vs-evo",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -178,7 +178,7 @@
         "msrp": {
           "currency": "USD",
           "cents": 69900,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "whisker-comparison"
         },
         "extendedWarranty": {
@@ -186,7 +186,7 @@
           "price": {
             "currency": "USD",
             "cents": 12900,
-            "priceVerifiedOn": "2026-12-18",
+            "priceVerifiedOn": "2026-12-31",
             "sourceKey": "whiskercare-lr4"
           },
           "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
@@ -202,13 +202,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3500,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-liners"
             },
-            "unitsPerMonth": 4,
-            "basis": "The Paw & Sage one-cat scenario uses four liners per month. Whisker lists 50 liners at the regular pack price.",
+            "unitsPerMonth": 3.75,
+            "basis": "Whisker recommends emptying the drawer about every 8 days for one cat. The model uses one liner per emptying and a 30-day month.",
             "optional": false,
-            "sourceKeys": ["whisker-liners", "paw-and-sage-lr4-cost-example"]
+            "sourceKeys": ["whisker-liners", "whisker-lr4-vs-evo"]
           },
           {
             "key": "carbon-filters",
@@ -218,7 +218,7 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-filters"
             },
             "unitsPerMonth": 1,
@@ -234,13 +234,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-litter"
             },
             "unitsPerMonth": 20,
-            "basis": "The Paw & Sage one-cat scenario uses one 20 lb bag per month. Whisker publishes the regular 20 lb bag price.",
+            "basis": "Paw & Sage assumes 20 lb of litter per month for one cat. Whisker publishes the regular price of the 20 lb GreatLitter bag.",
             "optional": false,
-            "sourceKeys": ["whisker-litter", "paw-and-sage-lr4-cost-example"]
+            "sourceKeys": ["whisker-litter"]
           }
         ]
       }
@@ -286,7 +286,7 @@
         {
           "key": "whisker-comparison",
           "url": "https://www.whisker.com/litter-robot-comparison-chart",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-launch-2025",
@@ -306,20 +306,25 @@
         {
           "key": "whisker-liners",
           "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-filters",
           "url": "https://www.whisker.com/litter-robot-carbon-filters",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-litter",
           "url": "https://www.whisker.com/greatlitter",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "whisker-lr4-vs-evo",
+          "url": "https://www.whisker.com/blog/litter-robot-4-vs-evo",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -434,7 +439,7 @@
         "msrp": {
           "currency": "USD",
           "cents": 59900,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "whisker-comparison"
         },
         "extendedWarranty": {
@@ -448,7 +453,7 @@
           "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
         },
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "waste-drawer-liners",
@@ -458,13 +463,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3500,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-liners"
             },
-            "unitsPerMonth": null,
-            "basis": "Whisker lists a 50-liner pack compatible with this model. Change the liner when emptying the drawer.",
+            "unitsPerMonth": 4.285714285714286,
+            "basis": "Whisker recommends emptying the drawer about every 7 days for one cat. The model uses one liner per emptying and a 30-day month.",
             "optional": false,
-            "sourceKeys": ["whisker-liners", "whisker-comparison"]
+            "sourceKeys": ["whisker-liners", "whisker-lr4-vs-evo"]
           },
           {
             "key": "carbon-filters",
@@ -474,7 +479,7 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-filters"
             },
             "unitsPerMonth": 1,
@@ -490,11 +495,11 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-litter"
             },
             "unitsPerMonth": 20,
-            "basis": "Whisker estimates one 20 lb bag of Lit per month for a single cat.",
+            "basis": "Paw & Sage assumes 20 lb of litter per month for one cat. Whisker publishes the regular price of the 20 lb GreatLitter bag.",
             "optional": false,
             "sourceKeys": ["whisker-litter"]
           }
@@ -542,7 +547,7 @@
         {
           "key": "whisker-comparison",
           "url": "https://www.whisker.com/litter-robot-comparison-chart",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-launch-2025",
@@ -562,20 +567,25 @@
         {
           "key": "whisker-liners",
           "url": "https://www.whisker.com/litter-robot-waste-drawer-liners",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-filters",
           "url": "https://www.whisker.com/litter-robot-carbon-filters",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "whisker-litter",
           "url": "https://www.whisker.com/greatlitter",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "whisker-lr4-vs-5",
+          "url": "https://www.whisker.com/blog/litter-robot-4-vs-5",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -691,7 +701,7 @@
         "msrp": {
           "currency": "USD",
           "cents": 79900,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "whisker-comparison"
         },
         "extendedWarranty": {
@@ -705,7 +715,7 @@
           "scope": "Optional WhiskerCare upgrade, Whisker direct US. Extends coverage to 36 months total."
         },
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "waste-drawer-liners",
@@ -715,13 +725,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3500,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-liners"
             },
-            "unitsPerMonth": null,
-            "basis": "Whisker lists a 50-liner pack compatible with this model. Change the liner when emptying the drawer.",
+            "unitsPerMonth": 3.0,
+            "basis": "Whisker recommends emptying the drawer about every 10 days for one cat. The model uses one liner per emptying and a 30-day month.",
             "optional": false,
-            "sourceKeys": ["whisker-liners", "whisker-comparison"]
+            "sourceKeys": ["whisker-liners", "whisker-lr4-vs-5"]
           },
           {
             "key": "carbon-filters",
@@ -731,7 +741,7 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-filters"
             },
             "unitsPerMonth": 1,
@@ -747,11 +757,11 @@
             "packPrice": {
               "currency": "USD",
               "cents": 3000,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "whisker-litter"
             },
             "unitsPerMonth": 20,
-            "basis": "Whisker estimates one 20 lb bag of Lit per month for a single cat.",
+            "basis": "Paw & Sage assumes 20 lb of litter per month for one cat. Whisker publishes the regular price of the 20 lb GreatLitter bag.",
             "optional": false,
             "sourceKeys": ["whisker-litter"]
           }
@@ -782,7 +792,7 @@
         {
           "key": "neakasa-m1-plus-us",
           "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box?variant=47782719652139",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "neakasa-linked-m1-manual",
@@ -807,10 +817,15 @@
         {
           "key": "neakasa-m1-bags",
           "url": "https://neakasa.com/products/m1-waste-bags",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "neakasa-m1-maintenance",
+          "url": "https://neakasa.com/blogs/all/maintenance-for-neakasa-m1-litter-box",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -920,12 +935,12 @@
         "msrp": {
           "currency": "USD",
           "cents": 54999,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "neakasa-m1-plus-us"
         },
         "extendedWarranty": null,
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "m1-waste-bags",
@@ -935,13 +950,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 1999,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "neakasa-m1-bags"
             },
-            "unitsPerMonth": null,
-            "basis": "Two 15-bag rolls. Neakasa also allows any bag that fits the drawer.",
+            "unitsPerMonth": 3.5294117647058822,
+            "basis": "Neakasa recommends emptying every 7–10 days for one cat. The model assumes one bag per emptying at the 8.5-day midpoint in a 30-day month. Neakasa allows any bag that fits the drawer.",
             "optional": false,
-            "sourceKeys": ["neakasa-m1-bags", "neakasa-m1-plus-us"]
+            "sourceKeys": ["neakasa-m1-bags", "neakasa-m1-maintenance", "neakasa-m1-plus-us"]
           }
         ]
       }
@@ -983,7 +998,7 @@
         {
           "key": "petlibro-luma-us",
           "url": "https://petlibro.com/products/luma-smart-litter-box",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "petlibro-luma-dimension-diagram",
@@ -998,15 +1013,25 @@
         {
           "key": "petlibro-luma-liners",
           "url": "https://petlibro.com/products/luma-waste-drawer-liners",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "petlibro-luma-cloud-plan",
           "url": "https://petlibro.com/pages/do-i-need-a-video-cloud-ai-subscription-to-use-luma",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "key": "petlibro-luma-carbon-deodorizer",
+          "url": "https://petlibro.com/products/luma-replacement-carbon-deodorizer",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "petlibro-video-cloud-ai",
+          "url": "https://petlibro.com/pages/video-cloud-ai",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -1131,12 +1156,12 @@
         "msrp": {
           "currency": "USD",
           "cents": 59999,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "petlibro-luma-us"
         },
         "extendedWarranty": null,
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "luma-drawer-liners",
@@ -1146,11 +1171,11 @@
             "packPrice": {
               "currency": "USD",
               "cents": 1999,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "petlibro-luma-liners"
             },
             "unitsPerMonth": 3.5294117647058822,
-            "basis": "Uses the midpoint of PETLIBRO’s 7–10 day liner interval for one cat, in a 30-day month.",
+            "basis": "The model assumes one liner per emptying at the 8.5-day midpoint of PETLIBRO’s 7–10 day interval for one cat, in a 30-day month.",
             "optional": false,
             "sourceKeys": ["petlibro-luma-liners"]
           },
@@ -1159,22 +1184,32 @@
             "kind": "carbon-filter",
             "unit": "each",
             "unitsPerPack": 1,
-            "packPrice": null,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1999,
+              "priceVerifiedOn": "2026-12-31",
+              "sourceKey": "petlibro-luma-carbon-deodorizer"
+            },
             "unitsPerMonth": 0.3333333333333333,
-            "basis": "PETLIBRO includes one carbon deodorizer and advises changing it about every three months for one cat. Standalone refill price is unverified.",
+            "basis": "PETLIBRO recommends replacing the deodorizer every three months or as needed. The model uses the three-month interval.",
             "optional": false,
-            "sourceKeys": ["petlibro-luma-us"]
+            "sourceKeys": ["petlibro-luma-carbon-deodorizer"]
           },
           {
             "key": "video-cloud-ai",
             "kind": "subscription",
             "unit": "month",
-            "unitsPerPack": 1,
-            "packPrice": null,
-            "unitsPerMonth": null,
-            "basis": "Optional for video recordings, playback and analysis. Subscription tier and price are unspecified in this scenario.",
+            "unitsPerPack": 12,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 11999,
+              "priceVerifiedOn": "2026-12-31",
+              "sourceKey": "petlibro-video-cloud-ai"
+            },
+            "unitsPerMonth": 1,
+            "basis": "Optional AI Standard plan at the regular annual price, spread across 12 months.",
             "optional": true,
-            "sourceKeys": ["petlibro-luma-cloud-plan"]
+            "sourceKeys": ["petlibro-video-cloud-ai", "petlibro-luma-cloud-plan"]
           }
         ]
       }
@@ -1206,17 +1241,7 @@
         {
           "key": "catlink-open-x-multi-cat",
           "url": "https://www.catlinkus.com/products/scooper-open-x",
-          "checkedOn": "2026-12-18"
-        },
-        {
-          "key": "paw-and-sage-open-x-verified-specs",
-          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
-          "checkedOn": "2026-12-18"
-        },
-        {
-          "key": "paw-and-sage-open-x-placement",
-          "url": "https://www.pawandsage.com/blog/best-automatic-litter-box-multiple-cats",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "catlink-us-returns",
@@ -1231,10 +1256,15 @@
         {
           "key": "catlink-open-x-bags",
           "url": "https://www.catlinkus.com/products/catlink-waste-bag-for-scooper-open-x",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "catlink-c70-odor-refill",
+          "url": "https://www.catlinkus.com/products/odor-eliminator-refill-pack-for-all-catlink-cat-litter-box",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -1270,14 +1300,14 @@
             "minAutoCycleAgeMonths": 6,
             "restrictions": "CATLINK specifies automatic use for cats older than six months. Kitten Mode disables automatic cycles for younger or lighter cats."
           },
-          "sourceKeys": ["catlink-open-x-multi-cat", "paw-and-sage-open-x-verified-specs"]
+          "sourceKeys": ["catlink-open-x-multi-cat"]
         },
         "floor": {
           "value": {
             "hardLevelRequired": true,
             "notes": "Use a hard, level floor and keep 6 inches of clearance around the unit."
           },
-          "sourceKeys": ["catlink-open-x-multi-cat", "paw-and-sage-open-x-placement"]
+          "sourceKeys": ["catlink-open-x-multi-cat"]
         },
         "connectivity": {
           "value": {
@@ -1325,12 +1355,12 @@
         "msrp": {
           "currency": "USD",
           "cents": 19900,
-          "priceVerifiedOn": "2026-12-18",
+          "priceVerifiedOn": "2026-12-31",
           "sourceKey": "catlink-open-x-multi-cat"
         },
         "extendedWarranty": null,
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "open-x-waste-bags",
@@ -1340,13 +1370,29 @@
             "packPrice": {
               "currency": "USD",
               "cents": 1990,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "catlink-open-x-bags"
             },
-            "unitsPerMonth": null,
-            "basis": "The two-roll pack includes 40 liners and is labelled for Open-X.",
+            "unitsPerMonth": 4.285714285714286,
+            "basis": "CATLINK’s bag page recommends changing bags every seven days and lists up to 14 days of capacity for one cat. The model uses the seven-day change interval and a 30-day month.",
             "optional": false,
             "sourceKeys": ["catlink-open-x-bags"]
+          },
+          {
+            "key": "c70-odor-eliminator",
+            "kind": "odor-supply",
+            "unit": "each",
+            "unitsPerPack": 3,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1899,
+              "priceVerifiedOn": "2026-12-31",
+              "sourceKey": "catlink-c70-odor-refill"
+            },
+            "unitsPerMonth": 1,
+            "basis": "Optional C70 refill. CATLINK lists 30 days per piece.",
+            "optional": true,
+            "sourceKeys": ["catlink-c70-odor-refill"]
           }
         ]
       }
@@ -1375,7 +1421,7 @@
         {
           "key": "petsafe-pal00-17296",
           "url": "https://www.petsafe.com/p/scoopfree-classic-self-cleaning-litter-box/PAL00-17296/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "petsafe-us-return-warranty",
@@ -1385,20 +1431,15 @@
         {
           "key": "petsafe-fresh-crystal-three-pack",
           "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-3-pack/PAC00-14231/",
-          "checkedOn": "2026-12-18"
-        },
-        {
-          "key": "paw-and-sage-crystal-classic-verified-specs",
-          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
           "value": "rake",
-          "sourceKeys": ["paw-and-sage-crystal-classic-verified-specs"]
+          "sourceKeys": ["petsafe-pal00-17296"]
         },
         "dimensions": null,
         "unitWeightLb": null,
@@ -1410,7 +1451,7 @@
             "claimedDays": 30,
             "catsForClaim": 1
           },
-          "sourceKeys": ["petsafe-fresh-crystal-three-pack", "paw-and-sage-crystal-classic-verified-specs"]
+          "sourceKeys": ["petsafe-fresh-crystal-three-pack", "petsafe-pal00-17296"]
         },
         "suitability": {
           "value": {
@@ -1437,7 +1478,7 @@
             "app": null,
             "wifiGHz": []
           },
-          "sourceKeys": ["paw-and-sage-crystal-classic-verified-specs"]
+          "sourceKeys": ["petsafe-pal00-17296"]
         },
         "safetySensors": {
           "value": [
@@ -1473,10 +1514,15 @@
         }
       },
       "costs": {
-        "msrp": null,
+        "msrp": {
+          "currency": "USD",
+          "cents": 13999,
+          "priceVerifiedOn": "2026-12-31",
+          "sourceKey": "petsafe-pal00-17296"
+        },
         "extendedWarranty": null,
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
           {
             "key": "fresh-crystal-trays",
@@ -1486,13 +1532,13 @@
             "packPrice": {
               "currency": "USD",
               "cents": 7349,
-              "priceVerifiedOn": "2026-12-18",
+              "priceVerifiedOn": "2026-12-31",
               "sourceKey": "petsafe-fresh-crystal-three-pack"
             },
             "unitsPerMonth": 1,
             "basis": "One tray per 30-day month is the one-cat scenario based on PetSafe’s maximum interval. Each tray includes crystal litter. Replace sooner if needed.",
             "optional": false,
-            "sourceKeys": ["petsafe-fresh-crystal-three-pack", "paw-and-sage-crystal-classic-verified-specs"]
+            "sourceKeys": ["petsafe-fresh-crystal-three-pack", "petsafe-pal00-17296"]
           }
         ]
       }
@@ -1536,7 +1582,7 @@
         {
           "key": "petkit-2026-buying-guide",
           "url": "https://www.petkit.com/blogs/blog/2026-petkit-best-automatic-litter-boxes-ultimate-buying-guide",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-31"
         },
         {
           "key": "petkit-us-warranty",
@@ -1544,12 +1590,22 @@
           "checkedOn": "2026-12-18"
         },
         {
-          "key": "paw-and-sage-puramax-2-us-listing",
-          "url": "https://www.pawandsage.com/blog/litter-robot-alternatives",
-          "checkedOn": "2026-12-18"
+          "key": "chewy-petkit-puramax-2",
+          "url": "https://www.chewy.com/petkit-puramax-2-self-cleaning-cat/dp/1459590",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "petkit-puramax-trash-bags",
+          "url": "https://www.petkit.com/products/pura-x-pura-max-trash-bag",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "key": "petkit-n50-odor-eliminator",
+          "url": "https://petkit.com/products/odor-eliminator-n50",
+          "checkedOn": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-31",
       "testingStatus": "research-based",
       "specs": {
         "design": {
@@ -1648,21 +1704,48 @@
         "returns": null
       },
       "costs": {
-        "msrp": null,
+        "msrp": {
+          "currency": "USD",
+          "cents": 49900,
+          "priceVerifiedOn": "2026-12-31",
+          "sourceKey": "chewy-petkit-puramax-2",
+          "basis": "Chewy US List Price. PETKIT’s US PuraMax 2 product URL redirects to Purobot Max 3."
+        },
         "extendedWarranty": null,
         "scenarioCats": 1,
-        "coverage": "partial",
+        "coverage": "complete",
         "monthlyItems": [
+          {
+            "key": "puramax-trash-bags",
+            "kind": "liner",
+            "unit": "each",
+            "unitsPerPack": 100,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 2999,
+              "priceVerifiedOn": "2026-12-31",
+              "sourceKey": "petkit-puramax-trash-bags"
+            },
+            "unitsPerMonth": 2,
+            "basis": "PETKIT gives a maximum 15-day cleaning interval. The model assumes one bag per emptying at that interval in a 30-day month.",
+            "optional": false,
+            "sourceKeys": ["petkit-puramax-trash-bags", "petkit-2026-buying-guide"]
+          },
           {
             "key": "n50-odor-eliminator",
             "kind": "odor-supply",
             "unit": "each",
-            "unitsPerPack": 1,
-            "packPrice": null,
-            "unitsPerMonth": null,
-            "basis": "The manual lists one included N50 2.0 eliminator. Replacement price and cadence are unverified.",
+            "unitsPerPack": 3,
+            "packPrice": {
+              "currency": "USD",
+              "cents": 1999,
+              "priceVerifiedOn": "2026-12-31",
+              "sourceKey": "petkit-n50-odor-eliminator"
+            },
+            "unitsPerMonth": 1,
+            "basis": "The manual lists one included N50 2.0 eliminator. Replacement is optional. PETKIT lists an optimum replacement cycle of 30 days per piece.",
             "optional": true,
-            "sourceKeys": ["petkit-puramax-2-manual"]
+            "sourceKeys": ["petkit-n50-odor-eliminator", "petkit-puramax-2-manual"]
           }
         ]
       }

@@ -7,7 +7,7 @@ export const DEFAULT_MANUAL_BASELINE = Object.freeze({
   hardwareUsd: 20,
   monthlyLitterPerCatUsd: 30,
   monthlyLinersPerCatUsd: 0,
-  assumptionDate: '2026-12-20',
+  assumptionDate: '2026-12-31',
   basis: 'Editable budget estimate for one basic, unlined litter box.',
 });
 

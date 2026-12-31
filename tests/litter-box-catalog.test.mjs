@@ -122,10 +122,10 @@ test('rejects unsupported hands-on claims and incoherent dates, weight ranges an
   rejectsCatalog(data => { data[0].facts.testingStatus = 'hands-on'; }, evidencePath, /dated test evidence/);
   rejectsCatalog(data => {
     data[0].facts.testingStatus = 'hands-on';
-    data[0].facts.testEvidence = { testedOn: '2026-12-19', notesUrl: 'https://example.com/test-record' };
+    data[0].facts.testEvidence = { testedOn: '2027-01-01', notesUrl: 'https://example.com/test-record' };
   }, [...evidencePath, 'testedOn'], /Test is after lastVerified/);
-  rejectsCatalog(data => { data[0].facts.sources[0].checkedOn = '2026-12-19'; }, [0, 'facts', 'sources', 0, 'checkedOn'], /after lastVerified/);
-  rejectsCatalog(data => { data[0].facts.costs.msrp.priceVerifiedOn = '2026-12-19'; }, [0, 'facts', 'costs', 'msrp', 'priceVerifiedOn'], /after the source check/);
+  rejectsCatalog(data => { data[0].facts.sources[0].checkedOn = '2027-01-01'; }, [0, 'facts', 'sources', 0, 'checkedOn'], /after lastVerified/);
+  rejectsCatalog(data => { data[0].facts.costs.msrp.priceVerifiedOn = '2027-01-01'; }, [0, 'facts', 'costs', 'msrp', 'priceVerifiedOn'], /after the source check/);
   rejectsCatalog(data => { data[0].facts.specs.catWeight.value.minAutoCycleLb = 28; }, [0, 'facts', 'specs', 'catWeight', 'value', 'minAutoCycleLb'], /Minimum exceeds/);
   rejectsCatalog(data => {
     Object.assign(data[0].facts.specs.catWeight.value, { minSensorLb: 18, maxSensorLb: 10 });

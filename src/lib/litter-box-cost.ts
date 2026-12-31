@@ -14,5 +14,5 @@ export function formatTcoAmount(value: number | null, isLowerBound = false, sign
 export function tcoCoverageLabel(row: ReturnType<typeof compareTcoInputs>[number]) {
   if (row.isBaseline) return 'Manual benchmark';
   if (row.isLowerBound) return 'Lower bound (partial supplies)';
-  return row.hasCompleteSupplyPricing ? 'Complete documented cost' : 'MSRP unavailable';
+  return row.hasCompleteSupplyPricing ? 'All required supplies included' : 'MSRP unavailable';
 }

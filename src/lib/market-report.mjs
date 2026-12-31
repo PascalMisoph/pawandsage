@@ -3,7 +3,7 @@ import { compareModelsTco, DEFAULT_MANUAL_BASELINE, DEFAULT_TCO_SCENARIO } from 
 /** @typedef {import('../data/products/index.mjs').EditorialLitterBox} EditorialLitterBox */
 /** @typedef {import('./litter-box-tco.mjs').TcoScenario} TcoScenario */
 
-export const MARKET_REPORT_AS_OF = '2026-12-20';
+export const MARKET_REPORT_AS_OF = '2026-12-31';
 export const TESTING_DISCLOSURE = 'Spec, pricing, and policy analysis based on verified manufacturer and retailer data.';
 
 const horizons = [1, 3, 5];

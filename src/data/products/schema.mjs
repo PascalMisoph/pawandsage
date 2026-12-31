@@ -18,6 +18,7 @@ function fact(value) {
 const Price = z.strictObject({
   currency: z.literal('USD'), cents: z.int().nonnegative(),
   priceVerifiedOn: DateOnly, sourceKey: Key,
+  basis: Text.optional(),
 });
 const channelTerms = { scope: Text, terms: Text };
 const RunningItem = z.strictObject({

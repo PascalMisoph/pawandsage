@@ -29,11 +29,11 @@ test('orders statuses before preferences and breaks ties by slug regardless of i
 
 test('sorts by verified prices, household capacities, drawer liters, and documented features', () => {
   const sortBy = sort => slugs(matchLitterBoxes(products, { sort }));
-  assert.deepEqual(sortBy('price').slice(0, 3), ['catlink-scooper-open-x', 'neakasa-m1-plus', 'litter-robot-evo']);
-  assert.deepEqual(sortBy('price').slice(-2), ['petkit-puramax-2', 'petsafe-scoopfree-crystal-classic']);
+  assert.deepEqual(sortBy('price').slice(0, 3), ['petsafe-scoopfree-crystal-classic', 'catlink-scooper-open-x', 'petkit-puramax-2']);
+  assert.deepEqual(sortBy('price').slice(-2), ['litter-robot-4', 'litter-robot-5']);
   assert.deepEqual(sortBy('capacity').slice(0, 3), ['litter-robot-5', 'litter-robot-4', 'litter-robot-evo']);
   assert.deepEqual(sortBy('drawer').slice(0, 4), ['catlink-scooper-open-x', 'neakasa-m1-plus', 'petlibro-luma', 'petkit-puramax-2']);
-  assert.deepEqual(sortBy('features').slice(0, 5), ['litter-robot-4', 'litter-robot-5', 'litter-robot-evo', 'petkit-puramax-2', 'petlibro-luma']);
+  assert.deepEqual(sortBy('features').slice(0, 5), ['catlink-scooper-open-x', 'litter-robot-4', 'litter-robot-5', 'litter-robot-evo', 'petkit-puramax-2']);
 });
 
 test('checks household capacity separately from recognition and one-cat drawer claims', () => {
@@ -54,9 +54,9 @@ test('checks household capacity separately from recognition and one-cat drawer c
 
 test('keeps strict under-$200 presets separate from inclusive custom budgets', () => {
   const criteria = { maxBudgetUsd: 200, budgetMode: 'under' };
-  assert.deepEqual(confirmed(matchLitterBoxes(products, criteria)), ['catlink-scooper-open-x']);
+  assert.deepEqual(confirmed(matchLitterBoxes(products, criteria)), ['catlink-scooper-open-x', 'petsafe-scoopfree-crystal-classic']);
   assert.match(resultFor('catlink-scooper-open-x', criteria).reasons[0], /\$199/);
-  assert.deepEqual(resultFor('petsafe-scoopfree-crystal-classic', criteria).missingFields, ['costs.msrp']);
+  assert.deepEqual(resultFor('petsafe-scoopfree-crystal-classic', criteria).missingFields, []);
 
   const priceFixture = structuredClone(getEditorialLitterBox('catlink-scooper-open-x'));
   for (const [cents, underStatus, atMostStatus] of [
@@ -142,7 +142,7 @@ test('reports exactly the unknown active limits and gives verified failures prec
   assert.equal(result.status, 'uncertain');
   assert.deepEqual(result.missingFields, [
     'specs.suitability.value.maxRecommendedCats', 'specs.catWeight.value.minAutoCycleLb', 'specs.floor',
-    'costs.msrp', 'specs.dimensions.value.widthIn', 'specs.dimensions.value.depthIn',
+    'specs.dimensions.value.widthIn', 'specs.dimensions.value.depthIn',
   ]);
   assert.deepEqual(resultFor(slug, {}).missingFields, []);
   assert.deepEqual(matchLitterBoxes(products, { entry: 'any', litter: 'any', floor: 'any' }), matchLitterBoxes(products, {}));
@@ -158,7 +158,7 @@ test('returns explanations for every model when there are zero confirmed matches
   assert.ok(emptyFit.every(result => result.status === 'excluded' && result.reasons.length));
   const verifyPrice = matchLitterBoxes(products, { maxBudgetUsd: 100 });
   assert.deepEqual(confirmed(verifyPrice), []);
-  assert.equal(verifyPrice.filter(result => result.status === 'uncertain').length, 2);
+  assert.ok(verifyPrice.every(result => result.status === 'excluded' && result.reasons.length));
   assert.deepEqual(matchLitterBoxes([], {}), []);
 });
 
@@ -230,12 +230,11 @@ test('limits missing-spec copy to one quiet note tied to an active pick', () => 
   const slug = 'petsafe-scoopfree-crystal-classic';
   const picks = { cats: 2, heaviestCatLb: 15, maxBudgetUsd: 200, litter: 'silica-crystal' };
   assert.deepEqual(summarizeFit(resultFor(slug, picks), picks), {
-    highlights: ['Uses crystal trays'], note: 'Cat limit not listed by brand', missReason: null,
+    highlights: ['At most $200', 'Uses crystal trays'], note: 'Cat limit not listed by brand', missReason: null,
   });
 
   const notes = [
     [slug, { heaviestCatLb: 15 }, 'Weight limit not listed by brand'],
-    [slug, { maxBudgetUsd: 200 }, 'Price not listed by brand'],
     [slug, { floor: 'hard-floor' }, 'Floor requirements not listed by brand'],
     [slug, { maxWidthIn: 30 }, 'Width not listed by brand'],
     [slug, { maxDepthIn: 30 }, 'Depth not listed by brand'],
@@ -248,9 +247,11 @@ test('limits missing-spec copy to one quiet note tied to an active pick', () => 
 
   const fixture = structuredClone(getEditorialLitterBox('litter-robot-4'));
   fixture.specs.design = null;
+  fixture.costs.msrp = null;
   fixture.specs.catWeight.value.maxRecommendedLb = null;
   for (const [criteria, note] of [
     [{ entry: 'enclosed' }, 'Box style not listed by brand'],
+    [{ maxBudgetUsd: 200 }, 'Price not listed by brand'],
     [{ heaviestCatLb: 15 }, 'Weight limit not listed by brand'],
   ]) {
     const [result] = matchLitterBoxes([fixture], criteria);

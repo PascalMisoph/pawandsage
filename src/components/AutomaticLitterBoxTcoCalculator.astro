@@ -121,7 +121,7 @@ const modelOptions = [...models, baseline];
               <p class="litter-box-note">{baseline.basis} Set <time datetime={baseline.assumptionDate}>{baseline.assumptionDate}</time>.</p>
             ) : (
               <p class="litter-box-note">
-                {model.hardwareSource ? <a href={model.hardwareSource.url}>Verified hardware MSRP</a> : 'Verified hardware MSRP unavailable'}.
+                {model.hardwareSource ? <a href={model.hardwareSource.url}>Verified US list price</a> : 'Verified US list price unavailable'}.
                 Catalog checked <time datetime={model.lastVerified}>{model.lastVerified}</time>.
               </p>
             )}
@@ -175,7 +175,7 @@ const modelOptions = [...models, baseline];
         <thead>
           <tr>
             <th scope="col" class="sticky-model">Model</th>
-            <th scope="col">Verified hardware MSRP</th>
+            <th scope="col">Verified US list price</th>
             <th scope="col">Monthly supplies</th>
             <th scope="col">Projected total</th>
             <th scope="col">Vs. manual box</th>

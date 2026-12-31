@@ -14,17 +14,17 @@ test('describes the catalog sample and computes exact MSRP coverage, statistics 
   assert.equal(report.sampleSize, 8);
   assert.equal(report.asOf, MARKET_REPORT_AS_OF);
   assert.equal(report.currency, 'USD');
-  assert.deepEqual(report.verifiedDateRange, { min: '2026-12-18', max: '2026-12-18' });
+  assert.deepEqual(report.verifiedDateRange, { min: '2026-12-31', max: '2026-12-31' });
   assert.equal(report.testingDisclosure, 'Spec, pricing, and policy analysis based on verified manufacturer and retailer data.');
   assert.equal(report.msrpUsd.sampleSize, 8);
-  assert.equal(report.msrpUsd.knownCount, 6);
-  assert.equal(report.msrpUsd.min, 199);
+  assert.equal(report.msrpUsd.knownCount, 8);
+  assert.equal(report.msrpUsd.min, 139.99);
   assert.equal(report.msrpUsd.max, 799);
-  near(report.msrpUsd.median, (599 + 599.99) / 2);
-  near(report.msrpUsd.mean, (199 + 549.99 + 599 + 599.99 + 699 + 799) / 6);
-  assert.deepEqual(report.msrpUsd.tiers.groups.map(group => group.count), [1, 3, 2]);
-  assert.deepEqual(report.msrpUsd.tiers.groups[1].modelSlugs, ['litter-robot-evo', 'neakasa-m1-plus', 'petlibro-luma']);
-  assert.deepEqual(report.msrpUsd.tiers.unknownModelSlugs, ['petsafe-scoopfree-crystal-classic', 'petkit-puramax-2']);
+  near(report.msrpUsd.median, (549.99 + 599) / 2);
+  near(report.msrpUsd.mean, (139.99 + 199 + 499 + 549.99 + 599 + 599.99 + 699 + 799) / 8);
+  assert.deepEqual(report.msrpUsd.tiers.groups.map(group => group.count), [2, 4, 2]);
+  assert.deepEqual(report.msrpUsd.tiers.groups[1].modelSlugs, ['litter-robot-evo', 'neakasa-m1-plus', 'petlibro-luma', 'petkit-puramax-2']);
+  assert.deepEqual(report.msrpUsd.tiers.unknownModelSlugs, []);
   assert.deepEqual(report.chartSeries.msrp, report.models.map(({ slug, msrpUsd }) => ({ slug, msrpUsd })));
 });
 
@@ -56,7 +56,7 @@ test('uses documented supply compatibility and preserves the unknown generic rep
   assert.deepEqual(wasteCompatibility.groups.map(group => group.modelSlugs), [['neakasa-m1-plus'], ['petsafe-scoopfree-crystal-classic']]);
   assert.equal(wasteCompatibility.unknownModelSlugs.length, 6);
   assert.deepEqual(supplyTypes.map(type => [type.key, type.knownCount]), [
-    ['liner', 6], ['carbon-filter', 4], ['odor-supply', 1], ['crystal-tray', 1],
+    ['liner', 7], ['carbon-filter', 4], ['odor-supply', 2], ['crystal-tray', 1],
   ]);
   assert.deepEqual(supplyTypes.map(type => type.compatibilityKnownCount), [1, 0, 0, 1]);
 });
@@ -70,8 +70,8 @@ test('benchmarks warranties, trial periods and return windows independently', ()
 
 test('computes one-, three-, and five-year ranges and chart values for one and two cats', () => {
   const expected = [
-    [[380, 559, 1219], [1100, 1279, 2059.8], [1820, 1999, 2967]],
-    [[740, 919, 1639], [2180, 2359, 3420.6], [3620, 3799, 5235]],
+    [[380, 433.95, 1244.2], [1100, 1021.87, 2134.6], [1820, 1609.79, 3025]],
+    [[740, 727.91, 1689.4], [2180, 1903.75, 3493.740588235294], [3620, 3079.59, 5422.9076470588225]],
   ];
   for (const [catIndex, { catCount, horizons }] of report.totalCost.entries()) {
     assert.equal(catCount, catIndex + 1);
@@ -83,17 +83,17 @@ test('computes one-, three-, and five-year ranges and chart values for one and t
       const { automaticUsd, baselineUsd, deltaVsBaselineUsd, years } = horizon;
       const [baseline, min, max] = expected[catIndex][index];
       assert.equal(baselineUsd, baseline);
-      assert.equal(automaticUsd.knownCount, 6);
+      assert.equal(automaticUsd.knownCount, 8);
       assert.equal(automaticUsd.sampleSize, 8);
-      assert.equal(automaticUsd.completeCount, 1);
-      assert.equal(automaticUsd.lowerBoundCount, 5);
-      assert.equal(deltaVsBaselineUsd.completeCount, 1);
-      assert.equal(deltaVsBaselineUsd.lowerBoundCount, 5);
+      assert.equal(automaticUsd.completeCount, 8);
+      assert.equal(automaticUsd.lowerBoundCount, 0);
+      assert.equal(deltaVsBaselineUsd.completeCount, 8);
+      assert.equal(deltaVsBaselineUsd.lowerBoundCount, 0);
       near(automaticUsd.min, min);
       near(automaticUsd.max, max);
       const prices = products.map(product => projectTco(getTcoInputs(product), { catCount }, years).totalUsd)
         .filter(total => total !== null).sort((a, b) => a - b);
-      near(automaticUsd.median, (prices[2] + prices[3]) / 2);
+      near(automaticUsd.median, (prices[3] + prices[4]) / 2);
       near(deltaVsBaselineUsd.median, automaticUsd.median - baseline);
       assert.deepEqual(chart.series[0].points[index], { years, totalUsd: baseline, isLowerBound: false });
       for (const model of report.models) {
@@ -101,9 +101,9 @@ test('computes one-, three-, and five-year ranges and chart values for one and t
         const modelProjection = model.tco[catIndex].horizons[index];
         assert.equal(point.totalUsd, modelProjection.totalUsd);
         assert.equal(point.isLowerBound, modelProjection.isLowerBound);
-        assert.equal(modelProjection.isLowerBound, model.msrpUsd !== null && model.slug !== 'litter-robot-4');
-        assert.equal(modelProjection.hasCompleteSupplyPricing, model.slug === 'litter-robot-4');
-        if (model.msrpUsd === null) assert.equal(point.totalUsd, null);
+        assert.equal(modelProjection.isLowerBound, false);
+        assert.equal(modelProjection.hasCompleteSupplyPricing, true);
+        assert.ok(Number.isFinite(point.totalUsd));
       }
     }
   }
@@ -115,12 +115,17 @@ test('computes one-, three-, and five-year ranges and chart values for one and t
 });
 
 test('counts each total as complete only after a positive budget covers its supply gaps', () => {
-  for (const [budget, completeCount, lowerBoundCount] of [[0, 1, 5], [5, 6, 0]]) {
-    const snapshot = buildMarketReport(products, { monthlyLinersPerCatUsd: budget });
+  const fixtures = structuredClone(catalogData);
+  const costs = fixtures[0].facts.costs;
+  costs.coverage = 'partial';
+  costs.monthlyItems.find(item => item.kind === 'liner').unitsPerMonth = null;
+  const sample = createLitterBoxCatalog(fixtures).listEditorialLitterBoxes();
+  for (const [budget, completeCount, lowerBoundCount] of [[0, 7, 1], [5, 8, 0]]) {
+    const snapshot = buildMarketReport(sample, { monthlyLinersPerCatUsd: budget });
     for (const { horizons } of snapshot.totalCost) {
       for (const { automaticUsd, deltaVsBaselineUsd } of horizons) {
         for (const distribution of [automaticUsd, deltaVsBaselineUsd]) {
-          assert.equal(distribution.knownCount, 6);
+          assert.equal(distribution.knownCount, 8);
           assert.equal(distribution.completeCount, completeCount);
           assert.equal(distribution.lowerBoundCount, lowerBoundCount);
         }
@@ -148,7 +153,7 @@ test('retains exact source URLs, dates and fact keys, with no affiliate or unser
     assert.equal(row.lastVerified, product.lastVerified);
     assert.ok(row.knownFieldCount > 0 && row.knownFieldCount <= report.coverageFields.length);
   }
-  assert.deepEqual(report.models.map(row => row.knownFieldCount), [11, 11, 11, 8, 11, 9, 7, 7]);
+  assert.deepEqual(report.models.map(row => row.knownFieldCount), [11, 11, 11, 8, 11, 9, 8, 8]);
   const snapshot = JSON.stringify(report);
   assert.doesNotMatch(snapshot, /clickref=|tag=pawandsage21-20|"offers"|"merchantKey"|"commissionRate"/);
 });
