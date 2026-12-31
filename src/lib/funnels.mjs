@@ -154,7 +154,7 @@ export const MONEY_PAGES = {
     problem: 'Looking for a safe treat?',
     cta: 'Compare lickable treats',
     picks: [
-      { name: 'INABA Churu Variety Pack', href: A('B07W5R3CR6'), note: 'Lickable puree' },
+      { name: 'INABA Churu Variety Pack', href: A('B0B52F4SBT'), note: 'Lickable puree' },
       { name: 'Delectables Squeeze Up 20 CT', href: A('B08XNWX31S'), note: 'Hydrating treat' },
     ],
   },
