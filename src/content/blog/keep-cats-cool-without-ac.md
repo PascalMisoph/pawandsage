@@ -89,7 +89,7 @@ Hydration carries a cat through a hot day, and it is harder to stay hydrated in 
 
 Wet food is about 70% water. You can also offer frozen broth without onion, garlic or added salt. Give your cat a main water source and a backup bowl.
 
-Options to compare: [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20), [PETALPAW fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987), [Pokpet fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574).
+Options to compare: [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20), [PETALPAW fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987), [PetSafe Stainless 360 fountain](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20).
 
 ## Cool the Cat Directly, Gently
 

@@ -65,7 +65,7 @@ You cannot be the only source of exercise, especially for a high-drive young cat
 
 Try simple [DIY cat enrichment games](/blog/indoor-cat-enrichment-ideas#diy) with boxes or hidden treats, and check which activities need supervision.
 
-**What helps:** An automatic toy like the [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) moves a wand in unpredictable patterns on a timer, so your cat gets short bursts of chase through the day rather than one big dump of stimulation. A safety note: never leave string or laser toys running unsupervised.
+**What helps:** The [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) combines a popping feather, a fluttering fabric butterfly and a ball track. ORSDA says the toy runs for 10 to 12 minutes every three hours, then enters standby. Supervise the first sessions and put the toy away if your cat chews the feather or a ribbon. Never leave string or laser toys running unsupervised.
 
 ## Let Them Actually Run
 

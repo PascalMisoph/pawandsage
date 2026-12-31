@@ -80,9 +80,9 @@ This is not a "buy the fanciest one" guide. It is a matching guide.
 ## Quick verdict by situation
 
 - **Best spot has no outlet.** [PETALPAW Wireless Cat Water Fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987).
-- **Several pets empty a small reservoir quickly.** [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574).
+- **Several pets empty a small reservoir quickly.** [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20).
 - **Compact ceramic fountain.** [PetSafe Creekside Ceramic Pet Fountain](https://www.amazon.com/dp/B0883DR83G?tag=pawandsage21-20).
-- **Stainless option with a larger reservoir.** [Veken Stainless Steel Cat Water Fountain](https://www.amazon.com/dp/B0FPFZ7XFJ?tag=pawandsage21-20).
+- **Stainless option with a 108 oz reservoir.** [Veken Stainless Steel Cat Water Fountain](https://www.amazon.com/dp/B0FPFZ7XFJ?tag=pawandsage21-20).
 
 Keep a separate bowl available. If thirst or urination changes suddenly, contact your vet. [Cornell on feline urinary signs](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease).
 
@@ -93,7 +93,7 @@ For Catit, model 12 or 36 replacement filters after the included filter, based o
 | Product | Upfront and recurring costs | 1 year | 3 years | Buying notes |
 |---|---|---:|---:|---|
 | [PETALPAW Wireless Cat Water Fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987) | $49.99 upfront (Amazon Creators API, price checked Dec 4, 2026). Confirm the model-specific filter, replacement interval and pack price. | check current price | check current price | [Cordless for small homes](#best-for-small-homes-a-cordless-stainless-fountain) |
-| [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) | $69.99 upfront (Amazon Creators API, price checked Dec 4, 2026). Confirm the model-specific filter, replacement interval and pack price. | check current price | check current price | [High capacity for multiple cats](#best-for-multiple-cats-a-high-capacity-station) |
+| [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) | $75.99 upfront (Amazon listing, price checked Dec 31, 2026). Uses PetSafe Carbon Filter #3 and Foam Filter #5. Confirm the replacement interval and pack price. | check current price | check current price | [High capacity for multiple cats](#best-for-multiple-cats-a-high-capacity-station) |
 | [PetSafe Creekside Ceramic Pet Fountain](https://www.amazon.com/dp/B0883DR83G?tag=pawandsage21-20) | $59.39 upfront (Amazon Creators API, price checked Dec 4, 2026). [PetSafe](https://www.petsafe.com/shop/parts-and-accessories/fountains-and-feeders/) lists $9.99 per four carbon filters and $6.99 per two foam filters (price checked Dec 4, 2026). | $120.32 | $222.20 | [Ceramic fountain](#best-ceramic-cat-water-fountain) |
 | [Veken Stainless Steel Cat Water Fountain](https://www.amazon.com/dp/B0FPFZ7XFJ?tag=pawandsage21-20) | $27.99 upfront (Amazon Creators API, price checked Dec 4, 2026). Verify pricing for compatible C1 replacement filters. | check current price | check current price | [Stainless steel fountain](#best-stainless-steel-cat-water-fountain) |
 | Already own a Catit Flower Fountain | $44.00 per 12 [Catit filters](https://www.amazon.com/dp/B07FDH8X9D?tag=pawandsage21-20) (Amazon Creators API, price checked Dec 4, 2026) | $44.00 | $132.00 | [Filter replacement](#cat-fountain-filters-replace-on-schedule) |
@@ -153,9 +153,9 @@ If the best drinking spot is a bedroom corner, hallway edge, shaded living-room 
 
 If two cats, a dog, or a hot room drain a small fountain quickly, capacity becomes part of hydration. A bigger station does not replace cleaning or backup bowls, but it can make the main water source more resilient.
 
-**What helps:** The [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) is the stronger match for multi-pet homes, summer water stations, and short travel prep. Its 10L reservoir, stainless basin, motion sensing, cordless placement, and multiple water modes solve a different problem than a small fountain: volume and flexibility.
+**What helps:** The [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) is a match for multi-pet homes. It holds 128 oz, lets pets drink from any side and offers a choice of one to five streams with adjustable flow. PetSafe says to wash the fountain on the top rack of the dishwasher and wash the pump by hand.
 
-**Who should skip it:** You have limited sink space or prefer lifting a smaller reservoir.
+**Who should skip it:** You need a cordless station or prefer lifting a smaller reservoir.
 
 ## Best Beginner Setup: Keep One Bowl Too
 
@@ -191,12 +191,12 @@ Noise and cleaning are the two reasons fountains end up unplugged in a closet, s
 
 **Easy to clean:** count the parts. Fewer parts, a wide opening you can reach with a brush, and a basin that comes apart without tools all mean you will actually clean it. Stainless steel and ceramic drinking surfaces are easier to keep smooth and clean than plastic that scratches over time. Check how often filters need replacing and what they cost, because that is the real running cost.
 
-| | [PETALPAW Wireless](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987) | [Pokpet 10L Cordless](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) |
+| | [PETALPAW Wireless](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987) | [PetSafe Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) |
 |---|---|---|
-| **Power** | Cordless | Cordless |
-| **Drinking surface** | Stainless steel | Stainless steel basin |
-| **Standout feature** | Visible water window, multiple flow modes | 10L reservoir, motion sensing, multiple water modes |
-| **Best for** | Picky drinkers, spots without an outlet | Multiple cats or pets, bigger water stations |
+| **Power** | Cordless | Corded electric |
+| **Drinking surface** | Stainless steel | Stainless steel |
+| **Standout feature** | Visible water window, multiple flow modes | 128 oz capacity, 360-degree access, one to five streams with adjustable flow |
+| **Best for** | Picky drinkers, spots without an outlet | Multiple cats or pets sharing one station |
 
 Hydration is not only a summer issue. For July and August, we compare [cooling mats and other hot-weather gear](/blog/best-cooling-products-for-cats) separately. Heated indoor air is dry in winter, and some cats move less and drink less in the cold months. Keeping water appealing year-round is the point of a good fountain. Placement matters as much as the fountain itself. Our guide on where to put a cat water fountain covers the spots cats actually use, and [how much water a cat should drink](#how-much-water) explains what normal looks like.
 

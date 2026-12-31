@@ -57,7 +57,6 @@ export const MONEY_PAGES = {
     picks: [
       { name: 'Catit LED Flower Fountain', href: A('B0146QXOB0'), note: '3 L, adjustable flow' },
       { name: 'PetSafe Drinkwell Stainless 360', href: A('B002SB91QS'), note: 'Stainless, multi-pet' },
-      { name: 'Pokpet 10L Stainless Cordless Fountain', href: A('B0GZK62Q31'), note: 'Cordless, large capacity' },
     ],
   },
   'best-interactive-cat-toys': {
@@ -67,7 +66,7 @@ export const MONEY_PAGES = {
     picks: [
       { name: 'Go Cat Da Bird Wand Toy', href: A('B001BOVEU4'), note: 'Classic feather wand' },
       { name: 'PetFusion Ambush Electronic Toy', href: A('B07F391BX2'), note: 'Solo play while you work' },
-      { name: 'Cat Dancer Original', href: A('B0006N9I68'), note: 'Budget favorite' },
+      { name: 'Cat Dancer 101 (2-Pack)', href: A('B0CJ4Y5R2R'), note: 'Budget favorite' },
     ],
   },
   'best-puzzle-feeders-cats': {
@@ -116,7 +115,7 @@ export const MONEY_PAGES = {
     cta: 'See the modern cat tree picks',
     picks: [
       { name: 'Catit Vesper Cat Tree, High Base, Walnut', href: A('B00SOTG05S'), note: 'Mid-century style' },
-      { name: 'KULAMOON 41 in Real Wood Cat Tree', href: A('B0FN7DFV33'), note: 'Listed for cats up to 23 lb' },
+      { name: 'FUKUMARU Retro-Modern Cat Tree', href: A('B0CBB38CSR'), note: 'Hammock, cave and condo' },
       { name: 'Hey-brother Wooden Cat Tree', href: A('B0FX3K3K62'), note: '66.9 in, five sisal posts' },
     ],
   },

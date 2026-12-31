@@ -85,7 +85,7 @@ A small fountain in a quiet bedroom can be perfect for one cat. A larger shared 
 
 Once you know where the fountain will go, [compare cat water fountains by size and material](/blog/best-cat-water-fountains-cats-not-drinking-enough).
 
-**What helps:** The [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) is a better match when the water station needs to serve more than one animal or sit away from an outlet. Its large reservoir, stainless basin, motion sensing, and cordless placement make it a practical main station, not the only water source.
+**What helps:** The [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) is useful when several pets share one water station. It holds 128 oz and lets pets drink from any side. Keep a backup bowl available. If the spot has no outlet, use the cordless option above.
 
 ## Where should I put a cat water fountain in winter?
 

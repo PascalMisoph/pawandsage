@@ -74,7 +74,7 @@ The trouble with most toys is that they only work when you are holding them. Sel
 
 Look specifically for toys with an **automatic shut-off** so they pulse on and off through the day rather than running flat in an hour. And a safety note: never leave anything with strings, or a laser, running unsupervised.
 
-**What helps:** The [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) moves a feather wand in unpredictable patterns and can be set to play in intervals for up to two hours, which spreads the stimulation instead of dumping it all at once.
+**What helps:** The [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) combines a popping feather, a fluttering fabric butterfly and a ball track. ORSDA says the toy runs for 10 to 12 minutes every three hours, then enters standby. Supervise the first sessions and put the toy away if your cat chews the feather or a ribbon.
 
 For treat-based movement, start more cautiously. The Door-Frame Cat Treat Dispenser can be a useful short puzzle because it makes your cat paw, investigate, and earn food instead of just staring at a toy. Use it while you are home first, then only leave it out if your cat uses it calmly and the attachment stays secure. If your cat chews strings, feathers, or small parts, this becomes a supervised-only toy.
 
@@ -148,7 +148,7 @@ Set up three layers: a passive outlet such as a window or connected shelves, a f
 
 Skip unsupervised toys that need monitoring, noisy equipment, and gadgets that add clutter without changing the cat’s routine.
 
-Options to compare: [PETALPAW fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987), [Pokpet fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20).
+Options to compare: [PETALPAW fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987), [PetSafe Stainless 360 fountain](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20).
 
 <h2 id="work-from-home">Working from home with a cat</h2>
 

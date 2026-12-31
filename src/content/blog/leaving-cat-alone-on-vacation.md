@@ -89,7 +89,7 @@ The best approach pairs reliable equipment with in-person visits at least every 
 
 For a short trip or a multi-pet home, capacity and placement matter as much as the fountain itself. A small fountain in the wrong corner can still go unused, and a single water source is never enough if you are away.
 
-**What helps:** The [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) is useful when your main problem is a larger shared water station. A 10L capacity, stainless basin, motion sensing, Type-C charging, and cordless placement make it easier to keep the station somewhere useful instead of wherever the nearest outlet happens to be. It does not replace a sitter or a backup bowl, but it can make the primary water station more resilient for a weekend or hot spell.
+**What helps:** The [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) is useful when several pets share one water station. It holds 128 oz and lets pets drink from any side. You still need a sitter and a backup bowl.
 
 Ask the sitter to check the water station at every visit: confirm the water level, rinse anything slimy, verify the fountain is still running, and refresh the backup bowls. The safest travel setup is not "one big gadget." It is a main water station plus redundancy plus human eyes.
 

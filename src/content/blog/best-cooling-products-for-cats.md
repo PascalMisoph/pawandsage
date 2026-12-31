@@ -48,7 +48,7 @@ There is a lot of summer pet gear out there, and not all of it earns its place. 
 - **Cat likes an elevated resting spot.** [Feandrea Elevated Cat Hammock Bed](https://amazon.com/dp/B0CZ9GP89V?tag=pawandsage21-20).
 - **Cat already seeks running water near an outlet.** [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20).
 - **Water station has no outlet.** [PETALPAW Wireless Cat Water Fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987).
-- **Several pets drain a smaller fountain.** [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574).
+- **Several pets drain a smaller fountain.** [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20).
 - **Shaded room needs air movement.** [Grinsvalley USB Pet Crate Fan](https://www.amazon.com/dp/B0GPWL967Z?tag=pawandsage21-20).
 
 Start with fresh water and access to a cool room. [ASPCA hot-weather guidance](https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips).
@@ -61,7 +61,7 @@ For Catit, model 12 or 36 replacement filters after the included filter, based o
 |---|---|---:|---:|
 | [Catit Flower Fountain](https://amazon.com/dp/B0146QXOB0?tag=pawandsage21-20) | $32.99 + $44.00 per 12 [Catit filters](https://www.amazon.com/dp/B07FDH8X9D?tag=pawandsage21-20) (Amazon Creators API, price checked Dec 4, 2026) | $76.99 | $164.99 |
 | [PETALPAW Wireless Cat Water Fountain](https://www.amazon.com/dp/B0GZ7F93XM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.I9OHHSB9H5MR&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.I9OHHSB9H5MR_1782828563987) | $49.99 upfront (Amazon Creators API, price checked Dec 4, 2026). Confirm the model-specific filter, replacement interval and pack price. | check current price | check current price |
-| [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) | $69.99 upfront (Amazon Creators API, price checked Dec 4, 2026). Confirm the model-specific filter, replacement interval and pack price. | check current price | check current price |
+| [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) | $75.99 upfront (Amazon listing, price checked Dec 31, 2026). Uses PetSafe Carbon Filter #3 and Foam Filter #5. Confirm the replacement interval and pack price. | check current price | check current price |
 
 ## Cool Surfaces
 
@@ -117,7 +117,7 @@ The best water spot is not always the spot beside a socket. Many cats drink more
 
 If you refill bowls constantly, travel for weekends, or have more than one animal drinking from the same station, capacity becomes part of cooling. A tiny fountain can be fine for one cat, but a larger station reduces how often the water drops low during hot days.
 
-**The pick:** The [Pokpet 10L Stainless Cordless Fountain](https://www.amazon.com/dp/B0GZK62Q31?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28ARQ0VAF4FYU&linkCode=tr1&tag=pawandsage21-20&linkId=amzn1.campaign.28ARQ0VAF4FYU_1782828401574) is the higher-capacity option for multi-pet households, summer hydration stations, and short travel prep. The useful features are the 10L reservoir, stainless basin, cordless placement, motion sensing, and multiple water modes. Still keep a backup bowl out; redundancy matters more than any single product.
+**The pick:** The [PetSafe Drinkwell Stainless 360](https://www.amazon.com/dp/B002SB91QS?tag=pawandsage21-20) is the higher-capacity option for multi-pet households. It holds 128 oz, lets pets drink from any side and offers a choice of one to five streams with adjustable flow. Still keep a backup bowl out.
 
 **Who should skip it:** A large reservoir is awkward to clean in your sink.
 
