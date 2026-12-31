@@ -25,35 +25,39 @@ const example = [1, 3, 5].map(years => {
 
 <p>The example uses US list prices and assumes constant usage and prices, one purchase of each box, and no paid add-ons. It spreads refill pack prices across units used. Taxes, shipping, electricity, starter supplies and replacement boxes are excluded.</p>
 
-<table>
-  <caption id="litter-box-example-inputs">Example inputs in USD</caption>
-  <thead><tr><th scope="col">Input</th><th scope="col">Default</th><th scope="col">Basis and date</th></tr></thead>
-  <tbody>
-    {fields.map(field => (
-      <tr>
-        <th scope="row">{field.label}</th>
-        <td>{'value' in field ? usd.format(field.value) : 'Blank'}</td>
-        <td><a href={field.source}>{field.basis}</a>. Checked Dec 5, 2026.</td>
-      </tr>
-    ))}
-  </tbody>
-</table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
+  <table>
+    <caption id="litter-box-example-inputs">Example inputs in USD</caption>
+    <thead><tr><th scope="col">Input</th><th scope="col">Default</th><th scope="col">Basis and date</th></tr></thead>
+    <tbody>
+      {fields.map(field => (
+        <tr>
+          <th scope="row">{field.label}</th>
+          <td>{'value' in field ? usd.format(field.value) : 'Blank'}</td>
+          <td><a href={field.source}>{field.basis}</a>. Checked Dec 5, 2026.</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
 
-<table>
-  <caption>Example costs with the inputs above</caption>
-  <thead><tr><th scope="col">Years</th><th scope="col">Automatic box</th><th scope="col">Regular box</th><th scope="col">Difference</th><th scope="col">Sources and date</th></tr></thead>
-  <tbody>
-    {example.map(({ years, automatic, regular, difference }) => (
-      <tr>
-        <th scope="row">{years}</th>
-        <td>{usd.format(automatic)}</td>
-        <td>{usd.format(regular)}</td>
-        <td>{usd.format(difference)}</td>
-        <td><a href="#litter-box-example-inputs">Source prices above</a>. Checked Dec 5, 2026.</td>
-      </tr>
-    ))}
-  </tbody>
-</table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
+  <table>
+    <caption>Example costs with the inputs above</caption>
+    <thead><tr><th scope="col">Years</th><th scope="col">Automatic box</th><th scope="col">Regular box</th><th scope="col">Difference</th><th scope="col">Sources and date</th></tr></thead>
+    <tbody>
+      {example.map(({ years, automatic, regular, difference }) => (
+        <tr>
+          <th scope="row">{years}</th>
+          <td>{usd.format(automatic)}</td>
+          <td>{usd.format(regular)}</td>
+          <td>{usd.format(difference)}</td>
+          <td><a href="#litter-box-example-inputs">Source prices above</a>. Checked Dec 5, 2026.</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
 
 <p>
   The Litter-Robot 4 annual running cost in this example is <strong>{usd.format(monthly * 12)}</strong> for bags, filters and litter. Use your actual monthly consumption to estimate your household’s cost.
