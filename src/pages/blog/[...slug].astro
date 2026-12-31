@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import { getBlogPosts } from '../../lib/posts';
 import BlogPostLayout from '../../layouts/BlogPostLayout.astro';
-import { clusterConfigBySlug } from '../../lib/clusters';
+import { clusterConfigBySlug, clusterPicksBySlug } from '../../lib/clusters';
 import { buildAmazonHref, legacyItemListHref } from '../../lib/affiliate-links.mjs';
 import { canLink, relatedPathsFor, tierOf } from '../../lib/link-tiers.mjs';
 
@@ -15,7 +15,8 @@ export async function getStaticPaths() {
     const path = `/blog/${post.id}`;
     const tier = tierOf(path);
     const cluster = clusterConfigBySlug[post.data.category];
-    const orderedClusterPosts = cluster.orderedPosts
+    const clusterPicks = clusterPicksBySlug[post.id];
+    const orderedClusterPosts = (clusterPicks ?? cluster.orderedPosts)
       .map((slug) => postMap.get(slug))
       .filter((candidate) => candidate && canLink(path, `/blog/${candidate.id}`));
     const currentIndex = orderedClusterPosts.findIndex((candidate) => candidate?.id === post.id);

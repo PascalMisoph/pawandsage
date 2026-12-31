@@ -327,6 +327,12 @@ const PAGE_GROUP = {
   'feliway-vs-comfort-zone': 'care', 'churu-vs-delectables': 'care', 'cat-nail-clippers-vs-grinder': 'care', 'tuft-and-paw-review': 'care',
 };
 
+// These articles link the same guides from "Read next" and the topic box, so they skip the block.
+const WITHOUT_RELATED_BLOCK = new Set([
+  'best-automatic-litter-box', 'best-automatic-litter-box-multiple-cats', 'litter-robot-alternatives',
+  'litter-robot-4-vs-5-vs-evo', 'litter-robot-4-vs-petlibro-luma', 'litter-robot-vs-neakasa-m1',
+]);
+
 const RELATED_TITLES = { safety: 'More cat safety checks' };
 PAGE_GROUP['can-cats-eat-scrambled-eggs'] = 'safety';
 
@@ -341,7 +347,7 @@ export function funnelFor(slug) {
   const group = PAGE_GROUP[slug];
   if (group) {
     const own = MONEY_PAGES[slug];
-    return { kind: 'money', target: slug, money: own ?? null, related: relatedFor(group, slug), relatedTitle: RELATED_TITLES[group] };
+    return { kind: 'money', target: slug, money: own ?? null, related: WITHOUT_RELATED_BLOCK.has(slug) ? [] : relatedFor(group, slug), relatedTitle: RELATED_TITLES[group] };
   }
   return null;
 }

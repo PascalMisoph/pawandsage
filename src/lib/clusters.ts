@@ -220,3 +220,16 @@ export const clusterConfigs: ClusterConfig[] = [
 export const clusterConfigBySlug = Object.fromEntries(
   clusterConfigs.map((cluster) => [cluster.slug, cluster]),
 ) as Record<ClusterSlug, ClusterConfig>;
+
+/**
+ * Hand-picked topic links for articles that already have "Read next" picks and in-text links.
+ * They replace the full cluster list, the previous/next links and the "Related comparisons" block.
+ */
+export const clusterPicksBySlug: Record<string, string[]> = {
+  'best-automatic-litter-box-multiple-cats': ['litter-robot-4-vs-5-vs-evo', 'best-litter-for-litter-robot'],
+  'litter-robot-alternatives': ['litter-robot-4-vs-petlibro-luma', 'litter-robot-4-review'],
+  'litter-robot-4-vs-5-vs-evo': ['litter-robot-4-review', 'best-litter-for-litter-robot'],
+  'litter-robot-4-vs-petlibro-luma': ['litter-robot-alternatives', 'best-automatic-litter-box-multiple-cats'],
+  'litter-robot-vs-neakasa-m1': ['litter-robot-4-vs-petlibro-luma', 'litter-robot-4-review'],
+  'litter-robot-4-review': ['litter-robot-4-vs-petlibro-luma', 'best-litter-for-litter-robot'],
+};

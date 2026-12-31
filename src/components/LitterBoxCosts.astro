@@ -1,0 +1,90 @@
+---
+/**
+ * Running-cost table for automatic litter boxes. Inputs come from the product catalog and the
+ * math from litter-box-tco.mjs, so totals match /tools/automatic-litter-box-cost-calculator.
+ * A supply without a known price or usage is named and the total is shown as a minimum.
+ *
+ * `prices` supplies a dated maker list price that the catalog does not hold yet.
+ */
+import { getEditorialLitterBox, litterBoxLabel } from '../data/products/index.mjs';
+import { usd } from '../lib/litter-box-cost';
+import { DEFAULT_MANUAL_BASELINE, getTcoInputs, projectTco } from '../lib/litter-box-tco.mjs';
+
+interface Props {
+  slugs: string[];
+  /** Household size. Supplies scale with it, the device does not. */
+  cats?: number;
+  prices?: Record<string, { usd: number; url: string; checkedOn: string }>;
+}
+
+const { slugs, cats = 1, prices = {} } = Astro.props;
+const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const date = (value: string) => dateFormat.format(new Date(value));
+const kinds = {
+  liner: 'liners or bags', 'carbon-filter': 'carbon filters', litter: 'litter', 'crystal-tray': 'crystal trays',
+  'odor-supply': 'odor supplies', subscription: 'subscription',
+};
+const units = { each: '', lb: ' lb', month: ' months' };
+const household = cats === 1 ? 'one cat' : `${cats} cats that each use supplies like a single cat`;
+const number = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+
+const models = slugs.map(slug => {
+  const box = getEditorialLitterBox(slug);
+  if (!box) throw new Error(`LitterBoxCosts: ${slug} is not in the product catalog.`);
+  const price = box.costs.msrp ? undefined : prices[slug];
+  const inputs = { ...getTcoInputs(box), ...(price && { hardwareUsd: price.usd, verifiedHardware: true }) };
+  const [year1, year3] = [1, 3].map(years => projectTco(inputs, { years, catCount: cats }));
+  const sourcesByKey = new Map(box.sources.map(source => [source.key, source]));
+  const required = inputs.monthlyItems.filter(item => !item.optional);
+  const priced = required.filter(item => item.monthlyUsd !== null).map(item =>
+    `${kinds[item.kind]} ${usd.format(item.monthlyUsd!)} (${usd.format(item.packUsd!)} ÷ ${item.unitsPerPack}${units[item.unit]} × ${number.format(item.unitsPerMonth!)})`);
+  if (year1.assumptions.litterBasis === 'budget') priced.push(`litter ${usd.format(DEFAULT_MANUAL_BASELINE.monthlyLitterPerCatUsd)} (our assumption)`);
+  const missing = required.filter(item => item.monthlyUsd === null).map(item => item.packUsd === null
+    ? `${kinds[item.kind]} (refill price)`
+    : `${kinds[item.kind]} (${usd.format(item.packUsd)} per ${item.unitsPerPack}, monthly use not published)`);
+  // Every loose-litter box needs drawer bags. Name them when the catalog has no entry.
+  if (!required.some(item => item.kind === 'liner' || item.kind === 'crystal-tray')) missing.push('waste bags (price and monthly use not confirmed)');
+  const total = ({ totalUsd, isLowerBound }: typeof year1) =>
+    totalUsd === null ? 'Not published' : `${isLowerBound ? 'At least ' : ''}${usd.format(totalUsd)}`;
+  const sourceKeys = new Set([inputs.hardwareSourceKey, ...required.map(item => item.priceSourceKey)]);
+  return {
+    name: litterBoxLabel(box),
+    device: inputs.hardwareUsd === null ? 'Not published' : usd.format(inputs.hardwareUsd),
+    priced: priced.join(' + ') + (cats > 1 ? `, times ${cats} cats` : ''),
+    monthly: usd.format(year1.monthlyTotalUsd),
+    missing: missing.join('; ') || 'None',
+    totals: [total(year1), total(year3)],
+    sources: [
+      ...[...sourceKeys].map(key => key && sourcesByKey.get(key)).filter(source => !!source)
+        .map(({ key, url, checkedOn }) => ({ label: key.replaceAll('-', ' '), url, checkedOn })),
+      ...(price ? [{ label: 'list price', url: price.url, checkedOn: price.checkedOn }] : []),
+    ],
+  };
+});
+---
+
+<p><strong>Total = device price + 12 × years × monthly supplies.</strong> Monthly supplies = pack price ÷ units in the pack × units used per month, added up for each supply. The table assumes {household}, constant prices and maker list prices. Tax, shipping, electricity, starter supplies and optional plans are excluded.</p>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
+  <table>
+    <thead><tr>
+      <th scope="col">Model</th><th scope="col">Device price</th><th scope="col">Monthly supplies, {cats === 1 ? 'one cat' : `${cats} cats`}</th>
+      <th scope="col">Not in the total</th><th scope="col">1 year</th><th scope="col">3 years</th>
+    </tr></thead>
+    <tbody>{models.map(model => (
+      <tr>
+        <th scope="row">{model.name}</th>
+        <td>{model.device}</td>
+        <td><strong>{model.monthly}</strong>: {model.priced}</td>
+        <td>{model.missing}</td>
+        {model.totals.map(total => <td>{total}</td>)}
+      </tr>
+    ))}</tbody>
+  </table>
+</div>
+<p><small>
+  “At least” marks a total that leaves out the supplies in the fourth column, so do not rank it against a complete total. Price sources:
+  {models.filter(({ sources }) => sources.length).map(({ name, sources }, index) => (
+    <>{index > 0 && '; '}{name}: {sources.map(({ label, url, checkedOn }, i) => <>{i > 0 && ', '}<a href={url}>{label}</a> ({date(checkedOn)})</>)}</>
+  ))}.
+</small></p>

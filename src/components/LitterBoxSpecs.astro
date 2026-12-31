@@ -1,0 +1,154 @@
+---
+/**
+ * Spec table for automatic litter boxes, read from src/data/products/automatic-litter-boxes.json.
+ * A value the catalog lacks renders as "Not published", never as 0 or a guess.
+ *
+ * `prices` supplies a dated maker list price that the catalog does not hold yet.
+ */
+import { getEditorialLitterBox, litterBoxLabel, type EditorialLitterBox } from '../data/products/index.mjs';
+import { usd } from '../lib/litter-box-cost';
+
+const NOT_PUBLISHED = 'Not published';
+const designs = { 'open-top': 'Open top', 'enclosed-globe': 'Enclosed globe', 'enclosed-drum': 'Enclosed drum', rake: 'Rake' };
+type Fact = { sourceKeys: readonly string[] } | null;
+interface Field {
+  label: string;
+  fact: (box: EditorialLitterBox) => Fact;
+  text: (box: EditorialLitterBox) => string | null | undefined | false;
+}
+const inches = (value: number | null | undefined) => value == null ? null : `${value} in`;
+
+const fieldDefinitions = {
+  design: { label: 'Design', fact: b => b.specs.design, text: b => b.specs.design && designs[b.specs.design.value] },
+  cats: {
+    label: 'Rated number of cats',
+    fact: b => b.specs.suitability,
+    text: b => {
+      const value = b.specs.suitability?.value;
+      if (value?.maxRecommendedCats) return `Up to ${value.maxRecommendedCats}`;
+      return value?.maxRecognizedCats && `${NOT_PUBLISHED} (camera recognizes up to ${value.maxRecognizedCats})`;
+    },
+  },
+  weight: {
+    label: 'Cat weight',
+    fact: b => b.specs.catWeight,
+    text: b => {
+      const value = b.specs.catWeight?.value;
+      if (!value?.maxRecommendedLb) return null;
+      const max = `${value.restrictions?.includes('approximately') ? 'about ' : ''}${value.maxRecommendedLb} lb`;
+      return value.minAutoCycleLb
+        ? `${value.minAutoCycleLb} to ${max}`
+        : `Up to ${max}. ${value.restrictions}`;
+    },
+  },
+  age: {
+    label: 'Minimum age for automatic cycles',
+    fact: b => b.specs.catWeight,
+    text: b => b.specs.catWeight?.value.minAutoCycleAgeMonths && `${b.specs.catWeight.value.minAutoCycleAgeMonths} months`,
+  },
+  entryWidth: { label: 'Entry width', fact: b => b.specs.entry, text: b => inches(b.specs.entry?.value.widthIn) },
+  step: {
+    label: 'Height to climb',
+    fact: b => b.specs.entry,
+    // Whisker publishes an opening height plus a step; drum and open-top makers publish an entry height.
+    text: b => inches(b.specs.entry?.value.stepIn ?? (b.specs.entry?.value.widthIn == null ? b.specs.entry?.value.heightIn : null)),
+  },
+  interior: { label: 'Interior height', fact: b => b.specs.entry, text: b => inches(b.specs.entry?.value.innerGlobeHeightIn) },
+  dimensions: {
+    label: 'Outside size (W × D × H)',
+    fact: b => b.specs.dimensions,
+    text: b => b.specs.dimensions && `${b.specs.dimensions.value.widthIn} × ${b.specs.dimensions.value.depthIn} × ${b.specs.dimensions.value.heightIn} in`,
+  },
+  unitWeight: { label: 'Empty weight', fact: b => b.specs.unitWeightLb, text: b => b.specs.unitWeightLb && `${b.specs.unitWeightLb.value} lb` },
+  drawer: {
+    label: 'Waste capacity (maker claim)',
+    fact: b => b.specs.wasteDrawer,
+    text: box => {
+      const value = box.specs.wasteDrawer?.value;
+      if (!value) return null;
+      // Whisker publishes typical days, the other makers a maximum.
+      const days = value.claimedDays && `${box.brand === 'Whisker' ? 'about' : 'up to'} ${value.claimedDays} days with ${value.catsForClaim} ${value.catsForClaim === 1 ? 'cat' : 'cats'}`;
+      return [value.liters && `${value.liters} L`, days].filter(Boolean).join(', ');
+    },
+  },
+  noise: { label: 'Noise', fact: b => b.specs.noise, text: b => b.specs.noise && `Up to ${b.specs.noise.value.db} dB (method not stated)` },
+  floor: { label: 'Floor', fact: b => b.specs.floor, text: b => b.specs.floor?.value.notes },
+  litter: { label: 'Litter', fact: b => b.specs.compatibleLitter, text: b => b.specs.compatibleLitter?.value.join('; ') },
+  sensors: { label: 'Safety sensors', fact: b => b.specs.safetySensors, text: b => b.specs.safetySensors?.value.join('; ') },
+  wifi: { label: 'Wi-Fi', fact: b => b.specs.connectivity, text: b => b.specs.connectivity?.value.wifiGHz.length ? `${b.specs.connectivity.value.wifiGHz.join(' and ')} GHz` : b.specs.connectivity && 'No app' },
+  warranty: { label: 'Standard warranty', fact: b => b.policies.warranty, text: b => b.policies.warranty && `${b.policies.warranty.value.months} months` },
+  returns: { label: 'Return window, bought direct', fact: b => b.policies.returns, text: b => b.policies.returns && `${b.policies.returns.value.days} days` },
+  price: {
+    label: 'Maker list price',
+    fact: b => b.costs.msrp && { sourceKeys: [b.costs.msrp.sourceKey] },
+    text: b => b.costs.msrp && usd.format(b.costs.msrp.cents / 100),
+  },
+} satisfies Record<string, Field>;
+
+interface Props {
+  slugs: string[];
+  fields: (keyof typeof fieldDefinitions)[];
+  /** Put models in rows (many models, few specs) instead of columns. */
+  modelsInRows?: boolean;
+  prices?: Record<string, { usd: number; url: string; checkedOn: string }>;
+}
+
+const { slugs, fields, modelsInRows = false, prices = {} } = Astro.props;
+const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const date = (value: string) => dateFormat.format(new Date(value));
+
+const boxes = slugs.map(slug => {
+  const box = getEditorialLitterBox(slug);
+  if (!box) throw new Error(`LitterBoxSpecs: ${slug} is not in the product catalog.`);
+  return box;
+});
+const rows = fields.map(key => {
+  const field: Field = fieldDefinitions[key];
+  return {
+    label: field.label,
+    cells: boxes.map(box => {
+      const price = key === 'price' && !box.costs.msrp && prices[box.slug];
+      return (price && usd.format(price.usd)) || field.text(box) || NOT_PUBLISHED;
+    }),
+  };
+});
+const sources = boxes.map(box => {
+  const keys = new Set(fields.flatMap(key => fieldDefinitions[key].fact(box)?.sourceKeys ?? []));
+  const price = fields.includes('price') && !box.costs.msrp ? prices[box.slug] : undefined;
+  return {
+    name: litterBoxLabel(box),
+    links: [
+      // Cite makers only. Our own pages are not a source for a spec.
+      ...box.sources.filter(({ key, url }) => keys.has(key) && !new URL(url).hostname.endsWith('pawandsage.com'))
+        .map(({ key, url, checkedOn }) => ({ label: key.replaceAll('-', ' '), url, checkedOn })),
+      ...(price ? [{ label: 'list price', url: price.url, checkedOn: price.checkedOn }] : []),
+    ],
+  };
+});
+---
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
+  <table>
+    {modelsInRows ? (
+      <>
+        <thead><tr><th scope="col">Model</th>{rows.map(({ label }) => <th scope="col">{label}</th>)}</tr></thead>
+        <tbody>{boxes.map((box, index) => (
+          <tr><th scope="row">{litterBoxLabel(box)}</th>{rows.map(({ cells }) => <td>{cells[index]}</td>)}</tr>
+        ))}</tbody>
+      </>
+    ) : (
+      <>
+        <thead><tr><th scope="col">Spec</th>{boxes.map(box => <th scope="col">{litterBoxLabel(box)}</th>)}</tr></thead>
+        <tbody>{rows.map(({ label, cells }) => (
+          <tr><th scope="row">{label}</th>{cells.map(cell => <td>{cell}</td>)}</tr>
+        ))}</tbody>
+      </>
+    )}
+  </table>
+</div>
+<p><small>
+  “Not published” means the maker pages we checked do not state the figure. Sources:
+  {sources.map(({ name, links }, index) => (
+    <>{index > 0 && '; '}{name}: {links.map(({ label, url, checkedOn }, i) => <>{i > 0 && ', '}<a href={url}>{label}</a> ({date(checkedOn)})</>)}</>
+  ))}.
+</small></p>

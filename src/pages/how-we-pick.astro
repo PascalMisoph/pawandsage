@@ -1,7 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { listEditorialLitterBoxes } from '../data/products/index.mjs';
 import { buildPageSchema } from '../lib/schema';
+
+const databaseCount = listEditorialLitterBoxes().length;
+const ownerReportModels = 'Litter-Robot 4, Neakasa M1 Plus, PETKIT PuraMax 2 and PetSafe ScoopFree SmartSpin';
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -41,24 +45,42 @@ const schema = buildPageSchema({
   <section class="content-section">
     <div class="container-narrow prose">
       <p class="lede">
-        Paw &amp; Sage is a data-driven guide for cat choices. We compare verified manufacturer specifications, compatibility and policies, calculate running costs, and draw on published veterinary guidance and structured public owner reports.
+        We compare manufacturer specifications, compatibility and policies, and we draw on published veterinary guidance. Automatic litter boxes are the only category that also has a product database, running-cost math and summaries of public owner reports today.
       </p>
+
+      <h2 id="coverage">What each category has today</h2>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table">
+        <table>
+          <thead>
+            <tr><th scope="col">Method</th><th scope="col">Automatic litter boxes</th><th scope="col">All other categories</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Manufacturer spec and label comparison</th><td>Yes</td><td>Yes</td></tr>
+            <tr><th scope="row">Veterinary or other authoritative sources</th><td>Where relevant</td><td>Where relevant</td></tr>
+            <tr><th scope="row">Price checks</th><td>Yes, dated</td><td>In some guides</td></tr>
+            <tr><th scope="row">Product database with a source and check date for each fact</th><td>Yes, {databaseCount} models</td><td>Not yet</td></tr>
+            <tr><th scope="row">Running-cost calculator</th><td>Yes</td><td>Not yet</td></tr>
+            <tr><th scope="row">Structured summaries of public owner reports</th><td>Yes, for {ownerReportModels}</td><td>Not yet</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We plan to extend the database and owner-report summaries one category at a time. Until a category has them, its guides rest on specifications, labels, published guidance and price checks.</p>
 
       <h2 id="data-standard">What counts as a fact</h2>
       <ul>
         <li><strong>Manufacturer documentation.</strong> Product pages, manuals, official stores, warranty terms and return policies are the primary sources for product specifications.</li>
         <li><strong>Independent guidance.</strong> We cite sources such as the ASPCA, Cornell Feline Health Center, AAFP/ISFM guidelines, CPSC and FDA recalls, and official airline rules where relevant.</li>
-        <li><strong>Brand claims.</strong> We quote and label claims such as “99% dust-free” and identify who made them. The product catalog records the source and check date for each documented fact.</li>
+        <li><strong>Brand claims.</strong> We quote and label claims such as “99% dust-free” and identify who made them. The automatic litter box database records the source and check date for each documented fact.</li>
       </ul>
 
       <h2>How we compare</h2>
       <p>We use consistent units such as inches, pounds, liters and cost per month. If the manufacturer gives no value, we show “not published.”</p>
 
       <h2>How we calculate costs</h2>
-      <p>The <a href="/tools/automatic-litter-box-cost-calculator">automatic litter box cost calculator</a> shows the formula, inputs and price verification dates. You can substitute your own costs for liners, filters and other supplies. We do not hard-code Amazon prices.</p>
+      <p>We do this for automatic litter boxes only. The <a href="/tools/automatic-litter-box-cost-calculator">automatic litter box cost calculator</a> shows the formula, inputs and price verification dates. You can substitute your own costs for liners, filters and other supplies. We do not hard-code Amazon prices.</p>
 
       <h2>How we summarize owner reports</h2>
-      <p>We group public owner reports into problem categories and state the source, timeframe and sample size. These summaries describe what owners reported and cannot establish how often a problem occurs.</p>
+      <p>So far we have done this for the automatic litter box models named above. We group public owner reports by what owners praised and what went wrong, and state the source, timeframe and sample size. These summaries describe what owners reported and cannot establish how often a problem occurs.</p>
 
       <h2>What we don’t do</h2>
       <p>We award no stars and invent no scores. When we cite an independent product test or journal study, we link to the original publisher.</p>
