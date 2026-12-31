@@ -79,7 +79,11 @@ export const litterBoxFactsSchema = z.strictObject({
   }),
 });
 
-const Catalog = z.array(z.strictObject({ facts: litterBoxFactsSchema, offers: z.array(offerSchema) })).min(1);
+const Catalog = z.array(z.strictObject({
+  facts: litterBoxFactsSchema,
+  offers: z.array(offerSchema),
+  unavailableLabel: Text.optional(),
+})).min(1);
 const supportedPromoKeys = new Set(TUFT_AND_PAW_PROMO.offers.map(({ key }) => key));
 
 /** @typedef {(path: (string | number)[], message: string) => void} Issue */

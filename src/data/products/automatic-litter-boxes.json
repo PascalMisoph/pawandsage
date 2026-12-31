@@ -1189,17 +1189,9 @@
           "canonicalUrl": "https://petlibro.com/products/luma-smart-litter-box?variant=44650694017071",
           "sku": "PL-LB001-01W"
         }
-      },
-      {
-        "key": "petlibro-luma-amazon-us",
-        "merchantKey": "amazon",
-        "market": "US",
-        "target": {
-          "kind": "asin",
-          "asin": "B0G599SG3B"
-        }
       }
-    ]
+    ],
+    "unavailableLabel": "Currently unavailable on Amazon US (checked Dec 31, 2026)"
   },
   {
     "facts": {

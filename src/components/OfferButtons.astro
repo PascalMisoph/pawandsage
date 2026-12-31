@@ -1,6 +1,6 @@
 ---
 import type { z } from 'zod';
-import { getEditorialLitterBox, litterBoxLabel, resolveLitterBoxOffers } from '../data/products/index.mjs';
+import { getEditorialLitterBox, getLitterBoxUnavailableLabel, litterBoxLabel, resolveLitterBoxOffers } from '../data/products/index.mjs';
 import { AFFILIATE_DISCLOSURE } from '../lib/affiliate-disclosure.mjs';
 import { affiliateAnchorProps, resolveOffers, type offerSchema } from '../lib/affiliate-links.mjs';
 
@@ -31,6 +31,7 @@ if (props.offers !== undefined) {
   productLabel = litterBoxLabel(facts);
   eligibleLinks = resolveLitterBoxOffers(facts.slug, context);
 }
+const catalogUnavailableLabel = productKey ? getLitterBoxUnavailableLabel(productKey) : undefined;
 const links = eligibleLinks.slice(0, limit).map(link => {
   const attrs = affiliateAnchorProps(link);
   if (includeClickref && link.network === 'awin') {
@@ -52,7 +53,9 @@ const links = eligibleLinks.slice(0, limit).map(link => {
     </div>
   </div>
 ) : (
-  <span data-affiliate-gap={productKey ?? productLabel}>{unavailableLabel ?? productLabel}</span>
+  <span data-affiliate-gap={productKey ?? productLabel} data-offer-unavailable={catalogUnavailableLabel ? '' : undefined}>
+    {catalogUnavailableLabel ?? unavailableLabel ?? productLabel}
+  </span>
 )}
 
 <style>

@@ -47,7 +47,8 @@ export function createLitterBoxCatalog(data, registry = merchants) {
     listEditorialLitterBoxes: () => editorial,
     getEditorialLitterBox,
     resolveLitterBoxOffers,
+    getLitterBoxUnavailableLabel: (slug) => productsBySlug.get(slug)?.unavailableLabel,
   };
 }
 
-export const { listEditorialLitterBoxes, getEditorialLitterBox, resolveLitterBoxOffers } = createLitterBoxCatalog(litterBoxData);
+export const { listEditorialLitterBoxes, getEditorialLitterBox, resolveLitterBoxOffers, getLitterBoxUnavailableLabel } = createLitterBoxCatalog(litterBoxData);

@@ -444,7 +444,7 @@ const missingSupplyDetails = / (?:Standalone refill price is|Replacement price a
   .base-price strong { color: var(--sage-900); font-size: 1.15rem; }
   .card-highlights { padding-left: 1.2rem; }
   .finder-card .product-card-note, .card-miss-reason { color: var(--ink-soft); font-size: .875rem; }
-  .finder-card :global([data-affiliate-gap]) { display: none; }
+  .finder-card :global([data-affiliate-gap]:not([data-offer-unavailable])) { display: none; }
   .card-article { justify-self: start; }
   .maker-details dl { display: grid; gap: .55rem; margin: .65rem 0; }
   .maker-details dt { color: var(--ink-soft); font-size: .875rem; }
