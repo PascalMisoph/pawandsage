@@ -35,7 +35,8 @@ function readPostMetadata() {
 const { lastmods: postLastmods, noindex } = readPostMetadata();
 const blogSlug = (page) => new URL(page).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 const registryDigest = getRegistryDigest();
-// Funnel lists depend on the link tiers, so a registry edit must re-render the articles too.
+// Re-render cached articles when funnel picks or their link tiers change.
+const funnelsDigest = createHash('sha256').update(fs.readFileSync('./src/lib/funnels.mjs')).digest('hex');
 const linkTiersDigest = createHash('sha256').update(fs.readFileSync('./src/lib/link-tiers.json')).digest('hex');
 
 export default defineConfig({
@@ -74,7 +75,7 @@ export default defineConfig({
     // Bump `version` whenever the plugin changes: it alters the config digest so
     // Astro's content cache (also restored on Vercel) re-renders every article.
     rehypePlugins: [
-      [rehypeFunnelBox, { version: 11, registryDigest, linkTiersDigest }],
+      [rehypeFunnelBox, { version: 11, registryDigest, linkTiersDigest, funnelsDigest }],
       [rehypeAffiliateLinks, { version: 6, registryDigest }],
       [rehypeTableScroll, { version: 1 }],
     ],

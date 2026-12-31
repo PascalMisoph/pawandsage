@@ -86,7 +86,7 @@ Before the list: "interactive" gets thrown around loosely in pet marketing. For 
 | [Go Cat Da Bird Wand Toy](https://amazon.com/dp/B001BOVEU4?tag=pawandsage21-20) | Wand | You swing a spinning feather lure | Cats with a strong bird-prey response |
 | [Cat Dancer 101 (2-Pack)](https://www.amazon.com/dp/B0CJ4Y5R2R?tag=pawandsage21-20) | Wand | You twitch a wire with a cardboard end | Budget households and kittens |
 | [Cat Dancer Rainbow Charmer](https://amazon.com/dp/B007VPFC8C?tag=pawandsage21-20) | Wand | You sweep a long fleece ribbon | Kittens, shy cats and seniors |
-| [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) | Automatic | Battery-powered moving teaser | Busy owners, supervised sessions |
+| [Potaroma Rechargeable 3-in-1 Hide and Seek Toy](https://www.amazon.com/dp/B0BX9L7F47?tag=pawandsage21-20) | Automatic | Rechargeable moving teaser | Busy owners, supervised sessions |
 | [Potaroma Flopping Fish](https://amazon.com/dp/B083S3ZXDF?tag=pawandsage21-20) | Automatic | Touch-activated flopping kicker | Cats who grab and bunny-kick |
 | [ORSDA 3-in-1 Electronic Cat Toy](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) | Automatic | Moving feather, butterfly and track balls | Cats who like mixed feather and ball play |
 | [Petstages Tower of Tracks](https://amazon.com/dp/B00DT2WL26?tag=pawandsage21-20) | Solo | Cat bats balls around stacked tracks | Independent cats left alone for stretches |
@@ -130,15 +130,15 @@ The springy wire makes small, twitchy, unpredictable movements that a rigid wand
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
 
-## 3. [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) — Best for Busy Owners
+## 3. Potaroma Rechargeable 3-in-1 Hide and Seek Toy — Best for Busy Owners
 
-SmartyKat lists the Hidden Hijinks as an electronic motion toy with a teaser wand and replaceable batteries. Start with a supervised session and put it away if your cat chews the attachment.
+Potaroma lists this as a rechargeable electronic motion toy with a moving feather wand and fluttering butterfly. Start with a supervised session and put it away if your cat chews the attachment.
 
 **Best for:** Cats who like a moving teaser.
 
-<a class="affiliate-card" href="https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View SmartyKat Hidden Hijinks on Amazon">
+<a class="affiliate-card" href="https://www.amazon.com/dp/B0BX9L7F47?tag=pawandsage21-20" target="_blank" rel="sponsored noopener noreferrer" aria-label="View Potaroma Rechargeable 3-in-1 Hide and Seek Toy on Amazon">
   <span class="affiliate-card-label">Busy Owner Pick</span>
-  <span class="affiliate-card-title">SmartyKat Hidden Hijinks</span>
+  <span class="affiliate-card-title">Potaroma Rechargeable 3-in-1 Hide and Seek Toy</span>
   <span class="affiliate-card-meta">Concealed-motion toy for cats that need prey movement without your hands.</span>
   <span class="affiliate-card-cta">View on Amazon</span>
 </a>
@@ -218,7 +218,7 @@ Start easier than you think: use a small portion of your cat's usual ration with
 - **Put wand toys away after every session.** Strings, ribbons and wires are the main risk. [VCA](https://vcahospitals.com/know-your-pet/linear-foreign-body-in-cats) explains that swallowed string, yarn and similar long, thin material can cause a linear foreign body, and that the most serious complication is a tear in the intestine. The [AAFP and ISFM guidelines](https://doi.org/10.1177/1098612X13477537) advise putting away toys with strings or ingestible parts after play.
 - **Supervise electronic toys**, especially at first, and put a toy away if your cat starts chewing an attachment, feather or fabric.
 - **Check for loose parts before each session:** frayed threads, chewed feathers, loose glue or detached pieces. Replace worn lures and retire a toy that is coming apart.
-- **Batteries and charging:** the SmartyKat listing describes replaceable batteries, and the Flopping Fish and ORSDA toys are listed as USB-charged. Follow the manufacturer's instructions for charging and battery replacement, and keep battery compartments closed.
+- **Batteries and charging:** the Potaroma toy is rechargeable, and the Flopping Fish and ORSDA toys are listed as USB-charged. Follow the manufacturer's instructions for charging and battery replacement, and keep battery compartments closed.
 - **If you suspect your cat swallowed string,** call your veterinarian right away. VCA advises against pulling on string caught under the tongue. Vomiting, not eating or lethargy after play also needs a vet visit, especially if part of a toy is missing.
 
 For more on wand storage and lure care, see our [cat wand toy guide](#wand-toys).

@@ -101,7 +101,7 @@ Let her initiate. When she walks over, head bumps you, or rubs against your hand
 
 Count a few strokes, then pause. If she stays soft and asks for more, continue. If she freezes, looks away, or shifts her body, stop.
 
-Give her a clean exit. Cats are less likely to bite when they can leave without being held, blocked, or followed. A stable [Feandrea 56.3-Inch Cat Tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) near the couch gives her a nearby place to move when she is done.
+Give her a clean exit. Cats are less likely to bite when they can leave without being held, blocked, or followed. A stable [Feandrea 56.3-Inch Cat Tree](https://www.amazon.com/dp/B096M9XDRM?tag=pawandsage21-20) near the couch gives her a nearby place to move when she is done.
 
 **What helps:** End every session while it is still going well. That teaches your cat that petting does not have to become uncomfortable before it stops.
 
@@ -113,7 +113,7 @@ Daily play and foraging do not just make your cat tired. They give the hunting s
 
 **A cat with enough outlets is often easier to touch calmly.**
 
-For independent enrichment, [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) creates hidden prey movement, and [Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) gives your cat a foraging problem to solve. Our guide to [interactive toys that actually work](/blog/best-interactive-cat-toys) has more options by play style.
+For independent enrichment, [ORSDA 3-in-1](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) offers a moving feather and fluttering butterfly, and [Cat Amazing Puzzle Feeder](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20) gives your cat a foraging problem to solve. Our guide to [interactive toys that actually work](/blog/best-interactive-cat-toys) has more options by play style.
 
 **What helps:** Pair petting with a better daily routine: one short wand session, one foraging meal, and a clear place to retreat.
 

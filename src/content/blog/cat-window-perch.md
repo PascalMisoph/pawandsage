@@ -83,7 +83,7 @@ Cats love height, and combining a vertical surface with a window multiplies both
 
 For cats who want to survey rather than lounge at glass level, a tall tree by the window can become the favorite spot in the home.
 
-**What helps:** A tall, stable [cat tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) positioned next to the window adds elevated perches and a sense of safe high ground, so your cat can watch the show from the height it instinctively prefers.
+**What helps:** A tall, stable [cat tree](https://www.amazon.com/dp/B096M9XDRM?tag=pawandsage21-20) positioned next to the window adds elevated perches and a sense of safe high ground, so your cat can watch the show from the height it instinctively prefers.
 
 If floor space is tight, [use the wall](/blog/cat-wall-shelves-vs-cat-trees) instead of adding another piece of furniture. The [PAWZ Road Cat Wall Shelves](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20) can turn the area beside a window into a small vertical route, with wooden shelves, a long perch and sisal posts. The best setup is not just a perch at the glass; it is a route to the perch that gives your cat choices.
 

@@ -27,6 +27,7 @@ export interface Props {
   asin?: string;
   href?: string;
   label?: string;
+  unavailableLabel?: string;
   /** Optional product image (public path or URL); rendered as a link. */
   image?: string;
   imageAlt?: string;
@@ -38,29 +39,29 @@ export interface Props {
   store?: string;
 }
 
-const { name, why, bestFor, asin, href, label, image, imageAlt, store } = Astro.props;
+const { name, why, bestFor, asin, href, label, image, imageAlt, store, unavailableLabel } = Astro.props;
 const position = Astro.props.position ?? 'productcard';
 const imagePosition = position.startsWith('productcard') ? position.replace(/^productcard/, 'image') : `image-${position}`;
 const article =
   Astro.props.article ?? (Astro.url.pathname.replace(/^\/blog\//, '/').split('/').filter(Boolean).join('-') || 'home');
 
-if (!asin && !href) {
+if (!asin && !href && !unavailableLabel) {
   throw new Error(`ProductCard "${name}" needs an asin or href.`);
 }
 
-const url = href ?? buildAmazonHref(asin);
-const legacy = inspectLegacyAffiliate(url);
-const network = affiliateNetworkForUrl(url);
+const url = href ?? (asin ? buildAmazonHref(asin) : undefined);
+const legacy = url ? inspectLegacyAffiliate(url) : undefined;
+const network = url && affiliateNetworkForUrl(url);
 const isAmazon = legacy?.merchantKey === 'amazon';
-const amazonHost = URL.parse(url)?.hostname;
+const amazonHost = url && URL.parse(url)?.hostname;
 if (!isAmazon && (network === 'amazon' || amazonHost === 'www.amazon.com' || amazonHost === 'amazon.com')) {
   throw new Error(`ProductCard "${name}" requires an Amazon US link with tag=${AMAZON_TAG}.`);
 }
-if (!legacy && network !== 'awin') throw new Error(`ProductCard "${name}" non-Amazon link must be an Awin tracking link.`);
+if (url && !legacy && network !== 'awin') throw new Error(`ProductCard "${name}" non-Amazon link must be an Awin tracking link.`);
 
 const context = { pageSlug: article, pagePath: Astro.url.pathname, productLabel: name };
-const link = decorateLegacyAffiliate(url, { ...context, position });
-const imageLink = image && link && decorateLegacyAffiliate(url, { ...context, position: imagePosition });
+const link = url && !unavailableLabel && decorateLegacyAffiliate(url, { ...context, position });
+const imageLink = image && url && link && decorateLegacyAffiliate(url, { ...context, position: imagePosition });
 const storeName = isAmazon ? 'Amazon' : store ?? 'the retailer';
 const productImage = image && { src: image, alt: imageAlt ?? name };
 ---
@@ -80,6 +81,7 @@ const productImage = image && { src: image, alt: imageAlt ?? name };
   {bestFor && (
     <p class="product-card-best"><strong>Best for:</strong> {bestFor}</p>
   )}
+  {unavailableLabel && <p class="product-card-note">{unavailableLabel}</p>}
   {link && (
     <>
       <a class="product-card-cta" {...affiliateAnchorProps(link)}>{isAmazon ? link.label : `Check price on ${storeName}`}</a>

@@ -93,7 +93,7 @@ For a short trip or a multi-pet home, capacity and placement matter as much as t
 
 Ask the sitter to check the water station at every visit: confirm the water level, rinse anything slimy, verify the fountain is still running, and refresh the backup bowls. The safest travel setup is not "one big gadget." It is a main water station plus redundancy plus human eyes.
 
-**Add eyes on the home.** A [pet camera](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20), some with treat-dispensing, lets you check in, confirm your cat is eating and moving normally, and even say hello. Keep the sitter visits in place. [Furbo vs Petcube](/blog/best-cat-cameras#furbo-vs-petcube) compares a 360° treat-toss camera with a small fixed camera.
+**Add eyes on the home.** A [Petcube Cam 360](https://www.amazon.com/dp/B0CH1D594H?tag=pawandsage21-20) lets you check in, confirm your cat is eating and moving normally, and even say hello. Keep the sitter visits in place. [Furbo vs Petcube](/blog/best-cat-cameras#furbo-vs-petcube) compares a 360° treat-toss camera with a small fixed camera.
 
 **Arrange a real human.** Book a trusted sitter or ask a reliable friend to visit at least every 12 hours — to scoop litter, refresh water, top up food, and simply lay eyes on your cat. Leave your vet's details and an emergency contact.
 

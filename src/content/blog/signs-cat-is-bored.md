@@ -106,7 +106,7 @@ The deliberate nudge that sends your glass off the table is often a small experi
 
 **A bored cat will create stimulation when the room does not provide enough.**
 
-**What helps:** Add vertical space and texture. A stable [Feandrea 56.3-Inch Cat Tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) gives your cat a place to climb, scratch, perch, and watch the room from above. For the table version of this behavior, read [why cats knock things off tables](#knocking-things-off-tables).
+**What helps:** Add vertical space and texture. A stable [Feandrea 56.3-Inch Cat Tree](https://www.amazon.com/dp/B096M9XDRM?tag=pawandsage21-20) gives your cat a place to climb, scratch, perch, and watch the room from above. For the table version of this behavior, read [why cats knock things off tables](#knocking-things-off-tables).
 
 <h3 id="knocking-things-off-tables">Why cats knock things off tables</h3>
 
@@ -192,7 +192,7 @@ Following you, calling at departures or arrivals and clinging when you return ca
 
 Consider a second cat only if your cat is young, active, clearly social and still struggling after enrichment. A poor pairing can create territorial tension. Introduce them gradually over days.
 
-Options to compare: [Furbo camera](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20).
+Options to compare: [Furbo 360° Cat Camera](https://www.amazon.com/dp/B0CFGQBCDX?tag=pawandsage21-20) (subscription required).
 
 <h2 id="withdrawn-or-depressed">Withdrawal and possible depression</h2>
 

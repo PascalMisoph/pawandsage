@@ -76,7 +76,7 @@ Look specifically for toys with an **automatic shut-off** so they pulse on and o
 
 **What helps:** The [SmartyKat Loco Motion](https://amazon.com/dp/B000N9W7HW?tag=pawandsage21-20) moves a feather wand in unpredictable patterns and can be set to play in intervals for up to two hours, which spreads the stimulation instead of dumping it all at once.
 
-For treat-based movement, start more cautiously. The [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) can be a useful short puzzle because it makes your cat paw, investigate, and earn food instead of just staring at a toy. Use it while you are home first, then only leave it out if your cat uses it calmly and the attachment stays secure. If your cat chews strings, feathers, or small parts, this becomes a supervised-only toy.
+For treat-based movement, start more cautiously. The Door-Frame Cat Treat Dispenser can be a useful short puzzle because it makes your cat paw, investigate, and earn food instead of just staring at a toy. Use it while you are home first, then only leave it out if your cat uses it calmly and the attachment stays secure. If your cat chews strings, feathers, or small parts, this becomes a supervised-only toy.
 
 ## 5. Turn the Apartment Into a Foraging Ground
 
@@ -92,7 +92,7 @@ This one is as much for you as for your cat.
 
 [A camera](/blog/best-cat-cameras) that lets you watch in and toss a treat does two things: it tells you whether your cat is actually distressed or just napping happily, and it lets you trigger a small midday event from your desk. For a lot of owners, the relief of *seeing* the calm is the real payoff.
 
-**What helps:** A [pet camera with a treat dispenser](https://amazon.com/dp/B0C4XXBY44?tag=pawandsage21-20) gives you a live view, two-way audio, and a remote treat toss, so your cat gets a surprise mid-afternoon and you get peace of mind.
+**What helps:** A [Furbo 360° Cat Camera](https://www.amazon.com/dp/B0CFGQBCDX?tag=pawandsage21-20) requires a subscription and gives you a live view, two-way audio, and a remote treat toss, so your cat gets a surprise mid-afternoon and you get peace of mind.
 
 ## 7. Rotate Everything Weekly So Nothing Goes Stale
 

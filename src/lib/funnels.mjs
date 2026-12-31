@@ -85,7 +85,7 @@ export const MONEY_PAGES = {
     problem: 'Keeping a cat cool?',
     cta: 'See the cooling product picks',
     picks: [
-      { name: 'Chillz Cat Cooling Mat', href: A('B09S3Y2TXN'), note: 'Pressure-activated mat' },
+      { name: 'The Green Pet Shop Cool Pet Pad', href: A('B0047LFDQO'), note: 'Pressure-activated mat' },
       { name: 'Feandrea Elevated Cat Hammock Bed', href: A('B0CZ9GP89V'), note: 'Airflow under the cat' },
       { name: 'Catit Flower Fountain', href: A('B0146QXOB0'), note: 'Encourages drinking' },
     ],
@@ -125,7 +125,7 @@ export const MONEY_PAGES = {
     problem: 'Cat begging for food at 5 AM?',
     cta: 'Compare automatic feeders',
     picks: [
-      { name: 'PETLIBRO Granary 5L WiFi Feeder', href: A('B0DRBCCK7V'), note: 'App scheduling' },
+      { name: 'PETLIBRO Granary 5L WiFi Feeder', href: A('B09S8WMJY9'), note: 'App scheduling' },
       { name: 'PetSafe Healthy Pet Simply Feed', href: A('B00VIXRB6O'), note: 'Programmable meals' },
     ],
   },
@@ -134,7 +134,7 @@ export const MONEY_PAGES = {
     problem: 'Stressed or anxious cat?',
     cta: 'Compare calming diffusers',
     picks: [
-      { name: 'Feliway Classic Starter Kit', href: A('B08962PMQS'), note: 'Single-cat calming' },
+      { name: 'Feliway Classic Starter Kit', href: A('B01AVIIFRA'), note: 'Single-cat calming' },
       { name: 'Feliway Optimum Diffuser Kit', href: A('B097W651NJ'), note: 'Newest Feliway formula' },
       { name: 'Comfort Zone Multicat Diffuser Kit', href: A('B014HCXECW'), note: 'Multi-cat tension' },
     ],

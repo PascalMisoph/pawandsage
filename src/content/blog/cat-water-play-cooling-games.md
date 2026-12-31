@@ -93,7 +93,7 @@ Options to compare: [LickiMat](https://amazon.com/dp/B089DN2HY7?tag=pawandsage21
 
 Save wand play for mornings and evenings. Move the perch back from hot glass and make a route between cool resting spots. During the warm part of the day, [try a puzzle](/blog/best-puzzle-feeders-cats), snuffle mat, frozen lick mat or scattered food in a cool room. Supervise doorway dispensers. A daily mix can be morning play, midday food work and evening play.
 
-Options to compare: [Cat Amazing maze](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20), [Snuffle mat](https://amazon.com/dp/B0CBV7H8XT?tag=pawandsage21-20), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20), [Door-frame treat dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20).
+Options to compare: [Cat Amazing maze](https://amazon.com/dp/B009R3SFBC?tag=pawandsage21-20), [Snuffle mat](https://amazon.com/dp/B0CBV7H8XT?tag=pawandsage21-20), [PAWZ Road shelf route](https://www.amazon.com/dp/B0GVRZBLTQ?tag=pawandsage21-20), Door-frame treat dispenser.
 
 <h2 id="quick-hot-day-setups">Quick setups for hot days</h2>
 

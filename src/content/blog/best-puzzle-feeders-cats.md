@@ -175,7 +175,7 @@ Spread a thin layer of pâté or a topper on a shallow mat. Start with easy-to-r
 
 Start with a few treats in an easy rolling dispenser such as the [PetSafe SlimCat](https://amazon.com/dp/B0018CE8LG?tag=pawandsage21-20). Open the adjustable outlet wide at first. Use a puzzle tray or a rolling food ball with part of the daily dry meal for a longer session.
 
-For a cat that likes to bat upward, the [Door-Frame Cat Treat Dispenser](https://www.amazon.com/dp/B0HRL3HKJJ?tag=pawandsage21-20) adds a feather teaser. Supervise play, inspect the mounting and small parts and put it away if your cat chews it. Count the treats toward the day’s food.
+For a cat that likes to bat upward, the Door-Frame Cat Treat Dispenser adds a feather teaser. Supervise play, inspect the mounting and small parts and put it away if your cat chews it. Count the treats toward the day’s food.
 
 ## How to Introduce a Puzzle Feeder
 

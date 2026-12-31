@@ -78,7 +78,7 @@ If your cat tends to stare right before a play session, before you open the clos
 
 This kind of stare is common in indoor cats that need more structured play. The energy is there. It just doesn't have a job yet.
 
-**What helps:** Give that focus a better target than your ankles. A short, intense wand session is usually more effective than leaving random toys on the floor. If your cat gets into trouble when under-stimulated, see our guide to [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) and our roundup of [interactive toys that actually work](/blog/best-interactive-cat-toys). For solo chase sessions, [SmartyKat Hidden Hijinks](https://www.amazon.com/dp/B0BHX6VHVT?tag=pawandsage21-20) does a good job of creating that hidden-prey movement pattern.
+**What helps:** Give that focus a better target than your ankles. A short, intense wand session is usually more effective than leaving random toys on the floor. If your cat gets into trouble when under-stimulated, see our guide to [indoor cat enrichment ideas](/blog/indoor-cat-enrichment-ideas) and our roundup of [interactive toys that actually work](/blog/best-interactive-cat-toys). For solo chase sessions, [ORSDA 3-in-1](https://www.amazon.com/dp/B0B97F1HDK?tag=pawandsage21-20) offers a moving feather and fluttering butterfly.
 
 ## 4. They're Relaxed and Bonding With You
 
@@ -88,7 +88,7 @@ If your cat is staring while lying down, blinking slowly, sitting loosely, or lo
 
 The key difference is tension. A relaxed stare comes with soft eyes, neutral ears, and a calm body. It feels less like surveillance and more like companionship.
 
-**What helps:** Slow blink back. It sounds ridiculous until you try it, but many cats respond immediately. If your cat likes to watch you from above, giving them a stable perch nearby often increases that calm, connected "just hanging out" behavior. A sturdy [Feandrea 56.3-Inch Cat Tree](https://amazon.com/dp/B078HB646M?tag=pawandsage21-20) works well for that.
+**What helps:** Slow blink back. It sounds ridiculous until you try it, but many cats respond immediately. If your cat likes to watch you from above, giving them a stable perch nearby often increases that calm, connected "just hanging out" behavior. A sturdy [Feandrea 56.3-Inch Cat Tree](https://www.amazon.com/dp/B096M9XDRM?tag=pawandsage21-20) works well for that.
 
 ## 5. They're Curious About Something You've Changed
 
