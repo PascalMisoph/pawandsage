@@ -331,6 +331,7 @@ const PAGE_GROUP = {
 const WITHOUT_RELATED_BLOCK = new Set([
   'best-automatic-litter-box', 'best-automatic-litter-box-multiple-cats', 'litter-robot-alternatives',
   'litter-robot-4-vs-5-vs-evo', 'litter-robot-4-vs-petlibro-luma', 'litter-robot-vs-neakasa-m1',
+  'best-gifts-for-cat-lovers', 'churu-vs-delectables', 'tuft-and-paw-review',
 ]);
 
 const RELATED_TITLES = { safety: 'More cat safety checks' };

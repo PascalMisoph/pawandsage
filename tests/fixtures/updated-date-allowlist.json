@@ -1,14 +1,18 @@
 [
+  "src/content/blog/best-automatic-cat-feeders.mdx",
   "src/content/blog/best-automatic-litter-box-multiple-cats.mdx",
   "src/content/blog/best-automatic-litter-box.mdx",
   "src/content/blog/best-cat-brushes-for-shedding.mdx",
   "src/content/blog/best-cat-cameras.mdx",
   "src/content/blog/best-cat-scratchers.mdx",
   "src/content/blog/best-cat-strollers.mdx",
+  "src/content/blog/best-cat-wheel.mdx",
   "src/content/blog/best-catio-outdoor-cat-enclosures.mdx",
+  "src/content/blog/best-gifts-for-cat-lovers.mdx",
   "src/content/blog/best-heated-cat-beds-senior-cats.mdx",
   "src/content/blog/best-interactive-cat-toys.md",
   "src/content/blog/best-litter-box-for-cats-that-pee-high.mdx",
+  "src/content/blog/best-wet-cat-food.mdx",
   "src/content/blog/cat-nail-clippers-vs-grinder.md",
   "src/content/blog/cat-peeing-outside-litter-box.md",
   "src/content/blog/cat-proof-christmas-tree.mdx",
@@ -16,6 +20,7 @@
   "src/content/blog/cat-water-play-cooling-games.md",
   "src/content/blog/cat-window-perch.md",
   "src/content/blog/cat-wont-play-with-toys.md",
+  "src/content/blog/churu-vs-delectables.mdx",
   "src/content/blog/feliway-vs-comfort-zone.mdx",
   "src/content/blog/how-to-keep-cat-busy-while-at-work.md",
   "src/content/blog/how-to-tire-out-a-cat.md",
@@ -31,5 +36,6 @@
   "src/content/blog/really-great-cat-litter-review.mdx",
   "src/content/blog/self-warming-vs-heated-cat-bed.mdx",
   "src/content/blog/signs-cat-is-bored.md",
+  "src/content/blog/tuft-and-paw-review.mdx",
   "src/content/blog/why-cat-wakes-you-3am.md"
 ]

@@ -11,3 +11,5 @@ Wave 2 adds 45 permanent redirects and points the legacy enrichment redirect dir
 Wave 3 adds 29 permanent redirects to the standalone safety guide. The Amazon cluster snapshot covers all 84 surviving articles. The noindex fixture lists the 13 articles excluded from the sitemap and discovery hubs. The live URL baseline and updated-date allowlist continue to anchor the checks.
 
 Recovery P0 adds the seven automatic litter box articles that were substantively updated on 2026-12-31 to the updated-date allowlist. Check them on their own with `node scripts/check-updated-dates.mjs --allow-file tests/fixtures/updated-date-allowlist.json`.
+
+Recovery P1 (Group B) adds six more articles that were substantively updated on 2026-12-31. The brush, camera and Litter Genie guides were already on the allowlist.

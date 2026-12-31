@@ -45,7 +45,7 @@ const schema = buildPageSchema({
   <section class="content-section">
     <div class="container-narrow prose">
       <p class="lede">
-        We compare manufacturer specifications, compatibility and policies, and we draw on published veterinary guidance. Automatic litter boxes are the only category that also has a product database, running-cost math and summaries of public owner reports today.
+        We compare manufacturer specifications, compatibility and policies, and we draw on published veterinary guidance. Automatic litter boxes are the only category that also has a product database and a cost calculator today. Some guides, listed below, also summarize public owner reviews, and some include dated spec tables and cost math.
       </p>
 
       <h2 id="coverage">What each category has today</h2>
@@ -59,12 +59,13 @@ const schema = buildPageSchema({
             <tr><th scope="row">Veterinary or other authoritative sources</th><td>Where relevant</td><td>Where relevant</td></tr>
             <tr><th scope="row">Price checks</th><td>Yes, dated</td><td>In some guides</td></tr>
             <tr><th scope="row">Product database with a source and check date for each fact</th><td>Yes, {databaseCount} models</td><td>Not yet</td></tr>
+            <tr><th scope="row">Cost tables with the formula shown</th><td>Yes</td><td>In some guides</td></tr>
             <tr><th scope="row">Running-cost calculator</th><td>Yes</td><td>Not yet</td></tr>
-            <tr><th scope="row">Structured summaries of public owner reports</th><td>Yes, for {ownerReportModels}</td><td>Not yet</td></tr>
+            <tr><th scope="row">Summaries of public owner reviews with source, dates and sample size</th><td>Yes, for {ownerReportModels}</td><td>In some guides, <a href="#owner-reports">listed below</a></td></tr>
           </tbody>
         </table>
       </div>
-      <p>We plan to extend the database and owner-report summaries one category at a time. Until a category has them, its guides rest on specifications, labels, published guidance and price checks.</p>
+      <p>We plan to extend the database and owner-report summaries one category at a time. A guide without them rests on specifications, labels, published guidance and price checks.</p>
 
       <h2 id="data-standard">What counts as a fact</h2>
       <ul>
@@ -77,10 +78,17 @@ const schema = buildPageSchema({
       <p>We use consistent units such as inches, pounds, liters and cost per month. If the manufacturer gives no value, we show “not published.”</p>
 
       <h2>How we calculate costs</h2>
-      <p>We do this for automatic litter boxes only. The <a href="/tools/automatic-litter-box-cost-calculator">automatic litter box cost calculator</a> shows the formula, inputs and price verification dates. You can substitute your own costs for liners, filters and other supplies. We do not hard-code Amazon prices.</p>
+      <p>A cost table should show its formula, inputs and price check dates. Guides outside automatic litter boxes that do this today include <a href="/blog/best-automatic-cat-feeders">cat feeders</a>, <a href="/blog/best-wet-cat-food">wet cat food</a>, <a href="/blog/churu-vs-delectables">lickable treats</a> and <a href="/blog/best-cat-cameras">cat cameras</a>. The <a href="/tools/automatic-litter-box-cost-calculator">automatic litter box cost calculator</a> shows the formula, inputs and price verification dates. You can substitute your own costs for liners, filters and other supplies. Amazon prices in our cost tables carry the date we checked them, so confirm the current price before you buy.</p>
 
-      <h2>How we summarize owner reports</h2>
-      <p>So far we have done this for the automatic litter box models named above. We group public owner reports by what owners praised and what went wrong, and state the source, timeframe and sample size. These summaries describe what owners reported and cannot establish how often a problem occurs.</p>
+      <h2 id="owner-reports">How we summarize owner reports</h2>
+      <p>We read public owner reviews, group what went wrong and what owners praised, and state the source, dates and sample size. Beyond the automatic litter box models named above, these guides do this today:</p>
+      <ul>
+        <li><a href="/blog/best-automatic-cat-feeders">Automatic cat feeders</a>: portion weights, jams and missed meals, from the makers' review pages.</li>
+        <li><a href="/blog/best-cat-wheel">Cat wheels</a>: how many owners say a cat used the wheel, for one brand.</li>
+        <li><a href="/blog/tuft-and-paw-review">Tuft &amp; Paw</a>: problems by product, across ten products.</li>
+        <li><a href="/blog/best-cat-cameras">Cat cameras</a>: how one treat dispenser behaves and fails.</li>
+      </ul>
+      <p>The brush, wet food and gift guides also cite review counts from single pages. All of these reviews sit on the makers' own sites, except the litter box ones, which come from Amazon and are cited there. Makers control their pages, and some reviews come from people who got the product free or were rewarded for writing. We say so where the page shows it. The summaries describe what owners reported and cannot establish how often a problem occurs.</p>
 
       <h2>What we don’t do</h2>
       <p>We award no stars and invent no scores. When we cite an independent product test or journal study, we link to the original publisher.</p>

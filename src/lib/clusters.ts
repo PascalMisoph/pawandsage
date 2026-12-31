@@ -232,4 +232,13 @@ export const clusterPicksBySlug: Record<string, string[]> = {
   'litter-robot-4-vs-petlibro-luma': ['litter-robot-alternatives', 'best-automatic-litter-box-multiple-cats'],
   'litter-robot-vs-neakasa-m1': ['litter-robot-4-vs-petlibro-luma', 'litter-robot-4-review'],
   'litter-robot-4-review': ['litter-robot-4-vs-petlibro-luma', 'best-litter-for-litter-robot'],
+  'best-automatic-cat-feeders': ['best-interactive-cat-toys', 'best-automatic-litter-box'],
+  'best-gifts-for-cat-lovers': ['best-modern-cat-trees', 'best-cat-water-fountains-cats-not-drinking-enough'],
+  'best-wet-cat-food': [],
+  'best-cat-brushes-for-shedding': ['best-cat-beds', 'best-cat-scratchers'],
+  'best-cat-cameras': ['best-interactive-cat-toys', 'best-cat-water-fountains-cats-not-drinking-enough'],
+  'litter-genie-refill-compatibility': ['best-automatic-litter-box', 'best-litter-box-for-cats-that-pee-high'],
+  'churu-vs-delectables': ['best-puzzle-feeders-cats', 'best-cat-water-fountains-cats-not-drinking-enough'],
+  'tuft-and-paw-review': ['best-litter-box-furniture', 'cat-window-perch'],
+  'best-cat-wheel': ['cat-wall-shelves-vs-cat-trees', 'best-catio-outdoor-cat-enclosures'],
 };
