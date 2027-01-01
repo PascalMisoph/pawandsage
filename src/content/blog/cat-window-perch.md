@@ -1,6 +1,6 @@
 ---
-title: "Best Cat Window Perches {year}: \"Cat TV\" for Indoor Cats (Incl. Large Cats)"
-seoTitle: "Best Cat Window Perches {year} (Incl. Large Cats)"
+title: "Best Cat Window Perches 2026: \"Cat TV\" for Indoor Cats (Incl. Large Cats)"
+seoTitle: "Best Cat Window Perches 2026 (Incl. Large Cats)"
 description: "The best cat window perches and how to set one up: why 'Cat TV' cures indoor boredom, suction-cup vs sill perches, picks for large cats, and bird feeders."
 pubDate: 2026-06-19
 updatedDate: 2026-12-25

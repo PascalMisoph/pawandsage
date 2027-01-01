@@ -1,6 +1,6 @@
 ---
-title: "New Kitten Checklist {year}: What to Buy and Do Before Day One"
-seoTitle: "New Kitten Checklist {year}: Supplies, First Vet Visit & More"
+title: "New Kitten Checklist 2026: What to Buy and Do Before Day One"
+seoTitle: "New Kitten Checklist 2026: Supplies, First Vet Visit & More"
 description: "A vet-backed new kitten checklist: what to buy, in order, AAHA's litter box rule, the first-week vet visit, and what to do in kitten season."
 pubDate: 2026-04-15
 updatedDate: 2026-12-25
