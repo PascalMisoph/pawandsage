@@ -43,8 +43,6 @@ faq:
 draft: false
 ---
 
-*Updated December 2026*
-
 *We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 Cat nail tools are simple until you are holding a paw and your cat is deciding whether this relationship is over.

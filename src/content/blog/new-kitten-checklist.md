@@ -72,8 +72,6 @@ faq:
 draft: false
 ---
 
-**Updated December 2026**
-
 **Quick answer:** You need fewer things than the internet suggests, in a specific order. **Before day one:** a litter box (AAHA: one per cat plus one, at least 1.5 times your cat's body length), the **same food** the kitten already eats, separate food and water dishes, and a **quiet starter room**. **First days:** a tall, stable **scratching post**, a **carrier** with a removable top, and **one wand toy**. **First week:** a **vet visit**, which AAHA recommends scheduling within the first week. Beds, trees and toy bundles can wait.
 
 *We may earn a commission if you buy through links on this page, at no extra cost to you. Care guidance comes from AAHA, Cornell Feline Health Center, VCA, the ASPCA and Alley Cat Allies, linked in the sources. This is general information, not veterinary advice.*

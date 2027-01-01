@@ -63,8 +63,6 @@ faq:
 draft: false
 ---
 
-*Updated December 2026*
-
 *We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 Some cats drink like it is their job. Others stare at a perfectly clean bowl as if water is an optional concept.

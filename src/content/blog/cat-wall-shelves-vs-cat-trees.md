@@ -115,4 +115,4 @@ Whatever you choose:
 
 Vertical space works because it gives a cat control. Build it like a route, not a decoration.
 
-If you are buying a tree around Black Friday or Cyber Monday, [cat tree Black Friday deals](/blog/best-modern-cat-trees) covers what to measure and which mid-height trees and shelves to watch. For the rest of the holiday cart, use the main Black Friday cat deals hub.
+If you are buying a tree, [best modern cat trees](/blog/best-modern-cat-trees) covers how to measure your cat and your room, and what to check before buying on sale. For other cat gear, browse [Compare](/compare).

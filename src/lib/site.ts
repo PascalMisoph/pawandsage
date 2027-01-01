@@ -3,7 +3,7 @@ export const SITE_NAME = 'Paw & Sage';
 export const SITE_TAGLINE_LINES = ['Less guessing.', 'Better decisions for your cat.'] as const;
 export const SITE_TAGLINE = SITE_TAGLINE_LINES.join(' ');
 export const SITE_DESCRIPTION =
-  'A calm, considered guide to understanding the cat in your home.';
+  'Data-driven cat product decisions, grounded in feline behavior: buying guides, comparisons, and care guides on behavior, enrichment, and new cats.';
 export const SITE_LANGUAGE = 'en-US';
 export const SITE_LOGO = '/icon-512.png';
 
@@ -40,7 +40,7 @@ export const PERSON = {
   jobTitle: 'Founder, writer, and editor',
   sameAs: ['https://www.linkedin.com/in/pascal-misoph'],
   description:
-    'Independent publisher of Paw & Sage, focused on clear, practical writing about cat behavior, enrichment, and new cat care.',
+    'Independent publisher of Paw & Sage, focused on data-driven cat product decisions, grounded in feline behavior, with practical guides to enrichment and new cat care.',
 };
 
 export const DEFAULT_SOCIAL_IMAGE = '/home-header-premium-wide.png';

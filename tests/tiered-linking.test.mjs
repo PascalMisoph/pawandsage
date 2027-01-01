@@ -81,8 +81,8 @@ test('no internal link points to a redirect source', (t) => {
 test('each safety exception matches exactly one link in article text and is needed', (t) => {
   const { safetyExceptions } = registry;
   // The approved list is closed: changing its size must be a deliberate edit here too.
-  assert.equal(safetyExceptions.length, 14);
-  assert.equal(new Set(safetyExceptions.map(({ source, target }) => `${source} → ${target}`)).size, 14, 'duplicate entries');
+  assert.equal(safetyExceptions.length, 15);
+  assert.equal(new Set(safetyExceptions.map(({ source, target }) => `${source} → ${target}`)).size, safetyExceptions.length, 'duplicate entries');
   for (const { source, target, anchor } of safetyExceptions) {
     const label = `${source} → ${target} "${anchor}"`;
     const uses = editorial.filter((link) => isSafety(link) && link.from === source && link.to + (link.hash && `#${link.hash}`) === target);

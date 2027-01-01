@@ -147,7 +147,7 @@ export const clusterConfigs: ClusterConfig[] = [
     slug: 'seasonal',
     title: 'Seasonal Care',
     description: 'Keeping your cat safe, cool, and healthy through the seasons.',
-    metaDescription: 'Seasonal cat care: keep cats cool and hydrated in summer, warm in winter, safe from heatstroke and fleas, plus holiday gift and deal guides.',
+    metaDescription: 'Seasonal cat care: keep cats cool and hydrated in summer, warm in winter, safe from heatstroke and fleas, plus holiday safety and gift guides.',
     intro:
       'The seasonal section covers heat, hydration, parasites, warm-weather safety, and holiday buying guides: the practical care and shopping decisions that change with the calendar.',
     featured: '/blog/keep-cats-cool-without-ac',

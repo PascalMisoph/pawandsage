@@ -36,8 +36,6 @@ faq:
 draft: false
 ---
 
-*Updated December 2026*
-
 *We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 There is a lot of summer pet gear out there, and not all of it earns its place. Cats cool themselves through cool surfaces, airflow, and water — so the products worth buying are the ones that support those three things, and the rest is mostly noise. This is a practical roundup of cat cooling gear that genuinely helps, organized by what it does, so you can pick what your home actually needs. (For the no-spend version, see how to keep cats cool without air conditioning.)

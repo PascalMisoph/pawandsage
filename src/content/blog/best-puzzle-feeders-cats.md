@@ -55,8 +55,6 @@ faq:
 draft: false
 ---
 
-*Updated December 2026*
-
 *We may earn a commission if you buy through links on this page, at no extra cost to you.*
 
 A puzzle feeder turns part of your cat’s regular meal into a chance to search, paw, or roll a toy for food. Choose a format that matches how your cat already likes to play, then increase the difficulty once they can get the food out easily.

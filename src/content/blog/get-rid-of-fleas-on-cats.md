@@ -58,8 +58,6 @@ draft: false
 noindex: true
 ---
 
-**Updated December 2026**
-
 > **Call your vet today if:** your cat is a young kitten with fleas (Cornell warns heavy flea loads can cause anemia in kittens), your cat has had a dog flea product applied or groomed a freshly treated dog, or you see drooling, wobbling, twitching, tremors or seizures after a flea treatment, which PDSA lists as signs of permethrin poisoning. These are not wait-and-see situations.
 
 **Quick answer:** Get rid of fleas on a cat in three steps at the same time: **(1)** treat the cat with a **vet-recommended flea product labeled for cats**, **(2)** **comb daily** with a fine flea comb, and **(3)** **wash bedding and vacuum** for several weeks, because most of the flea life cycle lives in your home, not on your cat. **Never use a dog flea product on a cat**: many contain permethrin, which PDSA calls extremely poisonous to cats. If your cat goes outdoors, add a **daily tick check** (CDC).
